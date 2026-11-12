@@ -1,0 +1,11 @@
+sizeof(Detection) 152 B, sizeof(std::vector<Detection>) 24 B
+
+vector                                 sizeof 32 B | push_back block 152 B | emplace: 0 malloc, 0 free | m[key]: 0 malloc
+single_linked_list                     sizeof 32 B | push_back block 160 B | emplace: 2 malloc, 2 free | m[key]: 1 malloc
+double_linked_list                     sizeof 32 B | push_back block 168 B | emplace: 2 malloc, 2 free | m[key]: 1 malloc
+roving_single_linked_list              sizeof 48 B | push_back block 160 B | emplace: 2 malloc, 2 free | m[key]: 1 malloc
+roving_double_linked_list              sizeof 48 B | push_back block 168 B | emplace: 2 malloc, 2 free | m[key]: 1 malloc
+single_linked_list_no_sentinel         sizeof 24 B | push_back block 160 B | emplace: 0 malloc, 0 free | m[key]: 0 malloc
+double_linked_list_no_sentinel         sizeof 24 B | push_back block 168 B | emplace: 0 malloc, 0 free | m[key]: 0 malloc
+roving_single_linked_list_no_sentinel  sizeof 40 B | push_back block 160 B | emplace: 0 malloc, 0 free | m[key]: 0 malloc
+roving_double_linked_list_no_sentinel  sizeof 40 B | push_back block 168 B | emplace: 0 malloc, 0 free | m[key]: 0 malloc

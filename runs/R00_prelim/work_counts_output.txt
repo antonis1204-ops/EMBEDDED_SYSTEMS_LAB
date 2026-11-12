@@ -1,0 +1,20 @@
+frames 192, smallest confidence in the file 0.0156619
+
+boxes per frame                total   75501  min   50  max  940  mean  393.2
+candidates (conf > 0.05)       total   74970  min   50  max  924  mean  390.5
+classes per frame              total     686  min    1  max    9  mean    3.6
+largest class per frame        total   56568  min   44  max  750  mean  294.6
+sum of vector capacities       total  109390  min   64  max 1464  mean  569.7
+frame with the most candidates: 44 (924 candidates in 6 classes)
+
+erase version (one pass over all frames)
+  kept boxes (output)              5551
+  erased boxes                     69419
+  IoU evaluations                  668610
+  vector: elements moved by erase  9275131 (x 152 B = 1409.8 MB)
+  SLL: nodes walked by erase       3629602
+
+flag version (one pass over all frames)
+  outer loop visits                74970
+  inner loop visits                1004331
+  IoU evaluations                  668610
