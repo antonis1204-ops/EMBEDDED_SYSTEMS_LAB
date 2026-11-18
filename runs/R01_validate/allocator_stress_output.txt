@@ -1,0 +1,5 @@
+first_fit  293856 operations, mmap_bytes 13967360, peak malloc_bytes 12842592, after all frees: 3 free block(s) covering 13967360 B -> OK
+best_fit   293856 operations, mmap_bytes 13295616, peak malloc_bytes 12843280, after all frees: 2 free block(s) covering 13295616 B -> OK
+worst_fit  293856 operations, mmap_bytes 20971520, peak malloc_bytes 12842240, after all frees: 1 free block(s) covering 20971520 B -> OK
+arena      293856 operations, mmap_bytes 42246144, peak malloc_bytes 24768304 -> OK
+arena after all frees: live 0, position at the start of the first chunk: yes

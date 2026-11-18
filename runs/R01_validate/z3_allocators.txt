@@ -1,0 +1,41 @@
+# R01 (Claude, x86-64 cloud, g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0): scripts/validate_all.sh arena first-fit best-fit worst-fit
+vector                                   arena      validate: OK
+single_linked_list                       arena      validate: OK
+double_linked_list                       arena      validate: OK
+roving_single_linked_list                arena      validate: OK
+roving_double_linked_list                arena      validate: OK
+single_linked_list_no_sentinel           arena      validate: OK
+double_linked_list_no_sentinel           arena      validate: OK
+roving_single_linked_list_no_sentinel    arena      validate: OK
+roving_double_linked_list_no_sentinel    arena      validate: OK
+vector                                   first-fit  validate: OK
+single_linked_list                       first-fit  validate: OK
+double_linked_list                       first-fit  validate: OK
+roving_single_linked_list                first-fit  validate: OK
+roving_double_linked_list                first-fit  validate: OK
+single_linked_list_no_sentinel           first-fit  validate: OK
+double_linked_list_no_sentinel           first-fit  validate: OK
+roving_single_linked_list_no_sentinel    first-fit  validate: OK
+roving_double_linked_list_no_sentinel    first-fit  validate: OK
+vector                                   best-fit   validate: OK
+single_linked_list                       best-fit   validate: OK
+double_linked_list                       best-fit   validate: OK
+roving_single_linked_list                best-fit   validate: OK
+roving_double_linked_list                best-fit   validate: OK
+single_linked_list_no_sentinel           best-fit   validate: OK
+double_linked_list_no_sentinel           best-fit   validate: OK
+roving_single_linked_list_no_sentinel    best-fit   validate: OK
+roving_double_linked_list_no_sentinel    best-fit   validate: OK
+vector                                   worst-fit  validate: OK
+single_linked_list                       worst-fit  validate: OK
+double_linked_list                       worst-fit  validate: OK
+roving_single_linked_list                worst-fit  validate: OK
+roving_double_linked_list                worst-fit  validate: OK
+single_linked_list_no_sentinel           worst-fit  validate: OK
+double_linked_list_no_sentinel           worst-fit  validate: OK
+roving_single_linked_list_no_sentinel    worst-fit  validate: OK
+roving_double_linked_list_no_sentinel    worst-fit  validate: OK
+
+real	0m53.925s
+user	0m48.279s
+sys	0m4.814s

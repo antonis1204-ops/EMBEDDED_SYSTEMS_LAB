@@ -1,0 +1,9 @@
+# R01 (Claude, x86-64 cloud): ALLOC_STATS check on two DDTs (bin/nms-<ddt>-<alloc>-stats, runs=1)
+double_linked_list               worst-fit  mmap_bytes=1048576 malloc_bytes=178560
+double_linked_list               first-fit  mmap_bytes=180224 malloc_bytes=178560
+double_linked_list               best-fit   mmap_bytes=180224 malloc_bytes=178560
+double_linked_list               arena      mmap_bytes=167936 malloc_bytes=164736
+single_linked_list_no_sentinel   worst-fit  mmap_bytes=1048576 malloc_bytes=162624
+single_linked_list_no_sentinel   first-fit  mmap_bytes=163840 malloc_bytes=162640
+single_linked_list_no_sentinel   best-fit   mmap_bytes=163840 malloc_bytes=162640
+single_linked_list_no_sentinel   arena      mmap_bytes=151552 malloc_bytes=147840
