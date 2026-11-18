@@ -1,0 +1,3 @@
+# Built executables and scratch Massif files: rebuilt on each machine, never committed
+Source_codes/yolo_nms/bin/
+Source_codes/yolo_nms/m.out
