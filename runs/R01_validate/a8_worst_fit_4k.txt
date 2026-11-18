@@ -31,3 +31,24 @@ free block before it, and malloc then cuts from a header that is no longer in th
 lands right after a free block. With 1 MB there is only one mmap per run (peak <= 0.3 MB), so it cannot happen.
 With 4 KB there are tens of mmaps; Linux usually places a new mapping below the previous ones, which is why the
 tests above did not hit it, but nothing guarantees that.
+
+The given worst fit (1 MB), all 18 builds (9 DDTs, erase and flags), -DALLOC_STATS: mmap_bytes = 1048576 in every
+one, i.e. exactly one mmap per run, so the latent flaw cannot happen with the allocator as given.
+nms-vector mmap_bytes=1048576 malloc_bytes=295616
+nms-single_linked_list mmap_bytes=1048576 malloc_bytes=163680
+nms-double_linked_list mmap_bytes=1048576 malloc_bytes=178560
+nms-roving_single_linked_list mmap_bytes=1048576 malloc_bytes=163680
+nms-roving_double_linked_list mmap_bytes=1048576 malloc_bytes=178560
+nms-single_linked_list_no_sentinel mmap_bytes=1048576 malloc_bytes=162624
+nms-double_linked_list_no_sentinel mmap_bytes=1048576 malloc_bytes=177408
+nms-roving_single_linked_list_no_sentinel mmap_bytes=1048576 malloc_bytes=162624
+nms-roving_double_linked_list_no_sentinel mmap_bytes=1048576 malloc_bytes=177408
+nms-flag-vector mmap_bytes=1048576 malloc_bytes=295616
+nms-flag-single_linked_list mmap_bytes=1048576 malloc_bytes=164352
+nms-flag-double_linked_list mmap_bytes=1048576 malloc_bytes=179232
+nms-flag-roving_single_linked_list mmap_bytes=1048576 malloc_bytes=164352
+nms-flag-roving_double_linked_list mmap_bytes=1048576 malloc_bytes=179232
+nms-flag-single_linked_list_no_sentinel mmap_bytes=1048576 malloc_bytes=163296
+nms-flag-double_linked_list_no_sentinel mmap_bytes=1048576 malloc_bytes=178080
+nms-flag-roving_single_linked_list_no_sentinel mmap_bytes=1048576 malloc_bytes=163296
+nms-flag-roving_double_linked_list_no_sentinel mmap_bytes=1048576 malloc_bytes=178080
