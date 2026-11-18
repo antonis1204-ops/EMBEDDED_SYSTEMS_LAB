@@ -1,0 +1,14 @@
+# R01 (Claude, x86-64 cloud, g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0): scripts/validate_all.sh glibc
+vector                                   glibc      validate: OK
+single_linked_list                       glibc      validate: OK
+double_linked_list                       glibc      validate: OK
+roving_single_linked_list                glibc      validate: OK
+roving_double_linked_list                glibc      validate: OK
+single_linked_list_no_sentinel           glibc      validate: OK
+double_linked_list_no_sentinel           glibc      validate: OK
+roving_single_linked_list_no_sentinel    glibc      validate: OK
+roving_double_linked_list_no_sentinel    glibc      validate: OK
+
+real	0m15.133s
+user	0m12.355s
+sys	0m1.365s

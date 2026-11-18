@@ -1,4 +1,4 @@
-// ORIGINAL: iou(), cmp() and nms() copied verbatim from tensorrtx
+// iou() copied verbatim from tensorrtx, nms() ported to the DDTR library (the original is upstream/nms_orig.cpp)
 //   https://github.com/wang-xinyu/tensorrtx/blob/master/yolov5/src/postprocess.cpp
 // The OpenCV drawing / mask functions of that file are not needed and were left out.
 #include <algorithm>
@@ -32,31 +32,34 @@ static float iou(float lbox[4], float rbox[4]) {
   return interBoxS / (lbox[2] * lbox[3] + rbox[2] * rbox[3] - interBoxS);
 }
 
-static bool cmp(const Detection& a, const Detection& b) {
+// The sort() of the DDTR orders with operator<: "smaller" means higher confidence, so the best box comes first.
+static bool operator<(const Detection& a, const Detection& b) {
   return a.conf > b.conf;
 }
 
 void nms(std::vector<Detection>& res, float* output, float conf_thresh, float nms_thresh) {
   int det_size = sizeof(Detection) / sizeof(float);
-  std::map<float, std::vector<Detection>> m;
+  std::map<float, Dets> m;
   for (int i = 0; i < output[0] && i < kMaxNumOutputBbox; i++) {
     if (output[1 + det_size * i + 4] <= conf_thresh) continue;
     Detection det;
     memcpy(&det, &output[1 + det_size * i], det_size * sizeof(float));
-    if (m.count(det.class_id) == 0) m.emplace(det.class_id, std::vector<Detection>());
+    if (m.count(det.class_id) == 0) m.emplace(det.class_id, Dets());
     m[det.class_id].push_back(det);
   }
   for (auto it = m.begin(); it != m.end(); it++) {
     auto& dets = it->second;
-    std::sort(dets.begin(), dets.end(), cmp);
-    for (size_t m = 0; m < dets.size(); ++m) {
-      auto& item = dets[m];
-      res.push_back(item);
-      for (size_t n = m + 1; n < dets.size(); ++n) {
-        if (iou(item.bbox, dets[n].bbox) > nms_thresh) {
-          dets.erase(dets.begin() + n);
-          --n;
-        }
+    dets.sort();
+    // Iterators, not indices: on a list dets[n] and dets.begin() + n walk from the first node.
+    for (auto item = dets.begin(); item != dets.end(); ++item) {
+      res.push_back(*item);
+      auto next = item;
+      ++next;
+      while (next != dets.end()) {
+        if (iou(item->bbox, next->bbox) > nms_thresh)
+          next = dets.erase(next);  // returns the box after the erased one
+        else
+          ++next;
       }
     }
   }
