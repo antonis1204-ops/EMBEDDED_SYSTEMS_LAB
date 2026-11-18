@@ -1,0 +1,6 @@
+peak of nms(): 295936 B in frame 32, 7 classes
+  at the moment class 2 grows from capacity 512 to 1024 (old and new buffers both alive)
+  map nodes: 7 x 64 = 448 B
+  vector buffers: 1944 elements x 152 = 295488 B
+  capacities before the growth: {'0': 256, '1': 32, '2': 512, '3': 64, '5': 8, '6': 32, '9': 16}
+  sizes before the growth:      {'0': 175, '1': 21, '2': 512, '3': 33, '5': 7, '6': 32, '9': 12}
