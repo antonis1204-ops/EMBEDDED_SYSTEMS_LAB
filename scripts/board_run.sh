@@ -61,10 +61,12 @@ done > "$OUT/validate.txt"
 failed=$(grep -vc 'validate: OK' "$OUT/validate.txt")
 [ "$failed" = 0 ] || { log "validate FAILED in $failed, see validate.txt: nothing is measured"; exit 1; }
 
-log "ALLOC_STATS (72)"
+# 10 runs each: where Linux places each new mmap (random, ASLR) decides whether it lands next to the
+# previous one and merges with it, so the counters of first/best fit can change from run to run.
+log "ALLOC_STATS (72, 10 runs each)"
 measured | while read name args; do
   case $name in nms-orig|*-glibc) continue;; esac
-  echo "$name $(./bin/$name-stats input=$IN | grep mmap_bytes)"
+  for run in 1 2 3 4 5 6 7 8 9 10; do echo "$name $(./bin/$name-stats input=$IN | grep mmap_bytes)"; done
 done > "$OUT/stats.txt"
 pack
 

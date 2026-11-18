@@ -1,0 +1,31 @@
+R01 (Claude, x86-64, 18/11): the ALLOC_STATS counters can change from run to run. Not measurements for the report.
+
+1) All 72 -stats binaries (g++ 13), 10 runs each: only these 7 changed (count x value):
+nms-flag-roving_single_linked_list_no_sentinel-best-fit-stats:  1 mmap_bytes=163840 malloc_bytes=163296; 9 mmap_bytes=163840 malloc_bytes=163312;
+nms-flag-single_linked_list_no_sentinel-best-fit-stats:  1 mmap_bytes=163840 malloc_bytes=163296; 9 mmap_bytes=163840 malloc_bytes=163312;
+nms-flag-single_linked_list_no_sentinel-first-fit-stats:  1 mmap_bytes=163840 malloc_bytes=163296; 9 mmap_bytes=163840 malloc_bytes=163312;
+nms-flag-vector-best-fit-stats:  5 mmap_bytes=335872 malloc_bytes=295616; 5 mmap_bytes=446464 malloc_bytes=295616;
+nms-roving_single_linked_list_no_sentinel-first-fit-stats:  1 mmap_bytes=163840 malloc_bytes=162624; 9 mmap_bytes=163840 malloc_bytes=162640;
+nms-single_linked_list_no_sentinel-first-fit-stats:  2 mmap_bytes=163840 malloc_bytes=162624; 8 mmap_bytes=163840 malloc_bytes=162640;
+nms-vector-best-fit-stats:  5 mmap_bytes=335872 malloc_bytes=295616; 5 mmap_bytes=446464 malloc_bytes=295616;
+Arena and worst fit: the same values in all runs. A later batch (scripts/board_run.sh, 10 runs) gave 10 x 446464 for
+nms-vector-best-fit: how often each value comes out also changes.
+
+2) With address randomization off (setarch x86_64 -R), /proc/sys/kernel/randomize_va_space = 2 normally:
+nms-vector-best-fit-stats with ASLR off:  10 mmap_bytes=335872 malloc_bytes=295616;
+nms-single_linked_list_no_sentinel-first-fit-stats with ASLR off:  10 mmap_bytes=163840 malloc_bytes=162640;
+
+3) Why: a copy of free_list_allocator.hpp that logs, for every mmap, whether the new piece ends right where the previous
+piece starts ("right-below-previous": insert() merges them into one free block) or not ("apart").
+nms-vector-best-fit-stats, 6 runs:
+mmap_bytes=446464 :  1 apart  1 first  8 right-below-previous  | apart: 4096
+mmap_bytes=335872 :  2 apart  1 first  6 right-below-previous  | apart: 4096 8192
+mmap_bytes=446464 :  1 apart  1 first  8 right-below-previous  | apart: 4096
+mmap_bytes=335872 :  2 apart  1 first  6 right-below-previous  | apart: 4096 8192
+mmap_bytes=446464 :  1 apart  1 first  8 right-below-previous  | apart: 4096
+mmap_bytes=446464 :  1 apart  1 first  8 right-below-previous  | apart: 4096
+Which pieces end up next to each other depends on the random address layout, so the free blocks the allocator can
+merge, and with them how much it has to map, change. The allocation sequence of the program is the same every time.
+
+4) Compiler of the board: PYNQ is Ubuntu 22.04 (g++ 11). With g++ 11.5 on x86 the whole scripts/board_run.sh (fake perf)
+ran to the end: 253 builds without an error, validate 90/90 OK.
