@@ -2,7 +2,7 @@
 # The lab part, on the board (F01 p.5): builds every executable on the board, checks it (-DVALIDATE),
 # reads the counters of our allocators (-DALLOC_STATS) and measures time and L2 refills (perf).
 #   nohup scripts/board_run.sh > /dev/null 2>&1 &     from the folder that has Source_codes/ and scripts/
-#   tail -f runs/R02_board/run.log                     to follow it (Ctrl+C stops only the tail)
+#   tail -F runs/R02_board/run.log                     to follow it (Ctrl+C stops only the tail)
 # Every measurement is a file in the results folder (default runs/R02_board) and is skipped if it is
 # already there, so after a stop the same command goes on from where it was. After every step it packs
 # the results into lab2_results.tar.gz, next to scripts/. Without perf (on the PC) the perf steps are
