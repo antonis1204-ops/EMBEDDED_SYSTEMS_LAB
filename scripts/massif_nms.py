@@ -41,7 +41,7 @@ def nms_bytes(path):
 
 
 if __name__ == '__main__':
-    print(f'{"ms_print output":52s} {"peak":>4s} {"useful-heap B":>14s} {"nms B":>10s} {"rest B":>10s}')
+    print(f'{"ms_print output":62s} {"peak":>4s} {"useful-heap B":>14s} {"nms B":>10s} {"rest B":>10s}')
     for path in sys.argv[1:]:
         peak, useful, nms = nms_bytes(path)
-        print(f'{os.path.basename(path):52s} {peak:4d} {useful:14,d} {nms:10,d} {useful - nms:10,d}')
+        print(f'{os.path.basename(path):62s} {peak:4d} {useful:14,d} {nms:10,d} {useful - nms:10,d}')
