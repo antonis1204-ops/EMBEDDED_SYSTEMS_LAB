@@ -1,0 +1,26 @@
+R01 (Claude, x86-64, 18/11): checks of the version with flags (question 4). Not measurements for the report.
+
+1) Same work as the version with erase: iou() calls in one run (scratch copy of yolo_nms with a counter in iou())
+vector erase: iou calls 668610   flags: iou calls 668610
+single_linked_list erase: iou calls 668610   flags: iou calls 668610
+double_linked_list_no_sentinel erase: iou calls 668610   flags: iou calls 668610
+(R00 predicted 668610 for both, runs/R00_prelim/work_counts_output.txt)
+
+2) Mutation: without "if (removed[i]) continue;" (marked boxes also kept as item)
+mutation (no skip in the outer loop): validate: FAILED at frame 0
+
+3) Counters -DNMS_FLAG -DALLOC_STATS (mmap_bytes, peak malloc_bytes)
+first-fit  double_linked_list               mmap_bytes=180224 malloc_bytes=179232
+first-fit  single_linked_list_no_sentinel   mmap_bytes=163840 malloc_bytes=163312
+first-fit  vector                           mmap_bytes=528384 malloc_bytes=295616
+worst-fit  double_linked_list               mmap_bytes=1048576 malloc_bytes=179232
+worst-fit  single_linked_list_no_sentinel   mmap_bytes=1048576 malloc_bytes=163296
+worst-fit  vector                           mmap_bytes=1048576 malloc_bytes=295616
+arena      double_linked_list               mmap_bytes=167936 malloc_bytes=165712
+arena      single_linked_list_no_sentinel   mmap_bytes=155648 malloc_bytes=148816
+arena      vector                           mmap_bytes=1376256 malloc_bytes=506496
+Expected: the nodes are never freed inside a class, so the peak is frame 44 with all its nodes alive plus flags.
+  first fit DLL: 178560 (Z3) + flags of class 2 (643 B -> (16 + 643 + 15) / 16 * 16 = 672) = 179232
+  first fit SLL_NS: 162640 + 672 = 163312;  worst fit SLL_NS: 162624 + 672 = 163296
+  arena DLL: 164736 + flags of all 6 classes of frame 44 (189, 10, 643, 53, 28, 1 B rounded to 16:
+  192 + 16 + 656 + 64 + 32 + 16 = 976), since the arena frees nothing before the end of nms() = 165712

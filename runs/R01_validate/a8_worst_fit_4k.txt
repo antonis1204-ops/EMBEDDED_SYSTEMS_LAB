@@ -1,0 +1,33 @@
+R01 (Claude, x86-64, 18/11): input for decision A8. NOT a measurement for the report.
+The given worst fit with MMAP_BYTES = 4096 instead of 1 << 20 (scratch copy, one constant changed), compared with
+the given worst fit (1 MB) and our first fit / best fit (4 KB). Question 3 version (erase), -DALLOC_STATS.
+
+worst fit, 4 KB (scratch copy): validate OK for vector, SLL, DLL, SLL_NS; stress test (allocator_stress.cpp) OK
+  vector                           mmap_bytes=528384 malloc_bytes=295616
+  single_linked_list               mmap_bytes=167936 malloc_bytes=163680
+  double_linked_list               mmap_bytes=180224 malloc_bytes=178560
+  single_linked_list_no_sentinel   mmap_bytes=163840 malloc_bytes=162624
+
+as built in the repository:
+first-fit  vector                           mmap_bytes=528384 malloc_bytes=295616
+first-fit  single_linked_list               mmap_bytes=163840 malloc_bytes=163696
+first-fit  double_linked_list               mmap_bytes=180224 malloc_bytes=178560
+first-fit  single_linked_list_no_sentinel   mmap_bytes=163840 malloc_bytes=162640
+best-fit   vector                           mmap_bytes=335872 malloc_bytes=295616
+best-fit   single_linked_list               mmap_bytes=163840 malloc_bytes=163696
+best-fit   double_linked_list               mmap_bytes=180224 malloc_bytes=178560
+best-fit   single_linked_list_no_sentinel   mmap_bytes=163840 malloc_bytes=162640
+arena      vector                           mmap_bytes=1363968 malloc_bytes=505632
+arena      single_linked_list               mmap_bytes=155648 malloc_bytes=149760
+arena      double_linked_list               mmap_bytes=167936 malloc_bytes=164736
+arena      single_linked_list_no_sentinel   mmap_bytes=151552 malloc_bytes=147840
+worst-fit  vector                           mmap_bytes=1048576 malloc_bytes=295616
+worst-fit  single_linked_list               mmap_bytes=1048576 malloc_bytes=163680
+worst-fit  double_linked_list               mmap_bytes=1048576 malloc_bytes=178560
+worst-fit  single_linked_list_no_sentinel   mmap_bytes=1048576 malloc_bytes=162624
+
+The latent flaw of the given worst fit (ΣΗΜΕΙΩΣΕΙΣ §10: after a new mmap, insert() may merge the new piece into the
+free block before it, and malloc then cuts from a header that is no longer in the list) needs a second mmap that
+lands right after a free block. With 1 MB there is only one mmap per run (peak <= 0.3 MB), so it cannot happen.
+With 4 KB there are tens of mmaps; Linux usually places a new mapping below the previous ones, which is why the
+tests above did not hit it, but nothing guarantees that.

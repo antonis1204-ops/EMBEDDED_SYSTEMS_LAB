@@ -16,6 +16,7 @@
 #define sel_alloc_dets ddtr::malloc_allocator
 #endif
 using Dets = ddtr::sel_dt_dets<Detection, sel_alloc_dets>;
+using Flags = ddtr::vector<unsigned char, sel_alloc_dets>;
 
 static float iou(float lbox[4], float rbox[4]) {
   float interBox[] = {
@@ -51,6 +52,21 @@ void nms(std::vector<Detection>& res, float* output, float conf_thresh, float nm
     auto& dets = it->second;
     dets.sort();
     // Iterators, not indices: on a list dets[n] and dets.begin() + n walk from the first node.
+#ifdef NMS_FLAG
+    // A rejected box is not erased but marked with 1 in the flags, one per box in the sorted order;
+    // marked boxes are skipped, so the same pairs are compared as with erase.
+    Flags removed(dets.size(), 0);
+    std::size_t i = 0;
+    for (auto item = dets.begin(); item != dets.end(); ++item, ++i) {
+      if (removed[i]) continue;
+      res.push_back(*item);
+      auto next = item;
+      ++next;
+      for (std::size_t j = i + 1; next != dets.end(); ++next, ++j)
+        if (!removed[j] && iou(item->bbox, next->bbox) > nms_thresh)
+          removed[j] = 1;
+    }
+#else
     for (auto item = dets.begin(); item != dets.end(); ++item) {
       res.push_back(*item);
       auto next = item;
@@ -62,5 +78,6 @@ void nms(std::vector<Detection>& res, float* output, float conf_thresh, float nm
           ++next;
       }
     }
+#endif
   }
 }
