@@ -1,0 +1,737 @@
+desc: --threshold=0 --peak-inaccuracy=0 --massif-out-file=/home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/runs/R03_orig/massif_orig.out
+cmd: ./bin/nms-orig input=data/detrac_y5s_640.bin
+time_unit: i
+#-----------
+snapshot=0
+#-----------
+time=0
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=1
+#-----------
+time=12668314
+mem_heap_B=825152
+mem_heap_extra_B=104
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=2
+#-----------
+time=35395527
+mem_heap_B=864064
+mem_heap_extra_B=104
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=3
+#-----------
+time=50341783
+mem_heap_B=861632
+mem_heap_extra_B=96
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=4
+#-----------
+time=64907235
+mem_heap_B=868992
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=5
+#-----------
+time=93697930
+mem_heap_B=866712
+mem_heap_extra_B=128
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=6
+#-----------
+time=110544522
+mem_heap_B=866560
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=7
+#-----------
+time=127365641
+mem_heap_B=862368
+mem_heap_extra_B=128
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=8
+#-----------
+time=142606229
+mem_heap_B=826648
+mem_heap_extra_B=144
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=9
+#-----------
+time=157851345
+mem_heap_B=836160
+mem_heap_extra_B=120
+mem_stacks_B=0
+heap_tree=detailed
+n7: 836160 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x10948F: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 137408 0x10B6CB: void std::vector<Detection, std::allocator<Detection> >::_M_realloc_insert<Detection const&>(__gnu_cxx::__normal_iterator<Detection*, std::vector<Detection, std::allocator<Detection> > >, Detection const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 137408 0x10B35F: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 137408 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 73728 0x490E38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFDAA: ???
+        n0: 73728 0x1FFEFFFDB9: ???
+ n1: 2048 0x10C345: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 2048 0x10C1D4: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 2048 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 384 0x10B7D7: std::_Rb_tree_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > std::_Rb_tree<float, std::pair<float const, std::vector<Detection, std::allocator<Detection> > >, std::_Select1st<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, std::less<float>, std::allocator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > >::_M_emplace_hint_unique<float&, std::vector<Detection, std::allocator<Detection> > >(std::_Rb_tree_const_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, float&, std::vector<Detection, std::allocator<Detection> >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 384 0x10AAE0: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 384 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B985E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9700B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8957A: fread (iofread.c:38)
+     n1: 0 0x10C0B9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+      n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B88F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10C096: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+    n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+#-----------
+snapshot=10
+#-----------
+time=172912823
+mem_heap_B=826432
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=11
+#-----------
+time=187832998
+mem_heap_B=864432
+mem_heap_extra_B=120
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=12
+#-----------
+time=203257392
+mem_heap_B=864736
+mem_heap_extra_B=120
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=13
+#-----------
+time=220725526
+mem_heap_B=864128
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=14
+#-----------
+time=238095247
+mem_heap_B=901344
+mem_heap_extra_B=144
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=15
+#-----------
+time=252179145
+mem_heap_B=791040
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=16
+#-----------
+time=267233154
+mem_heap_B=758056
+mem_heap_extra_B=104
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=17
+#-----------
+time=285886451
+mem_heap_B=819136
+mem_heap_extra_B=128
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=18
+#-----------
+time=303003425
+mem_heap_B=994304
+mem_heap_extra_B=160
+mem_stacks_B=0
+heap_tree=peak
+n7: 994304 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x10948F: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 295488 0x10B6CB: void std::vector<Detection, std::allocator<Detection> >::_M_realloc_insert<Detection const&>(__gnu_cxx::__normal_iterator<Detection*, std::vector<Detection, std::allocator<Detection> > >, Detection const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 295488 0x10B35F: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 295488 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 73728 0x490E38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFDAA: ???
+        n0: 73728 0x1FFEFFFDB9: ???
+ n1: 2048 0x10C345: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 2048 0x10C1D4: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 2048 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 448 0x10B7D7: std::_Rb_tree_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > std::_Rb_tree<float, std::pair<float const, std::vector<Detection, std::allocator<Detection> > >, std::_Select1st<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, std::less<float>, std::allocator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > >::_M_emplace_hint_unique<float&, std::vector<Detection, std::allocator<Detection> > >(std::_Rb_tree_const_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, float&, std::vector<Detection, std::allocator<Detection> >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 448 0x10AAE0: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 448 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B985E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9700B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8957A: fread (iofread.c:38)
+     n1: 0 0x10C0B9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+      n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B88F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10C096: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+    n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+#-----------
+snapshot=19
+#-----------
+time=319288122
+mem_heap_B=918912
+mem_heap_extra_B=144
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=20
+#-----------
+time=335314626
+mem_heap_B=906624
+mem_heap_extra_B=104
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=21
+#-----------
+time=353622033
+mem_heap_B=907904
+mem_heap_extra_B=120
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=22
+#-----------
+time=373407505
+mem_heap_B=905472
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=23
+#-----------
+time=388708593
+mem_heap_B=806912
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=24
+#-----------
+time=405056028
+mem_heap_B=803608
+mem_heap_extra_B=200
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=25
+#-----------
+time=421318169
+mem_heap_B=831880
+mem_heap_extra_B=168
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=26
+#-----------
+time=436550479
+mem_heap_B=900000
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=27
+#-----------
+time=454303905
+mem_heap_B=910272
+mem_heap_extra_B=104
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=28
+#-----------
+time=473980393
+mem_heap_B=807280
+mem_heap_extra_B=128
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=29
+#-----------
+time=493613679
+mem_heap_B=905472
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=30
+#-----------
+time=513297265
+mem_heap_B=807128
+mem_heap_extra_B=136
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=31
+#-----------
+time=538425750
+mem_heap_B=910336
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=32
+#-----------
+time=557041206
+mem_heap_B=905080
+mem_heap_extra_B=144
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=33
+#-----------
+time=577318439
+mem_heap_B=911008
+mem_heap_extra_B=128
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=34
+#-----------
+time=605667533
+mem_heap_B=738752
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=detailed
+n7: 738752 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x10948F: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 73728 0x490E38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFDAA: ???
+        n0: 73728 0x1FFEFFFDB9: ???
+ n1: 40128 0x10B6CB: void std::vector<Detection, std::allocator<Detection> >::_M_realloc_insert<Detection const&>(__gnu_cxx::__normal_iterator<Detection*, std::vector<Detection, std::allocator<Detection> > >, Detection const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 40128 0x10B35F: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 40128 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 2048 0x10C345: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 2048 0x10C1D4: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 2048 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 256 0x10B7D7: std::_Rb_tree_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > std::_Rb_tree<float, std::pair<float const, std::vector<Detection, std::allocator<Detection> > >, std::_Select1st<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, std::less<float>, std::allocator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > >::_M_emplace_hint_unique<float&, std::vector<Detection, std::allocator<Detection> > >(std::_Rb_tree_const_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, float&, std::vector<Detection, std::allocator<Detection> >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 256 0x10AAE0: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 256 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B985E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9700B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8957A: fread (iofread.c:38)
+     n1: 0 0x10C0B9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+      n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B88F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10C096: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+    n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+#-----------
+snapshot=35
+#-----------
+time=627580316
+mem_heap_B=776688
+mem_heap_extra_B=64
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=36
+#-----------
+time=655170145
+mem_heap_B=795904
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=37
+#-----------
+time=672296460
+mem_heap_B=795904
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=38
+#-----------
+time=698850204
+mem_heap_B=803264
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=39
+#-----------
+time=716909914
+mem_heap_B=798336
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=40
+#-----------
+time=740769306
+mem_heap_B=752128
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=41
+#-----------
+time=758119687
+mem_heap_B=776320
+mem_heap_extra_B=48
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=42
+#-----------
+time=778939459
+mem_heap_B=776320
+mem_heap_extra_B=48
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=43
+#-----------
+time=807734811
+mem_heap_B=776320
+mem_heap_extra_B=48
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=44
+#-----------
+time=821119525
+mem_heap_B=854080
+mem_heap_extra_B=40
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=45
+#-----------
+time=836778941
+mem_heap_B=698432
+mem_heap_extra_B=32
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=46
+#-----------
+time=852442498
+mem_heap_B=776320
+mem_heap_extra_B=48
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=47
+#-----------
+time=877503262
+mem_heap_B=854752
+mem_heap_extra_B=56
+mem_stacks_B=0
+heap_tree=detailed
+n7: 854752 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x10948F: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 156256 0x10B6CB: void std::vector<Detection, std::allocator<Detection> >::_M_realloc_insert<Detection const&>(__gnu_cxx::__normal_iterator<Detection*, std::vector<Detection, std::allocator<Detection> > >, Detection const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 156256 0x10B35F: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 156256 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 73728 0x490E38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFDAA: ???
+        n0: 73728 0x1FFEFFFDB9: ???
+ n1: 2048 0x10C345: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 2048 0x10C1D4: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 2048 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 128 0x10B7D7: std::_Rb_tree_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > std::_Rb_tree<float, std::pair<float const, std::vector<Detection, std::allocator<Detection> > >, std::_Select1st<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, std::less<float>, std::allocator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > >::_M_emplace_hint_unique<float&, std::vector<Detection, std::allocator<Detection> > >(std::_Rb_tree_const_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, float&, std::vector<Detection, std::allocator<Detection> >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 128 0x10AAE0: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 128 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B985E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9700B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8957A: fread (iofread.c:38)
+     n1: 0 0x10C0B9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+      n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B88F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10C096: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+    n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+#-----------
+snapshot=48
+#-----------
+time=891780647
+mem_heap_B=856576
+mem_heap_extra_B=56
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=49
+#-----------
+time=913119440
+mem_heap_B=698432
+mem_heap_extra_B=32
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=50
+#-----------
+time=925789314
+mem_heap_B=743960
+mem_heap_extra_B=144
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=51
+#-----------
+time=938566778
+mem_heap_B=742336
+mem_heap_extra_B=64
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=52
+#-----------
+time=951451663
+mem_heap_B=698432
+mem_heap_extra_B=32
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=53
+#-----------
+time=965538869
+mem_heap_B=737408
+mem_heap_extra_B=48
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=54
+#-----------
+time=1003037429
+mem_heap_B=878592
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=55
+#-----------
+time=1029518852
+mem_heap_B=897936
+mem_heap_extra_B=128
+mem_stacks_B=0
+heap_tree=detailed
+n7: 897936 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x10948F: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 199120 0x10B6CB: void std::vector<Detection, std::allocator<Detection> >::_M_realloc_insert<Detection const&>(__gnu_cxx::__normal_iterator<Detection*, std::vector<Detection, std::allocator<Detection> > >, Detection const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 199120 0x10B35F: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 199120 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 73728 0x490E38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFDAA: ???
+        n0: 73728 0x1FFEFFFDB9: ???
+ n1: 2048 0x10C345: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 2048 0x10C1D4: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 2048 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 448 0x10B7D7: std::_Rb_tree_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > std::_Rb_tree<float, std::pair<float const, std::vector<Detection, std::allocator<Detection> > >, std::_Select1st<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, std::less<float>, std::allocator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > >::_M_emplace_hint_unique<float&, std::vector<Detection, std::allocator<Detection> > >(std::_Rb_tree_const_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, float&, std::vector<Detection, std::allocator<Detection> >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 448 0x10AAE0: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 448 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B985E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9700B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8957A: fread (iofread.c:38)
+     n1: 0 0x10C0B9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+      n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B88F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10C096: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+    n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+#-----------
+snapshot=56
+#-----------
+time=1053234585
+mem_heap_B=909120
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=57
+#-----------
+time=1081495967
+mem_heap_B=905776
+mem_heap_extra_B=112
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=58
+#-----------
+time=1106437533
+mem_heap_B=903280
+mem_heap_extra_B=96
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=59
+#-----------
+time=1130839951
+mem_heap_B=894400
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=60
+#-----------
+time=1152399607
+mem_heap_B=895616
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=61
+#-----------
+time=1183689466
+mem_heap_B=898048
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=62
+#-----------
+time=1215400676
+mem_heap_B=874944
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=63
+#-----------
+time=1244810169
+mem_heap_B=894400
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=64
+#-----------
+time=1271343440
+mem_heap_B=893120
+mem_heap_extra_B=64
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=65
+#-----------
+time=1302808436
+mem_heap_B=876832
+mem_heap_extra_B=96
+mem_stacks_B=0
+heap_tree=detailed
+n7: 876832 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x10948F: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 178144 0x10B6CB: void std::vector<Detection, std::allocator<Detection> >::_M_realloc_insert<Detection const&>(__gnu_cxx::__normal_iterator<Detection*, std::vector<Detection, std::allocator<Detection> > >, Detection const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 178144 0x10B35F: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 178144 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 73728 0x490E38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFDAA: ???
+        n0: 73728 0x1FFEFFFDB9: ???
+ n1: 2048 0x10C345: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 2048 0x10C1D4: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 2048 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 320 0x10B7D7: std::_Rb_tree_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > std::_Rb_tree<float, std::pair<float const, std::vector<Detection, std::allocator<Detection> > >, std::_Select1st<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, std::less<float>, std::allocator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > > >::_M_emplace_hint_unique<float&, std::vector<Detection, std::allocator<Detection> > >(std::_Rb_tree_const_iterator<std::pair<float const, std::vector<Detection, std::allocator<Detection> > > >, float&, std::vector<Detection, std::allocator<Detection> >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+  n1: 320 0x10AAE0: nms_orig(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+   n0: 320 0x109528: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B985E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9700B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8957A: fread (iofread.c:38)
+     n1: 0 0x10C0B9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+      n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+ n1: 0 0x4B88F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B88F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10C096: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+    n0: 0 0x109473: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-orig)
+#-----------
+snapshot=66
+#-----------
+time=1333626946
+mem_heap_B=874336
+mem_heap_extra_B=80
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=67
+#-----------
+time=1364226820
+mem_heap_B=873664
+mem_heap_extra_B=64
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=68
+#-----------
+time=1390624720
+mem_heap_B=875616
+mem_heap_extra_B=96
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=69
+#-----------
+time=1416905905
+mem_heap_B=896896
+mem_heap_extra_B=96
+mem_stacks_B=0
+heap_tree=empty
