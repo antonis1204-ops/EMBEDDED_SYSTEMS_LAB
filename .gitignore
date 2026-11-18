@@ -4,3 +4,5 @@ Source_codes/yolo_nms/m.out
 # Packages of the lab part (scripts/board_run.sh): the results go to runs/ unpacked
 lab2.tar.gz
 lab2_results.tar.gz
+# Settings that VS Code writes on its own when the folder is opened (e.g. by the CMake Tools extension)
+.vscode/
