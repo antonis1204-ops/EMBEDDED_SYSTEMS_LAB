@@ -1,0 +1,11 @@
+ms_print output                                      peak  useful-heap B      nms B     rest B
+ms_print_orig.txt                                      18        994,304    295,936    698,368
+ms_print-double_linked_list-glibc.txt                  24        855,040    156,672    698,368
+ms_print-double_linked_list_no_sentinel-glibc.txt      24        853,984    155,616    698,368
+ms_print-roving_double_linked_list-glibc.txt           23        855,136    156,768    698,368
+ms_print-roving_double_linked_list_no_sentinel-glibc.txt   24        854,080    155,712    698,368
+ms_print-roving_single_linked_list-glibc.txt           22        847,696    149,328    698,368
+ms_print-roving_single_linked_list_no_sentinel-glibc.txt   23        846,688    148,320    698,368
+ms_print-single_linked_list-glibc.txt                  22        847,600    149,232    698,368
+ms_print-single_linked_list_no_sentinel-glibc.txt      22        846,592    148,224    698,368
+ms_print-vector-glibc.txt                              19        994,360    295,992    698,368
