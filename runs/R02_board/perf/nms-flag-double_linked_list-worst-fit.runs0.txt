@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:27:46 2105
+
+
+ Performance counter stats for './bin/nms-flag-double_linked_list-worst-fit input=data/detrac_y5s_640.bin runs=0' (20 runs):
+
+           160,530      l2d_cache_refill:u                                            ( +-  0.04% )
+
+         0.0427580 +- 0.0000227 seconds time elapsed  ( +-  0.05% )
+

@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:26:21 2105
+
+
+ Performance counter stats for './bin/nms-flag-single_linked_list_no_sentinel-first-fit input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           345,859      l2d_cache_refill:u                                            ( +-  0.04% )
+
+         0.1117497 +- 0.0000514 seconds time elapsed  ( +-  0.05% )
+

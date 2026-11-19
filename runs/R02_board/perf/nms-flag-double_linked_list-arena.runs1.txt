@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:25:53 2105
+
+
+ Performance counter stats for './bin/nms-flag-double_linked_list-arena input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           346,011      l2d_cache_refill:u                                            ( +-  0.04% )
+
+         0.1168313 +- 0.0000281 seconds time elapsed  ( +-  0.02% )
+

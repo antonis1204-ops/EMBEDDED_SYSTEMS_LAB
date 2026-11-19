@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:23:08 2105
+
+
+ Performance counter stats for './bin/nms-roving_double_linked_list_no_sentinel-glibc input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           346,364      l2d_cache_refill:u                                            ( +-  0.04% )
+
+         0.1298365 +- 0.0000773 seconds time elapsed  ( +-  0.06% )
+

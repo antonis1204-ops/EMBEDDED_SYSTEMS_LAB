@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:25:45 2105
+
+
+ Performance counter stats for './bin/nms-flag-roving_double_linked_list_no_sentinel-worst-fit input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           346,699      l2d_cache_refill:u                                            ( +-  0.03% )
+
+         0.1128920 +- 0.0000267 seconds time elapsed  ( +-  0.02% )
+

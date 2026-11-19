@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:23:24 2105
+
+
+ Performance counter stats for './bin/nms-roving_single_linked_list-worst-fit input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           346,097      l2d_cache_refill:u                                            ( +-  0.03% )
+
+         0.1289924 +- 0.0000608 seconds time elapsed  ( +-  0.05% )
+

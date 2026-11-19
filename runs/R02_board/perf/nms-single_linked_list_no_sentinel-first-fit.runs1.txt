@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:24:24 2105
+
+
+ Performance counter stats for './bin/nms-single_linked_list_no_sentinel-first-fit input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           346,900      l2d_cache_refill:u                                            ( +-  0.03% )
+
+         0.1252723 +- 0.0000646 seconds time elapsed  ( +-  0.05% )
+

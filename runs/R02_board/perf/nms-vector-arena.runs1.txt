@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:23:38 2105
+
+
+ Performance counter stats for './bin/nms-vector-arena input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           371,056      l2d_cache_refill:u                                            ( +-  0.14% )
+
+         0.3986363 +- 0.0000646 seconds time elapsed  ( +-  0.02% )
+

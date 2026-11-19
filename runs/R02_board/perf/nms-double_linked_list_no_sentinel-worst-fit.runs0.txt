@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:27:07 2105
+
+
+ Performance counter stats for './bin/nms-double_linked_list_no_sentinel-worst-fit input=data/detrac_y5s_640.bin runs=0' (20 runs):
+
+           160,740      l2d_cache_refill:u                                            ( +-  0.07% )
+
+         0.0427792 +- 0.0000466 seconds time elapsed  ( +-  0.11% )
+

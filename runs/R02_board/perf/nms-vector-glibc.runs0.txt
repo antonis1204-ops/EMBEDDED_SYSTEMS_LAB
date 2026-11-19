@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:26:53 2105
+
+
+ Performance counter stats for './bin/nms-vector-glibc input=data/detrac_y5s_640.bin runs=0' (20 runs):
+
+           160,464      l2d_cache_refill:u                                            ( +-  0.05% )
+
+         0.0429321 +- 0.0000346 seconds time elapsed  ( +-  0.08% )
+

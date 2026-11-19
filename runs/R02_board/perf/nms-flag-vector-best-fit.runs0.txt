@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:28:09 2105
+
+
+ Performance counter stats for './bin/nms-flag-vector-best-fit input=data/detrac_y5s_640.bin runs=0' (20 runs):
+
+           160,410      l2d_cache_refill:u                                            ( +-  0.06% )
+
+         0.0428969 +- 0.0000376 seconds time elapsed  ( +-  0.09% )
+

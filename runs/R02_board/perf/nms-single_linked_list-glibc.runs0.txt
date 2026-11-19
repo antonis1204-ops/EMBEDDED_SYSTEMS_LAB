@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:26:54 2105
+
+
+ Performance counter stats for './bin/nms-single_linked_list-glibc input=data/detrac_y5s_640.bin runs=0' (20 runs):
+
+           160,193      l2d_cache_refill:u                                            ( +-  0.08% )
+
+         0.0427691 +- 0.0000395 seconds time elapsed  ( +-  0.09% )
+

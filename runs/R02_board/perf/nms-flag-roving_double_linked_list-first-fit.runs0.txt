@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:28:05 2105
+
+
+ Performance counter stats for './bin/nms-flag-roving_double_linked_list-first-fit input=data/detrac_y5s_640.bin runs=0' (20 runs):
+
+           161,298      l2d_cache_refill:u                                            ( +-  0.08% )
+
+         0.0427993 +- 0.0000275 seconds time elapsed  ( +-  0.06% )
+

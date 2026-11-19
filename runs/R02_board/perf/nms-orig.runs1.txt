@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:22:32 2105
+
+
+ Performance counter stats for './bin/nms-orig input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           345,682      l2d_cache_refill:u                                            ( +-  0.02% )
+
+          0.391667 +- 0.000111 seconds time elapsed  ( +-  0.03% )
+

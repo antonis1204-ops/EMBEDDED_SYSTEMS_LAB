@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:27:39 2105
+
+
+ Performance counter stats for './bin/nms-flag-roving_double_linked_list-glibc input=data/detrac_y5s_640.bin runs=0' (20 runs):
+
+           160,284      l2d_cache_refill:u                                            ( +-  0.08% )
+
+          0.042898 +- 0.000216 seconds time elapsed  ( +-  0.50% )
+

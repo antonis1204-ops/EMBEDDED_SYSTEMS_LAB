@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:25:18 2105
+
+
+ Performance counter stats for './bin/nms-flag-double_linked_list_no_sentinel-glibc input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           346,540      l2d_cache_refill:u                                            ( +-  0.06% )
+
+         0.1377745 +- 0.0000327 seconds time elapsed  ( +-  0.02% )
+

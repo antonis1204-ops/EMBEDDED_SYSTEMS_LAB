@@ -1,0 +1,51 @@
+Linux pynq 6.6.10-xilinx-v2024.1-gd764a4a53410 #1 SMP Sat Apr 27 05:22:24 UTC 2024 aarch64 aarch64 aarch64 GNU/Linux
+PRETTY_NAME="PynqLinux, based on Ubuntu 22.04"
+Architecture:                       aarch64
+CPU op-mode(s):                     32-bit, 64-bit
+Byte Order:                         Little Endian
+CPU(s):                             4
+On-line CPU(s) list:                0-3
+Vendor ID:                          ARM
+Model name:                         Cortex-A53
+Model:                              4
+Thread(s) per core:                 1
+Core(s) per cluster:                4
+Socket(s):                          -
+Cluster(s):                         1
+Stepping:                           r0p4
+CPU max MHz:                        1199.9990
+CPU min MHz:                        299.9990
+BogoMIPS:                           66.66
+Flags:                              fp asimd aes pmull sha1 sha2 crc32 cpuid
+Vulnerability Gather data sampling: Not affected
+Vulnerability Itlb multihit:        Not affected
+Vulnerability L1tf:                 Not affected
+Vulnerability Mds:                  Not affected
+Vulnerability Meltdown:             Not affected
+Vulnerability Mmio stale data:      Not affected
+Vulnerability Retbleed:             Not affected
+Vulnerability Spec rstack overflow: Not affected
+Vulnerability Spec store bypass:    Not affected
+Vulnerability Spectre v1:           Mitigation; __user pointer sanitization
+Vulnerability Spectre v2:           Not affected
+Vulnerability Srbds:                Not affected
+Vulnerability Tsx async abort:      Not affected
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       234Mi       3.2Gi       3.0Mi       400Mi       3.5Gi
+Swap:          511Mi          0B       511Mi
+cat: /sys/devices/system/cpu/cpu0/cache/index0/size: No such file or directory
+cache: level 1, Data, 
+cat: /sys/devices/system/cpu/cpu0/cache/index1/size: No such file or directory
+cache: level 1, Instruction, 
+cat: /sys/devices/system/cpu/cpu0/cache/index2/size: No such file or directory
+cache: level 2, Unified, 
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies:299999 399999 599999 1199999 
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors:userspace 
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq:1199999
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_driver:cpufreq-dt
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor:userspace
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq:1199999
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq:299999
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_setspeed:1199999
+g++ (Ubuntu 11.2.0-19ubuntu1) 11.2.0
+perf version 5.15.30

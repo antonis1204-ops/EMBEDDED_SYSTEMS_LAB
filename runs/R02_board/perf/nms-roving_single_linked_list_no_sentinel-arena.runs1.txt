@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:24:01 2105
+
+
+ Performance counter stats for './bin/nms-roving_single_linked_list_no_sentinel-arena input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           346,519      l2d_cache_refill:u                                            ( +-  0.04% )
+
+         0.1277290 +- 0.0000377 seconds time elapsed  ( +-  0.03% )
+

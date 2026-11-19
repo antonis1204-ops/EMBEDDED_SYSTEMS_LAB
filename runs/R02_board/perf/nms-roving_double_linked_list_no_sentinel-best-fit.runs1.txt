@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:24:59 2105
+
+
+ Performance counter stats for './bin/nms-roving_double_linked_list_no_sentinel-best-fit input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           347,465      l2d_cache_refill:u                                            ( +-  0.03% )
+
+          0.109043 +- 0.000225 seconds time elapsed  ( +-  0.21% )
+

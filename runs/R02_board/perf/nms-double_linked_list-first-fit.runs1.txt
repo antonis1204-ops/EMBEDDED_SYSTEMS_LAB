@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:24:17 2105
+
+
+ Performance counter stats for './bin/nms-double_linked_list-first-fit input=data/detrac_y5s_640.bin runs=1' (20 runs):
+
+           347,360      l2d_cache_refill:u                                            ( +-  0.03% )
+
+         0.1074607 +- 0.0000240 seconds time elapsed  ( +-  0.02% )
+

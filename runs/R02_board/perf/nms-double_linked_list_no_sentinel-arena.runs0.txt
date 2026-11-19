@@ -1,0 +1,9 @@
+# started on Tue Dec 15 01:27:16 2105
+
+
+ Performance counter stats for './bin/nms-double_linked_list_no_sentinel-arena input=data/detrac_y5s_640.bin runs=0' (20 runs):
+
+           159,336      l2d_cache_refill:u                                            ( +-  0.09% )
+
+         0.0426576 +- 0.0000287 seconds time elapsed  ( +-  0.07% )
+
