@@ -23,9 +23,14 @@ struct arena {
 
     static void* malloc(std::size_t size) {
         size = (size + 15) / 16 * 16;  // keeps every block aligned to 16 bytes; no header is needed
+        // Not enough room left in the current chunk: go on to the next one, which is mapped if
+        // there is none. A chunk too small for this block is skipped.
         while (!current || used + size > current->size) {
-            chunk* next = current ? current->next : first;
-            current = next ? next : map(size);  // a chunk too small for this block is skipped
+            chunk* next;
+            if (current) next = current->next;
+            else next = first;  // only for the very first malloc
+            if (!next) next = map(size);
+            current = next;
             used = sizeof(chunk);
         }
         void* block = (char*)current + used;
@@ -62,7 +67,9 @@ struct arena {
 #endif
         added->next = nullptr;
         added->size = bytes;
-        (current ? current->next : first) = added;  // map() is only called when current is the last chunk
+        // map() is called only when current is the last chunk (or there is no chunk yet)
+        if (current) current->next = added;
+        else first = added;
         return added;
     }
 

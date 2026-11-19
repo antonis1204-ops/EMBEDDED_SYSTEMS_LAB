@@ -15,7 +15,7 @@ nms-vector-best-fit: how often each value comes out also changes.
 nms-vector-best-fit-stats with ASLR off:  10 mmap_bytes=335872 malloc_bytes=295616;
 nms-single_linked_list_no_sentinel-first-fit-stats with ASLR off:  10 mmap_bytes=163840 malloc_bytes=162640;
 
-3) Why: a copy of free_list_allocator.hpp that logs, for every mmap, whether the new piece ends right where the previous
+3) Why: a copy of the allocator (then free_list_allocator.hpp, now first_fit/best_fit_allocator.hpp) that logs, for every mmap, whether the new piece ends right where the previous
 piece starts ("right-below-previous": insert() merges them into one free block) or not ("apart").
 nms-vector-best-fit-stats, 6 runs:
 mmap_bytes=446464 :  1 apart  1 first  8 right-below-previous  | apart: 4096

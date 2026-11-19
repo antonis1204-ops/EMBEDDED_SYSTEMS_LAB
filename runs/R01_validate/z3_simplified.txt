@@ -1,0 +1,8 @@
+R01 (Claude, x86-64, 19/11): first fit / best fit rewritten as self-contained files (like the given worst fit, without
+the shared template), arena with plain if/else. Checks:
+- validate: scripts/validate_all.sh worst-fit arena first-fit best-fit (36) and -DNMS_FLAG glibc + the 4 (45): 81/81 OK
+- allocator_stress.cpp, old code vs new code, with ASLR off (setarch -R): identical output
+- the 72 -stats executables, old code vs new code, with ASLR off: the same mmap_bytes and malloc_bytes in all 72
+- mutation (best fit without taking a whole block out of the list): the stress test never reaches OK (hangs, timeout)
+- scripts/board_run.sh (simplified, same behavior) with a fake perf: full run in 241 s (253 builds, 90 OK, 720 stats lines,
+  273 time + 182 perf files); after deleting one time and one perf file, a second run measured only those two.

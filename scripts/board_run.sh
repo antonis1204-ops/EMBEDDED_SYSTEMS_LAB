@@ -9,57 +9,66 @@
 # skipped: `scripts/board_run.sh /tmp/dry_run` is a dry run that keeps its results out of runs/.
 source "$(dirname "$0")/ddts.sh"
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
-OUT=$(mkdir -p "${1:-$ROOT/runs/R02_board}" && cd "${1:-$ROOT/runs/R02_board}" && pwd)
+OUT=${1:-$ROOT/runs/R02_board}
+mkdir -p "$OUT/time" "$OUT/perf"
+OUT=$(cd "$OUT" && pwd)  # the full path, because of the cd below
 IN=data/detrac_y5s_640.bin
 OWN="worst-fit arena first-fit best-fit"
 PERF=$(command -v perf || echo "$HOME/.local/bin/perf")  # install_perf.sh puts it in ~/.local/bin
 cd "$ROOT/Source_codes/yolo_nms" || exit 1
-mkdir -p "$OUT/time" "$OUT/perf"
-exec >> "$OUT/run.log" 2>&1
+exec >> "$OUT/run.log" 2>&1  # everything below is written to run.log
 
-log() { printf '[%3d min] %s\n' $((SECONDS / 60)) "$*"; }
+log() { echo "[$((SECONDS / 60)) min] $*"; }
 pack() { tar czf "$ROOT/lab2_results.tar.gz" --exclude "*.tmp" -C "$(dirname "$OUT")" "$(basename "$OUT")"; }
 
-# The 91 measured executables (questions 1, 2, 3 and 4), as: <name> <build.sh arguments>
+# The 91 measured executables (questions 1, 2, 3 and 4), one per line: <name> <build.sh arguments>
 measured() {
   echo "nms-orig orig"
-  for f in "" -DNMS_FLAG; do
-    for a in glibc $OWN; do
-      for d in $DDTS; do echo "nms${f:+-flag}-$d-$a $d $a $f"; done
+  for flag in "" -DNMS_FLAG; do
+    if [ -z "$flag" ]; then prefix=nms; else prefix=nms-flag; fi
+    for alloc in glibc $OWN; do
+      for ddt in $DDTS; do echo "$prefix-$ddt-$alloc $ddt $alloc $flag"; done
     done
   done
 }
-# For each one except the original, a -validate build and, for our allocators, a -stats build: 253 in all
+# For each one except the original, also a -validate build and, for our allocators, a -stats build:
+# 91 + 90 + 72 = 253 in all
 builds() {
   measured | while read name args; do
     echo "$name $args"
-    [ "$name" = nms-orig ] && continue
+    if [ "$name" = nms-orig ]; then continue; fi
     echo "$name-validate $args -DVALIDATE"
     case $name in *-glibc) ;; *) echo "$name-stats $args -DALLOC_STATS";; esac
   done
 }
 
 log "start, results in $OUT"
-[ -s "$OUT/board_info.txt" ] || {
-  uname -a; grep PRETTY_NAME /etc/os-release; lscpu; free -h
-  grep . /sys/devices/system/cpu/cpu0/cache/index*/{level,type,size}
-  grep . /sys/devices/system/cpu/cpu0/cpufreq/scaling_{governor,min_freq,max_freq,cur_freq}
-  g++ --version | head -1; "$PERF" --version
-} > "$OUT/board_info.txt" 2>&1
+if [ ! -s "$OUT/board_info.txt" ]; then
+  {
+    uname -a; grep PRETTY_NAME /etc/os-release; lscpu; free -h
+    for cache in /sys/devices/system/cpu/cpu0/cache/index*; do
+      echo "cache: level $(cat $cache/level), $(cat $cache/type), $(cat $cache/size)"
+    done
+    grep . /sys/devices/system/cpu/cpu0/cpufreq/scaling_*
+    g++ --version | head -1; "$PERF" --version
+  } > "$OUT/board_info.txt" 2>&1
+fi
 
+# xargs runs build.sh once per line, as many at a time as the board has cores (nproc)
 log "build, $(nproc) at a time (the binaries already in bin/ are kept)"
-builds | while read name args; do [ -x "bin/$name" ] || echo "$args"; done |
-  xargs -r -P "$(nproc)" -L 1 ./build.sh >> "$OUT/build.log" 2>&1
-missing=$(builds | while read name args; do [ -x "bin/$name" ] || echo "$name"; done)
-[ -z "$missing" ] || { log "build FAILED, see build.log: $missing"; exit 1; }
+builds | while read name args; do
+  if [ ! -x "bin/$name" ]; then echo "$args"; fi
+done | xargs -r -P "$(nproc)" -L 1 ./build.sh >> "$OUT/build.log" 2>&1
+missing=$(builds | while read name args; do if [ ! -x "bin/$name" ]; then echo "$name"; fi; done)
+if [ -n "$missing" ]; then log "build FAILED, see build.log: $missing"; exit 1; fi
 
 log "validate (90)"
 measured | while read name args; do
-  [ "$name" = nms-orig ] && continue
+  if [ "$name" = nms-orig ]; then continue; fi
   echo "$name $(./bin/$name-validate input=$IN | grep validate || echo 'no validate line (crash?)')"
 done > "$OUT/validate.txt"
 failed=$(grep -vc 'validate: OK' "$OUT/validate.txt")
-[ "$failed" = 0 ] || { log "validate FAILED in $failed, see validate.txt: nothing is measured"; exit 1; }
+if [ "$failed" != 0 ]; then log "validate FAILED in $failed, see validate.txt: nothing is measured"; exit 1; fi
 
 # 10 runs each: where Linux places each new mmap (random, ASLR) decides whether it lands next to the
 # previous one and merges with it, so the counters of first/best fit can change from run to run.
@@ -70,23 +79,42 @@ measured | while read name args; do
 done > "$OUT/stats.txt"
 pack
 
-# Passes over all 91, so that every point has a value of each kind as early as possible:
-# time (runs=20), perf with runs=1 and with runs=0 (the misses outside nms, F01 p.7), then time twice more.
-for step in time1 perf1 perf0 time2 time3; do
-  [[ $step == perf* && ! -x $PERF ]] && { log "$step skipped: no perf"; continue; }
-  log "$step"
+# One execution with runs=20 of each of the 91: time/<name>.<rep>.txt (20 lines ms=...)
+time_pass() {
+  rep=$1
+  log "time$rep"
   n=0
   measured | while read name args; do
     n=$((n + 1))
-    if [[ $step == time* ]]; then f=$OUT/time/$name.${step#time}.txt; else f=$OUT/perf/$name.runs${step#perf}.txt; fi
-    [ -s "$f" ] && continue
-    log "$step $n/91 $name"
-    if [[ $step == time* ]]; then
-      ./bin/$name input=$IN runs=20 > "$f.tmp"
-    else
-      "$PERF" stat -r 20 -e l2d_cache_refill -o "$f.tmp" -- ./bin/$name input=$IN runs=${step#perf} > /dev/null
-    fi && mv "$f.tmp" "$f"
+    file=$OUT/time/$name.$rep.txt
+    if [ -s "$file" ]; then continue; fi  # already measured
+    log "time$rep $n/91 $name"
+    ./bin/$name input=$IN runs=20 > "$file.tmp" && mv "$file.tmp" "$file"
   done
   pack
-done
+}
+# perf stat -r 20 of each of the 91 with runs=1 or runs=0 (the misses outside nms, F01 p.7):
+# perf/<name>.runs<runs>.txt
+perf_pass() {
+  runs=$1
+  if [ ! -x "$PERF" ]; then log "perf$runs skipped: no perf"; return; fi
+  log "perf$runs"
+  n=0
+  measured | while read name args; do
+    n=$((n + 1))
+    file=$OUT/perf/$name.runs$runs.txt
+    if [ -s "$file" ]; then continue; fi  # already measured
+    log "perf$runs $n/91 $name"
+    "$PERF" stat -r 20 -e l2d_cache_refill -o "$file.tmp" -- ./bin/$name input=$IN runs=$runs > /dev/null &&
+      mv "$file.tmp" "$file"
+  done
+  pack
+}
+
+# In this order, so that every point has a value of each kind as early as possible
+time_pass 1
+perf_pass 1
+perf_pass 0
+time_pass 2
+time_pass 3
 log "done: $(ls "$OUT"/time | wc -l)/273 time files, $(ls "$OUT"/perf | wc -l)/182 perf files"
