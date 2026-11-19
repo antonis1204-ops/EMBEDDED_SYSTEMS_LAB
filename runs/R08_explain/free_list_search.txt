@@ -1,0 +1,61 @@
+R08 (Claude, x86-64, 19/11): how many free blocks each fit allocator looks at in every malloc, for all 18 builds
+(9 DDTs, with erase and with flags). NOT a measurement for the report's numbers: it explains them.
+Method: a copy of Source_codes/yolo_nms in which the search loop of first_fit::find(), best_fit::find() and of the
+malloc of the given worst fit counts the mallocs and the free blocks visited, printed at the end of the program.
+One run (runs=1), with the address randomization off (setarch -R), so that the free lists are the same every time.
+Format: <executable> | <allocator>: <mallocs>, <free blocks visited>, <visited per malloc>
+
+nms-vector-worst-fit | worst_fit: 5119 malloc, 14563 free blocks visited, 2.84 per malloc
+nms-single_linked_list-worst-fit | worst_fit: 76342 malloc, 353440 free blocks visited, 4.63 per malloc
+nms-double_linked_list-worst-fit | worst_fit: 76342 malloc, 353440 free blocks visited, 4.63 per malloc
+nms-roving_single_linked_list-worst-fit | worst_fit: 76342 malloc, 353440 free blocks visited, 4.63 per malloc
+nms-roving_double_linked_list-worst-fit | worst_fit: 76342 malloc, 353440 free blocks visited, 4.63 per malloc
+nms-single_linked_list_no_sentinel-worst-fit | worst_fit: 74970 malloc, 74969 free blocks visited, 1.00 per malloc
+nms-double_linked_list_no_sentinel-worst-fit | worst_fit: 74970 malloc, 74969 free blocks visited, 1.00 per malloc
+nms-roving_single_linked_list_no_sentinel-worst-fit | worst_fit: 74970 malloc, 74969 free blocks visited, 1.00 per malloc
+nms-roving_double_linked_list_no_sentinel-worst-fit | worst_fit: 74970 malloc, 74969 free blocks visited, 1.00 per malloc
+nms-vector-first-fit | first_fit: 5130 malloc, 5216 free blocks visited, 1.02 per malloc
+nms-single_linked_list-first-fit | first_fit: 76382 malloc, 76952 free blocks visited, 1.01 per malloc
+nms-double_linked_list-first-fit | first_fit: 76386 malloc, 76722 free blocks visited, 1.00 per malloc
+nms-roving_single_linked_list-first-fit | first_fit: 76382 malloc, 76952 free blocks visited, 1.01 per malloc
+nms-roving_double_linked_list-first-fit | first_fit: 76386 malloc, 76722 free blocks visited, 1.00 per malloc
+nms-single_linked_list_no_sentinel-first-fit | first_fit: 75010 malloc, 75463 free blocks visited, 1.01 per malloc
+nms-double_linked_list_no_sentinel-first-fit | first_fit: 75014 malloc, 75275 free blocks visited, 1.00 per malloc
+nms-roving_single_linked_list_no_sentinel-first-fit | first_fit: 75010 malloc, 75463 free blocks visited, 1.01 per malloc
+nms-roving_double_linked_list_no_sentinel-first-fit | first_fit: 75014 malloc, 75275 free blocks visited, 1.00 per malloc
+nms-vector-best-fit | best_fit: 5128 malloc, 22972 free blocks visited, 4.48 per malloc
+nms-single_linked_list-best-fit | best_fit: 76382 malloc, 228854 free blocks visited, 3.00 per malloc
+nms-double_linked_list-best-fit | best_fit: 76386 malloc, 228819 free blocks visited, 3.00 per malloc
+nms-roving_single_linked_list-best-fit | best_fit: 76382 malloc, 228854 free blocks visited, 3.00 per malloc
+nms-roving_double_linked_list-best-fit | best_fit: 76386 malloc, 228819 free blocks visited, 3.00 per malloc
+nms-single_linked_list_no_sentinel-best-fit | best_fit: 75010 malloc, 224945 free blocks visited, 3.00 per malloc
+nms-double_linked_list_no_sentinel-best-fit | best_fit: 75014 malloc, 224934 free blocks visited, 3.00 per malloc
+nms-roving_single_linked_list_no_sentinel-best-fit | best_fit: 75010 malloc, 224945 free blocks visited, 3.00 per malloc
+nms-roving_double_linked_list_no_sentinel-best-fit | best_fit: 75014 malloc, 224934 free blocks visited, 3.00 per malloc
+nms-flag-vector-worst-fit | worst_fit: 5805 malloc, 17172 free blocks visited, 2.96 per malloc
+nms-flag-single_linked_list-worst-fit | worst_fit: 77028 malloc, 357244 free blocks visited, 4.64 per malloc
+nms-flag-double_linked_list-worst-fit | worst_fit: 77028 malloc, 357244 free blocks visited, 4.64 per malloc
+nms-flag-roving_single_linked_list-worst-fit | worst_fit: 77028 malloc, 357244 free blocks visited, 4.64 per malloc
+nms-flag-roving_double_linked_list-worst-fit | worst_fit: 77028 malloc, 357244 free blocks visited, 4.64 per malloc
+nms-flag-single_linked_list_no_sentinel-worst-fit | worst_fit: 75656 malloc, 75655 free blocks visited, 1.00 per malloc
+nms-flag-double_linked_list_no_sentinel-worst-fit | worst_fit: 75656 malloc, 75655 free blocks visited, 1.00 per malloc
+nms-flag-roving_single_linked_list_no_sentinel-worst-fit | worst_fit: 75656 malloc, 75655 free blocks visited, 1.00 per malloc
+nms-flag-roving_double_linked_list_no_sentinel-worst-fit | worst_fit: 75656 malloc, 75655 free blocks visited, 1.00 per malloc
+nms-flag-vector-first-fit | first_fit: 5816 malloc, 5904 free blocks visited, 1.02 per malloc
+nms-flag-single_linked_list-first-fit | first_fit: 77069 malloc, 77524 free blocks visited, 1.01 per malloc
+nms-flag-double_linked_list-first-fit | first_fit: 77072 malloc, 77425 free blocks visited, 1.00 per malloc
+nms-flag-roving_single_linked_list-first-fit | first_fit: 77069 malloc, 77524 free blocks visited, 1.01 per malloc
+nms-flag-roving_double_linked_list-first-fit | first_fit: 77072 malloc, 77425 free blocks visited, 1.00 per malloc
+nms-flag-single_linked_list_no_sentinel-first-fit | first_fit: 75696 malloc, 76166 free blocks visited, 1.01 per malloc
+nms-flag-double_linked_list_no_sentinel-first-fit | first_fit: 75700 malloc, 75963 free blocks visited, 1.00 per malloc
+nms-flag-roving_single_linked_list_no_sentinel-first-fit | first_fit: 75696 malloc, 76166 free blocks visited, 1.01 per malloc
+nms-flag-roving_double_linked_list_no_sentinel-first-fit | first_fit: 75700 malloc, 75963 free blocks visited, 1.00 per malloc
+nms-flag-vector-best-fit | best_fit: 5814 malloc, 26725 free blocks visited, 4.60 per malloc
+nms-flag-single_linked_list-best-fit | best_fit: 77069 malloc, 230808 free blocks visited, 2.99 per malloc
+nms-flag-double_linked_list-best-fit | best_fit: 77072 malloc, 230835 free blocks visited, 3.00 per malloc
+nms-flag-roving_single_linked_list-best-fit | best_fit: 77069 malloc, 230808 free blocks visited, 2.99 per malloc
+nms-flag-roving_double_linked_list-best-fit | best_fit: 77072 malloc, 230835 free blocks visited, 3.00 per malloc
+nms-flag-single_linked_list_no_sentinel-best-fit | best_fit: 75696 malloc, 226896 free blocks visited, 3.00 per malloc
+nms-flag-double_linked_list_no_sentinel-best-fit | best_fit: 75700 malloc, 226950 free blocks visited, 3.00 per malloc
+nms-flag-roving_single_linked_list_no_sentinel-best-fit | best_fit: 75696 malloc, 226896 free blocks visited, 3.00 per malloc
+nms-flag-roving_double_linked_list_no_sentinel-best-fit | best_fit: 75700 malloc, 226950 free blocks visited, 3.00 per malloc
