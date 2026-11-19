@@ -1,0 +1,9 @@
+vector                                   sizeof(Dets) 32  map node  72 B
+single_linked_list                       sizeof(Dets) 32  map node  72 B
+double_linked_list                       sizeof(Dets) 32  map node  72 B
+roving_single_linked_list                sizeof(Dets) 48  map node  88 B
+roving_double_linked_list                sizeof(Dets) 48  map node  88 B
+single_linked_list_no_sentinel           sizeof(Dets) 24  map node  64 B
+double_linked_list_no_sentinel           sizeof(Dets) 24  map node  64 B
+roving_single_linked_list_no_sentinel    sizeof(Dets) 40  map node  80 B
+roving_double_linked_list_no_sentinel    sizeof(Dets) 40  map node  80 B

@@ -1,0 +1,509 @@
+--------------------------------------------------------------------------------
+Command:            ./bin/nms-vector-arena input=data/detrac_y5s_640.bin
+Massif arguments:   --threshold=0 --peak-inaccuracy=0 --massif-out-file=/tmp/claude-0/-home-user-EMBEDDED-SYSTEMS-LAB/0edd1067-9e0b-5043-a7ba-0c47dddd9421/scratchpad/mtest/m-vector-arena.out
+ms_print arguments: --threshold=0 /tmp/claude-0/-home-user-EMBEDDED-SYSTEMS-LAB/0edd1067-9e0b-5043-a7ba-0c47dddd9421/scratchpad/mtest/m-vector-arena.out
+--------------------------------------------------------------------------------
+
+
+    KB
+686.0^                                                                       #
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::::@:::::::::::::@::::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+     |:@::@::@@::::::::@:::::::::::@::::::::::::::@:::::: @:: ::: :: :: @: ::#
+   0 +----------------------------------------------------------------------->Gi
+     0                                                                   1.321
+
+Number of snapshots: 81
+ Detailed snapshots: [2, 3, 6, 10, 11, 23, 35, 55, 65, 75, 80 (peak)]
+
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  0              0                0                0             0            0
+  1     12,714,088          698,832          698,728           104            0
+  2     23,945,986          698,832          698,728           104            0
+99.99% (698,728B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.09% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.55% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.55% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.55% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.55% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.55% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.55% (73,728B) 0x1: ???
+|           ->10.55% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.55% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.05% (360B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.05% (360B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.05% (360B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  3     35,428,543          698,832          698,728           104            0
+99.99% (698,728B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.09% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.55% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.55% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.55% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.55% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.55% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.55% (73,728B) 0x1: ???
+|           ->10.55% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.55% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.05% (360B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.05% (360B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.05% (360B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  4     50,506,503          698,744          698,656            88            0
+  5     65,222,496          699,184          699,016           168            0
+  6     79,899,337          699,184          699,016           168            0
+99.98% (699,016B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.05% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.54% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.54% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.54% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.54% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.54% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.54% (73,728B) 0x1: ???
+|           ->10.54% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.54% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.09% (648B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.09% (648B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.09% (648B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  7     93,803,409          698,920          698,800           120            0
+  8    110,787,904          698,832          698,728           104            0
+  9    127,627,530          698,920          698,800           120            0
+ 10    142,834,112          699,008          698,872           136            0
+99.98% (698,872B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.07% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.55% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.55% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.55% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.55% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.55% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.55% (73,728B) 0x1: ???
+|           ->10.55% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.55% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.07% (504B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.07% (504B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.07% (504B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 11    158,132,776          698,920          698,800           120            0
+99.98% (698,800B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.08% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.55% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.55% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.55% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.55% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.55% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.55% (73,728B) 0x1: ???
+|           ->10.55% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.55% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.06% (432B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.06% (432B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.06% (432B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 12    173,311,565          698,832          698,728           104            0
+ 13    188,161,507          698,920          698,800           120            0
+ 14    203,605,157          698,920          698,800           120            0
+ 15    221,197,090          698,832          698,728           104            0
+ 16    238,537,708          699,008          698,872           136            0
+ 17    252,660,261          698,656          698,584            72            0
+ 18    267,756,879          698,744          698,656            88            0
+ 19    286,394,045          698,920          698,800           120            0
+ 20    303,498,868          699,008          698,872           136            0
+ 21    319,944,849          698,920          698,800           120            0
+ 22    335,766,666          698,832          698,728           104            0
+ 23    354,057,964          698,832          698,728           104            0
+99.99% (698,728B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.09% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.55% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.55% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.55% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.55% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.55% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.55% (73,728B) 0x1: ???
+|           ->10.55% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.55% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.05% (360B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.05% (360B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.05% (360B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 24    374,082,688          698,832          698,728           104            0
+ 25    389,298,160          698,832          698,728           104            0
+ 26    405,653,693          698,920          698,800           120            0
+ 27    422,043,571          699,008          698,872           136            0
+ 28    437,174,277          698,832          698,728           104            0
+ 29    454,908,357          698,920          698,800           120            0
+ 30    474,579,775          698,832          698,728           104            0
+ 31    494,304,072          698,832          698,728           104            0
+ 32    513,880,229          698,920          698,800           120            0
+ 33    539,096,836          698,832          698,728           104            0
+ 34    557,519,989          699,008          698,872           136            0
+ 35    577,964,752          698,920          698,800           120            0
+99.98% (698,800B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.08% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.55% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.55% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.55% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.55% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.55% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.55% (73,728B) 0x1: ???
+|           ->10.55% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.55% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.06% (432B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.06% (432B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.06% (432B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 36    596,891,934          698,920          698,800           120            0
+ 37    618,957,596          698,568          698,512            56            0
+ 38    632,323,218          698,744          698,656            88            0
+ 39    643,934,030          698,656          698,584            72            0
+ 40    655,896,704          698,656          698,584            72            0
+ 41    673,073,995          698,656          698,584            72            0
+ 42    685,809,538          698,744          698,656            88            0
+ 43    699,582,842          698,832          698,728           104            0
+ 44    717,752,577          698,656          698,584            72            0
+ 45    731,216,398          698,744          698,656            88            0
+ 46    741,665,834          698,656          698,584            72            0
+ 47    759,040,975          698,480          698,440            40            0
+ 48    779,901,177          698,480          698,440            40            0
+ 49    790,397,728          698,744          698,656            88            0
+ 50    808,748,783          698,480          698,440            40            0
+ 51    821,945,790          698,480          698,440            40            0
+ 52    837,768,849          698,392          698,368            24            0
+ 53    853,441,155          698,480          698,440            40            0
+ 54    865,673,329          698,480          698,440            40            0
+ 55    878,356,646          698,480          698,440            40            0
+99.99% (698,440B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.14% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.56% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.56% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.56% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.56% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.56% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.56% (73,728B) 0x1: ???
+|           ->10.56% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.56% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.01% (72B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.01% (72B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.01% (72B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 56    892,601,388          698,480          698,440            40            0
+ 57    907,290,129          698,480          698,440            40            0
+ 58    918,564,923          698,744          698,656            88            0
+ 59    929,573,811          698,568          698,512            56            0
+ 60    940,272,471          698,656          698,584            72            0
+ 61    951,445,714          698,480          698,440            40            0
+ 62    964,007,396          698,480          698,440            40            0
+ 63    974,798,876          698,480          698,440            40            0
+ 64  1,004,471,580          698,656          698,584            72            0
+ 65  1,030,936,683          698,920          698,800           120            0
+99.98% (698,800B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.08% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.55% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.55% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.55% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.55% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.55% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.55% (73,728B) 0x1: ???
+|           ->10.55% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.55% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.06% (432B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.06% (432B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.06% (432B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 66  1,054,638,703          698,832          698,728           104            0
+ 67  1,082,892,488          698,832          698,728           104            0
+ 68  1,107,819,569          698,744          698,656            88            0
+ 69  1,132,201,309          698,656          698,584            72            0
+ 70  1,153,745,012          698,656          698,584            72            0
+ 71  1,185,034,492          698,656          698,584            72            0
+ 72  1,216,759,347          698,656          698,584            72            0
+ 73  1,246,164,318          698,656          698,584            72            0
+ 74  1,272,695,378          698,568          698,512            56            0
+ 75  1,304,173,287          698,744          698,656            88            0
+99.99% (698,656B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.10% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.55% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.55% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.55% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.55% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.55% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.55% (73,728B) 0x1: ???
+|           ->10.55% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.55% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.04% (288B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.04% (288B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.04% (288B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 76  1,335,005,984          698,656          698,584            72            0
+ 77  1,365,615,515          698,568          698,512            56            0
+ 78  1,392,004,034          698,744          698,656            88            0
+ 79  1,418,273,272          698,744          698,656            88            0
+ 80  1,418,276,723          702,496          702,464            32            0
+100.00% (702,464B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->88.63% (622,592B) 0x10951F: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| 
+->10.50% (73,728B) 0x491338E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.50% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.50% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.50% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.50% (73,728B) 0x401F59F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.50% (73,728B) 0x1: ???
+|           ->10.50% (73,728B) 0x1FFEFFEA12: ???
+|             ->10.50% (73,728B) 0x1FFEFFEA29: ???
+|               
+->00.58% (4,096B) 0x4B8D294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.58% (4,096B) 0x4B9D603: _IO_doallocbuf (genops.c:347)
+|   ->00.58% (4,096B) 0x4B9B06F: _IO_file_overflow@@GLIBC_2.2.5 (fileops.c:745)
+|   | ->00.58% (4,096B) 0x4B9BB8E: _IO_new_file_xsputn (fileops.c:1244)
+|   |   ->00.58% (4,096B) 0x4B9BB8E: _IO_file_xsputn@@GLIBC_2.2.5 (fileops.c:1197)
+|   |     ->00.58% (4,096B) 0x4B68CC8: __printf_buffer_flush_to_file (printf_buffer_to_file.c:59)
+|   |       ->00.58% (4,096B) 0x4B68CC8: __printf_buffer_to_file_done (printf_buffer_to_file.c:120)
+|   |         ->00.58% (4,096B) 0x4B73742: __vfprintf_internal (vfprintf-internal.c:1545)
+|   |           ->00.58% (4,096B) 0x4C3FC9C: __printf_chk (printf_chk.c:33)
+|   |             ->00.58% (4,096B) 0x1095F0: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   |               
+|   ->00.00% (0B) 0x4B9C02B: _IO_file_xsgetn (fileops.c:1288)
+|     ->00.00% (0B) 0x4B8E57A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10EE49: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|         ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|           
+->00.29% (2,048B) 0x10F0D5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.29% (2,048B) 0x10EF64: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.29% (2,048B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x10EAE7: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, arena> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, arena> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, arena> > >, float&, DDTLibrary::Vector<Detection, arena>&&) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+| ->00.00% (0B) 0x10AF5F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|   ->00.00% (0B) 0x1095B8: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+|     
+->00.00% (0B) 0x4B8DF5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B8DF5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10EE26: load(char const*) (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+      ->00.00% (0B) 0x109503: main (in /home/user/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-vector-arena)
+        

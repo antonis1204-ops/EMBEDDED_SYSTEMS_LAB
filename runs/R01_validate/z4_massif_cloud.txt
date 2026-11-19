@@ -1,0 +1,12 @@
+R01 (Claude, x86-64, 19/11): cross-check of R06 (question 4, flags, glibc), scripts/massif_all.sh <dir> -DNMS_FLAG glibc.
+Each list = its Z2 value (R04) + 643 B (flags of class 2 of frame 44, all nodes still alive); vector unchanged.
+ms_print output                                                peak  useful-heap B      nms B     rest B
+ms_print-flag-double_linked_list-glibc.txt                       23        855,683    157,315    698,368
+ms_print-flag-double_linked_list_no_sentinel-glibc.txt           24        854,627    156,259    698,368
+ms_print-flag-roving_double_linked_list-glibc.txt                23        855,779    157,411    698,368
+ms_print-flag-roving_double_linked_list_no_sentinel-glibc.txt    24        854,723    156,355    698,368
+ms_print-flag-roving_single_linked_list-glibc.txt                23        848,339    149,971    698,368
+ms_print-flag-roving_single_linked_list_no_sentinel-glibc.txt    23        847,331    148,963    698,368
+ms_print-flag-single_linked_list-glibc.txt                       23        848,243    149,875    698,368
+ms_print-flag-single_linked_list_no_sentinel-glibc.txt           23        847,235    148,867    698,368
+ms_print-flag-vector-glibc.txt                                   18        994,360    295,992    698,368
