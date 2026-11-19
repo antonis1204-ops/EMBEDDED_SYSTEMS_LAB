@@ -1,0 +1,21 @@
+R08 (Claude, x86-64, 19/11): time of each phase of nms(), with erase (Z2/Z3) and with flags (Z4). NOT the board: the
+absolute times are of the x86 machine (about 5 times faster than the board) and only the direction of each change is used
+in the report. Method: a copy of postprocess.cpp with std::chrono::steady_clock around the 4 phases of nms():
+insert (the loop that fills the map), sort (dets.sort() of every class), loop (the NMS loop, with erase or with flags),
+destroy (the end of nms(), where the map and its DDTs are destroyed and their memory freed). runs=20, address randomization
+off (setarch -R), mean per run.
+
+nms-double_linked_list_no_sentinel-arena           per run (ms): insert 1.75 sort 6.33 loop 4.80 destroy 0.04 total 12.93
+nms-flag-double_linked_list_no_sentinel-arena      per run (ms): insert 1.83 sort 6.21 loop 7.30 destroy 0.28 total 15.62
+nms-single_linked_list_no_sentinel-arena           per run (ms): insert 1.85 sort 4.06 loop 11.62 destroy 0.03 total 17.57
+nms-flag-single_linked_list_no_sentinel-arena      per run (ms): insert 1.76 sort 4.90 loop 8.70 destroy 0.32 total 15.68
+nms-double_linked_list_no_sentinel-first-fit       per run (ms): insert 1.45 sort 4.30 loop 7.84 destroy 0.14 total 13.74
+nms-flag-double_linked_list_no_sentinel-first-fit  per run (ms): insert 2.06 sort 5.78 loop 9.03 destroy 4.81 total 21.69
+nms-single_linked_list_no_sentinel-first-fit       per run (ms): insert 1.79 sort 3.76 loop 13.48 destroy 0.14 total 19.17
+nms-flag-single_linked_list_no_sentinel-first-fit  per run (ms): insert 1.64 sort 3.70 loop 6.91 destroy 4.23 total 16.47
+nms-double_linked_list_no_sentinel-glibc           per run (ms): insert 2.22 sort 5.15 loop 6.15 destroy 0.15 total 13.67
+nms-flag-double_linked_list_no_sentinel-glibc      per run (ms): insert 2.54 sort 5.05 loop 7.08 destroy 1.42 total 16.09
+nms-single_linked_list_no_sentinel-glibc           per run (ms): insert 2.92 sort 4.12 loop 12.64 destroy 0.17 total 19.85
+nms-flag-single_linked_list_no_sentinel-glibc      per run (ms): insert 2.82 sort 3.83 loop 7.22 destroy 1.42 total 15.28
+nms-vector-first-fit                               per run (ms): insert 2.70 sort 4.55 loop 19.51 destroy 0.04 total 26.81
+nms-flag-vector-first-fit                          per run (ms): insert 2.44 sort 4.92 loop 7.34 destroy 0.04 total 14.74
