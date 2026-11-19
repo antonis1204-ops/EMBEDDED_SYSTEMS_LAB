@@ -1,0 +1,927 @@
+desc: --threshold=0 --peak-inaccuracy=0 --massif-out-file=/home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/runs/R06_flags/massif/massif-flag-roving_double_linked_list-glibc.out
+cmd: ./bin/nms-flag-roving_double_linked_list-glibc input=data/detrac_y5s_640.bin
+time_unit: i
+#-----------
+snapshot=0
+#-----------
+time=0
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=1
+#-----------
+time=1958478
+mem_heap_B=73728
+mem_heap_extra_B=8
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=2
+#-----------
+time=2929291
+mem_heap_B=78424
+mem_heap_extra_B=40
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=3
+#-----------
+time=4573132
+mem_heap_B=78808
+mem_heap_extra_B=40
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=4
+#-----------
+time=6794546
+mem_heap_B=79320
+mem_heap_extra_B=40
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=5
+#-----------
+time=9572008
+mem_heap_B=81368
+mem_heap_extra_B=48
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=6
+#-----------
+time=9572211
+mem_heap_B=80344
+mem_heap_extra_B=40
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=7
+#-----------
+time=12495504
+mem_heap_B=76248
+mem_heap_extra_B=32
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=8
+#-----------
+time=14228315
+mem_heap_B=829943
+mem_heap_extra_B=12561
+mem_stacks_B=0
+heap_tree=detailed
+n11: 829943 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 129864 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 129864 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 840 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 840 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 840 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 440 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 440 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 440 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 431 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 431 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=9
+#-----------
+time=16400759
+mem_heap_B=818760
+mem_heap_extra_B=11528
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=10
+#-----------
+time=17738487
+mem_heap_B=832712
+mem_heap_extra_B=12872
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=11
+#-----------
+time=19431699
+mem_heap_B=831775
+mem_heap_extra_B=12737
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=12
+#-----------
+time=20867510
+mem_heap_B=831229
+mem_heap_extra_B=12699
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=13
+#-----------
+time=22310928
+mem_heap_B=825597
+mem_heap_extra_B=12163
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=14
+#-----------
+time=24250180
+mem_heap_B=752224
+mem_heap_extra_B=5176
+mem_stacks_B=0
+heap_tree=detailed
+n11: 752224 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 53088 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 53088 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 504 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 504 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 504 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 264 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 264 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 264 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=15
+#-----------
+time=25699733
+mem_heap_B=720896
+mem_heap_extra_B=2200
+mem_stacks_B=0
+heap_tree=detailed
+n11: 720896 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 21504 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 21504 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 672 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 672 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 672 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 352 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 352 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 352 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=16
+#-----------
+time=26715148
+mem_heap_B=750384
+mem_heap_extra_B=5016
+mem_stacks_B=0
+heap_tree=detailed
+n11: 750384 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 50736 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 50736 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 840 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 840 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 840 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 440 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 440 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 440 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=17
+#-----------
+time=27941135
+mem_heap_B=710728
+mem_heap_extra_B=1224
+mem_stacks_B=0
+heap_tree=detailed
+n11: 710728 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 11592 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 11592 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 504 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 504 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 504 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 264 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 264 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 264 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=18
+#-----------
+time=29496954
+mem_heap_B=833632
+mem_heap_extra_B=12952
+mem_stacks_B=0
+heap_tree=detailed
+n11: 833632 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 133728 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 133728 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 1008 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 1008 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 1008 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 528 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 528 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 528 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=19
+#-----------
+time=30907205
+mem_heap_B=748536
+mem_heap_extra_B=4840
+mem_stacks_B=0
+heap_tree=detailed
+n11: 748536 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 48888 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 48888 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 840 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 840 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 840 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 440 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 440 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 440 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=20
+#-----------
+time=32362566
+mem_heap_B=735512
+mem_heap_extra_B=3592
+mem_stacks_B=0
+heap_tree=detailed
+n11: 735512 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 36120 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 36120 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 672 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 672 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 672 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 352 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 352 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 352 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=21
+#-----------
+time=33874560
+mem_heap_B=789192
+mem_heap_extra_B=8712
+mem_stacks_B=0
+heap_tree=detailed
+n11: 789192 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 89544 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 89544 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 840 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 840 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 840 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 440 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 440 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 440 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=22
+#-----------
+time=35519363
+mem_heap_B=799024
+mem_heap_extra_B=9656
+mem_stacks_B=0
+heap_tree=detailed
+n11: 799024 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 99120 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 99120 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 1008 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 1008 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 1008 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 528 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 528 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 528 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=23
+#-----------
+time=37171765
+mem_heap_B=855779
+mem_heap_extra_B=15021
+mem_stacks_B=0
+heap_tree=peak
+n11: 855779 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 155232 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 155232 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 1008 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 1008 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 1008 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 643 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 643 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 528 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 528 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 528 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=24
+#-----------
+time=38072485
+mem_heap_B=800960
+mem_heap_extra_B=9848
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=25
+#-----------
+time=39823696
+mem_heap_B=738880
+mem_heap_extra_B=3928
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=26
+#-----------
+time=40820533
+mem_heap_B=731560
+mem_heap_extra_B=3208
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=27
+#-----------
+time=42778063
+mem_heap_B=771296
+mem_heap_extra_B=7000
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=28
+#-----------
+time=44900359
+mem_heap_B=778352
+mem_heap_extra_B=7672
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=29
+#-----------
+time=46113608
+mem_heap_B=774320
+mem_heap_extra_B=7288
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=30
+#-----------
+time=47321376
+mem_heap_B=775920
+mem_heap_extra_B=7448
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=31
+#-----------
+time=48725228
+mem_heap_B=758184
+mem_heap_extra_B=5736
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=32
+#-----------
+time=50073964
+mem_heap_B=778520
+mem_heap_extra_B=7688
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=33
+#-----------
+time=51177747
+mem_heap_B=756672
+mem_heap_extra_B=5592
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=34
+#-----------
+time=52536730
+mem_heap_B=752472
+mem_heap_extra_B=5192
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=35
+#-----------
+time=53926611
+mem_heap_B=785232
+mem_heap_extra_B=8312
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=36
+#-----------
+time=55379168
+mem_heap_B=717448
+mem_heap_extra_B=1864
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=37
+#-----------
+time=56843290
+mem_heap_B=739712
+mem_heap_extra_B=3992
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=38
+#-----------
+time=58463298
+mem_heap_B=748528
+mem_heap_extra_B=4824
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=39
+#-----------
+time=60056100
+mem_heap_B=710720
+mem_heap_extra_B=1208
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=40
+#-----------
+time=61617236
+mem_heap_B=716432
+mem_heap_extra_B=1752
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=41
+#-----------
+time=63302140
+mem_heap_B=737288
+mem_heap_extra_B=3784
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=42
+#-----------
+time=65330870
+mem_heap_B=846568
+mem_heap_extra_B=14184
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=43
+#-----------
+time=67264277
+mem_heap_B=767600
+mem_heap_extra_B=6648
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=44
+#-----------
+time=69157839
+mem_heap_B=844544
+mem_heap_extra_B=13976
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=45
+#-----------
+time=71183006
+mem_heap_B=710216
+mem_heap_extra_B=1160
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=46
+#-----------
+time=73298749
+mem_heap_B=774576
+mem_heap_extra_B=7320
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=47
+#-----------
+time=75443302
+mem_heap_B=838744
+mem_heap_extra_B=13416
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=48
+#-----------
+time=77402840
+mem_heap_B=836736
+mem_heap_extra_B=13240
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=49
+#-----------
+time=78249262
+mem_heap_B=705344
+mem_heap_extra_B=696
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=50
+#-----------
+time=78249493
+mem_heap_B=704168
+mem_heap_extra_B=584
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=51
+#-----------
+time=78249724
+mem_heap_B=702992
+mem_heap_extra_B=472
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=52
+#-----------
+time=78249955
+mem_heap_B=701816
+mem_heap_extra_B=360
+mem_stacks_B=0
+heap_tree=detailed
+n11: 701816 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 622592 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 73728 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x400571E: call_init.part.0 (dl-init.c:74)
+   n1: 73728 0x4005823: call_init (dl-init.c:120)
+    n1: 73728 0x4005823: _dl_init (dl-init.c:121)
+     n1: 73728 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+      n1: 73728 0x1: ???
+       n1: 73728 0x1FFEFFFD3A: ???
+        n0: 73728 0x1FFEFFFD69: ???
+ n1: 3192 0x10A0D3: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 3192 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 2048 0x10AE85: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 2048 0x10AD14: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 2048 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 168 0x10A9AB: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 168 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 168 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 88 0x10A987: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >, float&, DDTLibrary::List<DDTLibrary::dllRovingExtension<DDTLibrary::dll<DDTLibrary::listBase<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n1: 88 0x109FD2: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+   n0: 88 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x109F5A: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A3EA: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x10A678: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+  n0: 0 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 0 0x4B975E3: _IO_doallocbuf (genops.c:347)
+   n1: 0 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+    n1: 0 0x4B8857A: fread (iofread.c:38)
+     n1: 0 0x10ABF9: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+      n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+ n1: 0 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  n1: 0 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+   n1: 0 0x10ABD6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+    n0: 0 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-roving_double_linked_list-glibc)
+#-----------
+snapshot=53
+#-----------
+time=78250186
+mem_heap_B=700640
+mem_heap_extra_B=248
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=54
+#-----------
+time=78250417
+mem_heap_B=699464
+mem_heap_extra_B=136
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=55
+#-----------
+time=78250666
+mem_heap_B=698368
+mem_heap_extra_B=24
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=56
+#-----------
+time=78253340
+mem_heap_B=702464
+mem_heap_extra_B=32
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=57
+#-----------
+time=78253671
+mem_heap_B=79872
+mem_heap_extra_B=24
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=58
+#-----------
+time=78266952
+mem_heap_B=4096
+mem_heap_extra_B=8
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=59
+#-----------
+time=78268132
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty

@@ -1,0 +1,264 @@
+--------------------------------------------------------------------------------
+Command:            ./bin/nms-flag-single_linked_list_no_sentinel-glibc input=data/detrac_y5s_640.bin
+Massif arguments:   --threshold=0 --peak-inaccuracy=0 --massif-out-file=/home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/runs/R06_flags/massif/massif-flag-single_linked_list_no_sentinel-glibc.out
+ms_print arguments: --threshold=0 /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/runs/R06_flags/massif/massif-flag-single_linked_list_no_sentinel-glibc.out
+--------------------------------------------------------------------------------
+
+
+    KB
+834.7^                                  ##                                    
+     |             :@@@:::::     :      # :                     :: ::::    :::
+     |             :@ @: ::      :     :# :  ::: :: :  ::       :: : :   ::: :
+     |             :@ @: :: :::: :::   :# :::: ::: :::::    :  ::: : : ::: : :
+     |             :@ @: :: : : ::: ::::# :: : ::: ::::: ::::::::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     |             :@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+     | :::::::::::::@ @: :: : : ::: :: :# :: : ::: ::::: :: :: ::::: : : : : @
+   0 +----------------------------------------------------------------------->Mi
+     0                                                                   70.96
+
+Number of snapshots: 63
+ Detailed snapshots: [10, 11, 23 (peak), 55]
+
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  0              0                0                0             0            0
+  1      1,958,495           73,736           73,728             8            0
+  2      2,929,308           78,464           78,424            40            0
+  3      4,573,149           78,848           78,808            40            0
+  4      6,794,408           79,880           79,832            48            0
+  5      6,794,563           79,360           79,320            40            0
+  6      9,572,025           81,416           81,368            48            0
+  7      9,572,228           80,384           80,344            40            0
+  8     12,495,521           76,280           76,248            32            0
+  9     13,688,626          828,928          822,667         6,261            0
+ 10     14,754,341          832,824          826,374         6,450            0
+99.23% (826,374B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->74.76% (622,592B) 0x1094EF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| 
+->15.27% (127,200B) 0x109F81: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->15.27% (127,200B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   
+->08.85% (73,728B) 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->08.85% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->08.85% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->08.85% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->08.85% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->08.85% (73,728B) 0x1: ???
+|           ->08.85% (73,728B) 0x1FFEFFFD2E: ???
+|             ->08.85% (73,728B) 0x1FFEFFFD62: ???
+|               
+->00.25% (2,048B) 0x10ACD5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.25% (2,048B) 0x10AB64: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   ->00.25% (2,048B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|     
+->00.05% (422B) 0x10A0BC: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.05% (422B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   
+->00.05% (384B) 0x10A785: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > >, float&, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.05% (384B) 0x10A088: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   ->00.05% (384B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|     
+->00.00% (0B) 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B975E3: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+|     ->00.00% (0B) 0x4B8857A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10AA49: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|         ->00.00% (0B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|           
+->00.00% (0B) 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10AA26: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+      ->00.00% (0B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 11     16,729,612          842,600          835,691         6,909            0
+99.18% (835,691B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->73.89% (622,592B) 0x1094EF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| 
+->16.20% (136,480B) 0x109F81: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->16.20% (136,480B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   
+->08.75% (73,728B) 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->08.75% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->08.75% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->08.75% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->08.75% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->08.75% (73,728B) 0x1: ???
+|           ->08.75% (73,728B) 0x1FFEFFFD2E: ???
+|             ->08.75% (73,728B) 0x1FFEFFFD62: ???
+|               
+->00.24% (2,048B) 0x10ACD5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.24% (2,048B) 0x10AB64: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   ->00.24% (2,048B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|     
+->00.05% (459B) 0x10A0BC: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.05% (459B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   
+->00.05% (384B) 0x10A785: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > >, float&, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.05% (384B) 0x10A088: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   ->00.05% (384B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|     
+->00.00% (0B) 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B975E3: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+|     ->00.00% (0B) 0x4B8857A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10AA49: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|         ->00.00% (0B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|           
+->00.00% (0B) 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10AA26: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+      ->00.00% (0B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 12     18,032,606          826,192          820,064         6,128            0
+ 13     19,659,983          824,216          818,192         6,024            0
+ 14     21,015,098          836,768          830,137         6,631            0
+ 15     22,741,467          747,880          745,472         2,408            0
+ 16     24,941,390          757,456          754,592         2,864            0
+ 17     26,992,247          705,928          705,536           392            0
+ 18     28,464,996          830,536          824,192         6,344            0
+ 19     29,790,232          739,240          737,248         1,992            0
+ 20     31,162,714          720,688          719,584         1,104            0
+ 21     32,551,707          726,304          724,928         1,376            0
+ 22     34,148,431          780,304          776,352         3,952            0
+ 23     35,728,683          854,720          847,235         7,485            0
+99.12% (847,235B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->72.84% (622,592B) 0x1094EF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| 
+->17.30% (147,840B) 0x109F81: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->17.30% (147,840B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   
+->08.63% (73,728B) 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->08.63% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->08.63% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->08.63% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->08.63% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->08.63% (73,728B) 0x1: ???
+|           ->08.63% (73,728B) 0x1FFEFFFD2E: ???
+|             ->08.63% (73,728B) 0x1FFEFFFD62: ???
+|               
+->00.24% (2,048B) 0x10ACD5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.24% (2,048B) 0x10AB64: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   ->00.24% (2,048B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|     
+->00.08% (643B) 0x10A0BC: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.08% (643B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   
+->00.04% (384B) 0x10A785: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > >, float&, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.04% (384B) 0x10A088: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   ->00.04% (384B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|     
+->00.00% (0B) 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B975E3: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+|     ->00.00% (0B) 0x4B8857A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10AA49: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|         ->00.00% (0B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|           
+->00.00% (0B) 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10AA26: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+      ->00.00% (0B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 24     37,405,746          816,664          810,976         5,688            0
+ 25     39,264,784          732,376          730,720         1,656            0
+ 26     40,978,255          769,408          765,984         3,424            0
+ 27     42,971,743          785,872          781,664         4,208            0
+ 28     44,095,956          764,032          760,864         3,168            0
+ 29     45,238,147          772,000          768,448         3,552            0
+ 30     46,540,753          736,096          734,272         1,824            0
+ 31     47,827,140          771,088          767,584         3,504            0
+ 32     48,870,865          753,976          751,296         2,680            0
+ 33     50,158,194          751,792          749,216         2,576            0
+ 34     51,463,197          770,608          767,136         3,472            0
+ 35     52,834,395          714,568          713,760           808            0
+ 36     54,305,180          721,168          720,032         1,136            0
+ 37     55,868,416          727,600          726,176         1,424            0
+ 38     57,426,131          713,488          712,736           752            0
+ 39     58,991,583          731,056          729,472         1,584            0
+ 40     60,230,771          829,264          822,976         6,288            0
+ 41     61,244,992          841,832          834,918         6,914            0
+ 42     62,952,054          703,408          703,136           272            0
+ 43     63,982,243          838,120          831,424         6,696            0
+ 44     65,723,505          847,360          840,224         7,136            0
+ 45     67,688,422          740,176          738,144         2,032            0
+ 46     69,669,186          776,872          773,088         3,784            0
+ 47     71,704,856          829,312          823,040         6,272            0
+ 48     73,572,075          828,616          822,368         6,248            0
+ 49     74,382,805          706,528          706,112           416            0
+ 50     74,382,970          705,688          705,312           376            0
+ 51     74,383,135          704,848          704,512           336            0
+ 52     74,383,300          704,008          703,712           296            0
+ 53     74,383,465          703,168          702,912           256            0
+ 54     74,383,630          702,328          702,112           216            0
+ 55     74,383,795          701,488          701,312           176            0
+99.97% (701,312B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->88.75% (622,592B) 0x1094EF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| 
+->10.51% (73,728B) 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.51% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.51% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.51% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.51% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.51% (73,728B) 0x1: ???
+|           ->10.51% (73,728B) 0x1FFEFFFD2E: ???
+|             ->10.51% (73,728B) 0x1FFEFFFD62: ???
+|               
+->00.41% (2,880B) 0x109F81: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.41% (2,880B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   
+->00.29% (2,048B) 0x10ACD5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.29% (2,048B) 0x10AB64: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   ->00.29% (2,048B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|     
+->00.01% (64B) 0x10A785: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > > > >, float&, DDTLibrary::List<DDTLibrary::sll<DDTLibrary::listBaseNoSentinel<DDTLibrary::sllListElement<Detection, ddtr::malloc_allocator> > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.01% (64B) 0x10A088: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   ->00.01% (64B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|     
+->00.00% (0B) 0x10A0BC: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+| ->00.00% (0B) 0x109588: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|   
+->00.00% (0B) 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B975E3: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+|     ->00.00% (0B) 0x4B8857A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10AA49: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|         ->00.00% (0B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+|           
+->00.00% (0B) 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10AA26: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+      ->00.00% (0B) 0x1094D3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-single_linked_list_no_sentinel-glibc)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 56     74,383,960          700,648          700,512           136            0
+ 57     74,384,125          699,808          699,712            96            0
+ 58     74,384,290          698,968          698,912            56            0
+ 59     74,387,116          702,496          702,464            32            0
+ 60     74,387,447           79,896           79,872            24            0
+ 61     74,400,728            4,104            4,096             8            0
+ 62     74,401,908                0                0             0            0

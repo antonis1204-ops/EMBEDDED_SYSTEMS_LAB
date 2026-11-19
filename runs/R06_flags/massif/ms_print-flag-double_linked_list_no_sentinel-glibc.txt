@@ -1,0 +1,131 @@
+--------------------------------------------------------------------------------
+Command:            ./bin/nms-flag-double_linked_list_no_sentinel-glibc input=data/detrac_y5s_640.bin
+Massif arguments:   --threshold=0 --peak-inaccuracy=0 --massif-out-file=/home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/runs/R06_flags/massif/massif-flag-double_linked_list_no_sentinel-glibc.out
+ms_print arguments: --threshold=0 /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/runs/R06_flags/massif/massif-flag-double_linked_list_no_sentinel-glibc.out
+--------------------------------------------------------------------------------
+
+
+    KB
+849.1^                                  #                                     
+     |            ::: ::::::   ::::::   #                         :  ::    :::
+     |            :: ::: ::    ::: :::: #:       :     :          :  :   ::: :
+     |            :: ::: :: :::::: ::: :#:    ::::::::::  :     :::  :   : : :
+     |            :: ::: :: : :::: ::: :#:::::: ::: ::::::::::::: :::: ::: : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     |            :: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+     | ::::::::::::: ::: :: : :::: ::: :#:: : : ::: ::::: :: :: : :: : : : : :
+   0 +----------------------------------------------------------------------->Mi
+     0                                                                   74.14
+
+Number of snapshots: 53
+ Detailed snapshots: [24 (peak)]
+
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  0              0                0                0             0            0
+  1      1,958,495           73,736           73,728             8            0
+  2      2,929,308           78,464           78,424            40            0
+  3      4,573,149           78,848           78,808            40            0
+  4      6,794,563           79,360           79,320            40            0
+  5      9,572,025           81,416           81,368            48            0
+  6      9,572,228           80,384           80,344            40            0
+  7     12,495,521           76,280           76,248            32            0
+  8     13,695,914          840,984          828,552        12,432            0
+  9     15,032,029          832,808          821,080        11,728            0
+ 10     16,364,726          825,712          814,608        11,104            0
+ 11     17,697,283          844,072          831,368        12,704            0
+ 12     19,375,679          843,216          830,623        12,593            0
+ 13     20,801,174          842,632          830,077        12,555            0
+ 14     22,233,837          836,032          824,061        11,971            0
+ 15     23,996,706          754,728          749,800         4,928            0
+ 16     26,016,080          776,400          769,584         6,816            0
+ 17     27,159,934          838,552          826,328        12,224            0
+ 18     28,590,108          840,800          828,384        12,416            0
+ 19     30,145,838          831,416          819,816        11,600            0
+ 20     31,534,455          834,760          822,864        11,896            0
+ 21     32,953,005          828,104          816,792        11,312            0
+ 22     34,519,025          815,296          805,096        10,200            0
+ 23     36,123,951          770,952          764,608         6,344            0
+ 24     36,977,451          869,504          854,627        14,877            0
+98.29% (854,627B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->71.60% (622,592B) 0x1094DF: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+| 
+->17.85% (155,232B) 0x109F71: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+| ->17.85% (155,232B) 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+|   
+->08.48% (73,728B) 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->08.48% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->08.48% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->08.48% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->08.48% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->08.48% (73,728B) 0x1: ???
+|           ->08.48% (73,728B) 0x1FFEFFFD2E: ???
+|             ->08.48% (73,728B) 0x1FFEFFFD62: ???
+|               
+->00.24% (2,048B) 0x10AD05: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+| ->00.24% (2,048B) 0x10AB94: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+|   ->00.24% (2,048B) 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+|     
+->00.07% (643B) 0x10A0FC: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+| ->00.07% (643B) 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+|   
+->00.04% (384B) 0x10A7A5: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dll<DDTLibrary::listBaseNoSentinel<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::List<DDTLibrary::dll<DDTLibrary::listBaseNoSentinel<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >, std::_Select1st<std::pair<float const, DDTLibrary::List<DDTLibrary::dll<DDTLibrary::listBaseNoSentinel<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::List<DDTLibrary::dll<DDTLibrary::listBaseNoSentinel<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > > >::_M_emplace_hint_unique<float&, DDTLibrary::List<DDTLibrary::dll<DDTLibrary::listBaseNoSentinel<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::List<DDTLibrary::dll<DDTLibrary::listBaseNoSentinel<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > > > >, float&, DDTLibrary::List<DDTLibrary::dll<DDTLibrary::listBaseNoSentinel<DDTLibrary::dllListElement<Detection, ddtr::malloc_allocator> > > >&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+| ->00.04% (384B) 0x10A07F: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+|   ->00.04% (384B) 0x109578: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+|     
+->00.00% (0B) 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B975E3: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+|     ->00.00% (0B) 0x4B8857A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10AA79: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+|         ->00.00% (0B) 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+|           
+->00.00% (0B) 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10AA56: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+      ->00.00% (0B) 0x1094C3: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-double_linked_list_no_sentinel-glibc)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 25     37,849,311          784,456          776,936         7,520            0
+ 26     39,605,252          737,208          733,800         3,408            0
+ 27     41,628,992          732,576          729,576         3,000            0
+ 28     43,532,080          771,360          764,984         6,376            0
+ 29     45,836,018          780,744          773,552         7,192            0
+ 30     47,035,908          785,048          777,480         7,568            0
+ 31     48,365,322          775,192          768,488         6,704            0
+ 32     49,749,292          765,288          759,440         5,848            0
+ 33     50,864,547          765,144          759,312         5,832            0
+ 34     52,217,148          762,752          757,128         5,624            0
+ 35     53,586,902          783,360          775,944         7,416            0
+ 36     54,947,160          719,440          717,584         1,856            0
+ 37     56,476,146          742,472          738,608         3,864            0
+ 38     58,028,449          704,424          703,872           552            0
+ 39     59,628,441          708,952          708,008           944            0
+ 40     61,192,723          733,056          730,016         3,040            0
+ 41     62,856,710          745,080          740,984         4,096            0
+ 42     64,865,958          857,432          843,568        13,864            0
+ 43     66,755,152          729,224          726,512         2,712            0
+ 44     68,673,599          857,840          843,944        13,896            0
+ 45     70,692,160          703,984          703,472           512            0
+ 46     72,713,727          786,488          778,800         7,688            0
+ 47     74,923,500          846,912          833,968        12,944            0
+ 48     76,873,311          845,584          832,752        12,832            0
+ 49     77,724,309          702,496          702,464            32            0
+ 50     77,724,640           79,896           79,872            24            0
+ 51     77,737,921            4,104            4,096             8            0
+ 52     77,739,101                0                0             0            0

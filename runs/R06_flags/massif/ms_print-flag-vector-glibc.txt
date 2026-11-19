@@ -1,0 +1,243 @@
+--------------------------------------------------------------------------------
+Command:            ./bin/nms-flag-vector-glibc input=data/detrac_y5s_640.bin
+Massif arguments:   --threshold=0 --peak-inaccuracy=0 --massif-out-file=/home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/runs/R06_flags/massif/massif-flag-vector-glibc.out
+ms_print arguments: --threshold=0 /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/runs/R06_flags/massif/massif-flag-vector-glibc.out
+--------------------------------------------------------------------------------
+
+
+    KB
+971.2^                        #                                               
+     |                        #                                               
+     |             :          #::   :                             :          @
+     |          :::::   :     #:    :                             :    ::    @
+     |          : ::::  :   ::#:    :   :     ::           ::     :    :     @
+     |          : ::::  :   : #:    :   :     :     :: : :::     ::    :     @
+     |          : ::::::::::: #: :::::::::::::: ::::: :::: : ::::::::::: ::::@
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     |          : ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+     | :::::::::: ::::: ::: : #: :: :: ::: :: : ::: : :::: : :: :::: : : : : @
+   0 +----------------------------------------------------------------------->Mi
+     0                                                                   85.99
+
+Number of snapshots: 65
+ Detailed snapshots: [18 (peak), 51, 61]
+
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  0              0                0                0             0            0
+  1      1,962,204           73,736           73,728             8            0
+  2      2,933,017           78,464           78,424            40            0
+  3      4,576,858           78,848           78,808            40            0
+  4      6,798,272           79,360           79,320            40            0
+  5      9,575,734           81,416           81,368            48            0
+  6      9,575,937           80,384           80,344            40            0
+  7     12,499,230           76,280           76,248            32            0
+  8     13,619,643          861,600          861,440           160            0
+  9     15,173,745          869,808          869,614           194            0
+ 10     16,602,367          901,808          901,648           160            0
+ 11     18,274,803          862,776          862,576           200            0
+ 12     19,559,805          825,240          825,120           120            0
+ 13     21,193,999          699,408          699,352            56            0
+ 14     23,393,404          864,952          864,784           168            0
+ 15     24,677,543          699,096          699,048            48            0
+ 16     25,931,253          711,456          711,352           104            0
+ 17     27,603,672          806,744          806,568           176            0
+ 18     30,125,149          994,560          994,360           200            0
+99.98% (994,360B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->62.60% (622,592B) 0x10956F: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| 
+->29.71% (295,488B) 0x10C5B5: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->29.71% (295,488B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   
+->07.41% (73,728B) 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->07.41% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->07.41% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->07.41% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->07.41% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->07.41% (73,728B) 0x1: ???
+|           ->07.41% (73,728B) 0x1FFEFFFD5E: ???
+|             ->07.41% (73,728B) 0x1FFEFFFD7A: ???
+|               
+->00.21% (2,048B) 0x10EFA5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.21% (2,048B) 0x10EE34: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   ->00.21% (2,048B) 0x109553: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|     
+->00.05% (504B) 0x10EB17: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > >, float&, DDTLibrary::Vector<Detection, ddtr::malloc_allocator>&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.05% (504B) 0x10AD4D: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   ->00.05% (504B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|     
+->00.00% (0B) 0x10AE09: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.00% (0B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   
+->00.00% (0B) 0x10BDC5: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.00% (0B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   
+->00.00% (0B) 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B975E3: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+|     ->00.00% (0B) 0x4B8857A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10ED19: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|         ->00.00% (0B) 0x109553: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|           
+->00.00% (0B) 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10ECF6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+      ->00.00% (0B) 0x109553: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 19     32,190,804          906,808          906,664           144            0
+ 20     34,344,064          726,448          726,320           128            0
+ 21     36,056,277          727,936          727,848            88            0
+ 22     38,255,603          911,160          910,992           168            0
+ 23     39,662,567          704,144          704,056            88            0
+ 24     41,752,477          700,720          700,640            80            0
+ 25     43,686,551          830,768          830,584           184            0
+ 26     44,758,480          704,120          703,976           144            0
+ 27     47,043,843          743,776          743,648           128            0
+ 28     48,295,187          705,792          705,736            56            0
+ 29     50,468,099          830,112          829,984           128            0
+ 30     52,748,590          698,960          698,896            64            0
+ 31     54,158,234          719,656          719,560            96            0
+ 32     55,872,390          703,920          703,832            88            0
+ 33     58,314,248          783,712          783,632            80            0
+ 34     60,285,571          708,472          708,392            80            0
+ 35     61,450,628          786,136          786,064            72            0
+ 36     63,144,819          698,960          698,896            64            0
+ 37     65,059,782          749,856          749,728           128            0
+ 38     67,034,080          822,720          822,616           104            0
+ 39     68,993,746          727,680          727,624            56            0
+ 40     70,902,780          703,352          703,304            48            0
+ 41     72,891,760          721,528          721,376           152            0
+ 42     74,080,548          754,904          754,736           168            0
+ 43     76,279,476          906,600          906,432           168            0
+ 44     77,426,359          726,048          725,944           104            0
+ 45     79,506,350          698,736          698,664            72            0
+ 46     81,995,889          875,720          875,584           136            0
+ 47     84,361,705          699,216          699,120            96            0
+ 48     86,771,477          699,408          699,352            56            0
+ 49     89,221,239          898,296          898,152           144            0
+ 50     89,246,053          898,296          898,152           144            0
+ 51     89,248,808          898,296          898,152           144            0
+99.98% (898,152B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->69.31% (622,592B) 0x10956F: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| 
+->22.20% (199,424B) 0x10C5B5: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->22.20% (199,424B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   
+->08.21% (73,728B) 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->08.21% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->08.21% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->08.21% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->08.21% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->08.21% (73,728B) 0x1: ???
+|           ->08.21% (73,728B) 0x1FFEFFFD5E: ???
+|             ->08.21% (73,728B) 0x1FFEFFFD7A: ???
+|               
+->00.23% (2,048B) 0x10EFA5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.23% (2,048B) 0x10EE34: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   ->00.23% (2,048B) 0x109553: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|     
+->00.04% (360B) 0x10EB17: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > >, float&, DDTLibrary::Vector<Detection, ddtr::malloc_allocator>&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.04% (360B) 0x10AD4D: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   ->00.04% (360B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|     
+->00.00% (0B) 0x10AE09: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.00% (0B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   
+->00.00% (0B) 0x10BDC5: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.00% (0B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   
+->00.00% (0B) 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.00% (0B) 0x4B975E3: _IO_doallocbuf (genops.c:347)
+|   ->00.00% (0B) 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+|     ->00.00% (0B) 0x4B8857A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10ED19: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|         ->00.00% (0B) 0x109553: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|           
+->00.00% (0B) 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10ECF6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+      ->00.00% (0B) 0x109553: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 52     89,250,054          898,296          898,152           144            0
+ 53     89,554,228          898,296          898,152           144            0
+ 54     90,143,413          898,296          898,152           144            0
+ 55     90,143,688          898,296          898,152           144            0
+ 56     90,144,128          898,296          898,152           144            0
+ 57     90,144,697          898,296          898,152           144            0
+ 58     90,145,185          898,296          898,152           144            0
+ 59     90,145,410          895,672          895,576            96            0
+ 60     90,145,655          698,480          698,440            40            0
+ 61     90,148,167          702,496          702,464            32            0
+100.00% (702,464B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->88.63% (622,592B) 0x10956F: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| 
+->10.50% (73,728B) 0x490D38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->10.50% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->10.50% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->10.50% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->10.50% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         ->10.50% (73,728B) 0x1: ???
+|           ->10.50% (73,728B) 0x1FFEFFFD5E: ???
+|             ->10.50% (73,728B) 0x1FFEFFFD7A: ???
+|               
+->00.58% (4,096B) 0x4B87294: _IO_file_doallocate (filedoalloc.c:101)
+| ->00.58% (4,096B) 0x4B975E3: _IO_doallocbuf (genops.c:347)
+|   ->00.58% (4,096B) 0x4B9504F: _IO_file_overflow@@GLIBC_2.2.5 (fileops.c:747)
+|   | ->00.58% (4,096B) 0x4B95B6E: _IO_new_file_xsputn (fileops.c:1246)
+|   |   ->00.58% (4,096B) 0x4B95B6E: _IO_file_xsputn@@GLIBC_2.2.5 (fileops.c:1199)
+|   |     ->00.58% (4,096B) 0x4B62CC8: __printf_buffer_flush_to_file (printf_buffer_to_file.c:59)
+|   |       ->00.58% (4,096B) 0x4B62CC8: __printf_buffer_to_file_done (printf_buffer_to_file.c:120)
+|   |         ->00.58% (4,096B) 0x4B6D742: __vfprintf_internal (vfprintf-internal.c:1545)
+|   |           ->00.58% (4,096B) 0x4C39C5C: __printf_chk (printf_chk.c:33)
+|   |             ->00.58% (4,096B) 0x109640: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   |               
+|   ->00.00% (0B) 0x4B9600B: _IO_file_xsgetn (fileops.c:1290)
+|     ->00.00% (0B) 0x4B8857A: fread (iofread.c:38)
+|       ->00.00% (0B) 0x10ED19: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|         ->00.00% (0B) 0x109553: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|           
+->00.29% (2,048B) 0x10EFA5: void std::vector<float*, std::allocator<float*> >::_M_realloc_insert<float* const&>(__gnu_cxx::__normal_iterator<float**, std::vector<float*, std::allocator<float*> > >, float* const&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.29% (2,048B) 0x10EE34: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   ->00.29% (2,048B) 0x109553: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|     
+->00.00% (0B) 0x10AE09: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.00% (0B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   
+->00.00% (0B) 0x10BDC5: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.00% (0B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   
+->00.00% (0B) 0x10C5B5: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.00% (0B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   
+->00.00% (0B) 0x10EB17: std::_Rb_tree_iterator<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > > std::_Rb_tree<float, std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> >, std::_Select1st<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > >, std::less<float>, std::allocator<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > > >::_M_emplace_hint_unique<float&, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> >(std::_Rb_tree_const_iterator<std::pair<float const, DDTLibrary::Vector<Detection, ddtr::malloc_allocator> > >, float&, DDTLibrary::Vector<Detection, ddtr::malloc_allocator>&&) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+| ->00.00% (0B) 0x10AD4D: nms(std::vector<Detection, std::allocator<Detection> >&, float*, float, float) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|   ->00.00% (0B) 0x109608: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+|     
+->00.00% (0B) 0x4B87F5E: __fopen_internal (iofopen.c:65)
+  ->00.00% (0B) 0x4B87F5E: fopen@@GLIBC_2.2.5 (iofopen.c:86)
+    ->00.00% (0B) 0x10ECF6: load(char const*) (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+      ->00.00% (0B) 0x109553: main (in /home/antonis_alifragkis/EMBEDDED_SYSTEMS_LAB/Source_codes/yolo_nms/bin/nms-flag-vector-glibc)
+        
+--------------------------------------------------------------------------------
+  n        time(i)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 62     90,148,494           79,896           79,872            24            0
+ 63     90,161,775            4,104            4,096             8            0
+ 64     90,162,955                0                0             0            0
