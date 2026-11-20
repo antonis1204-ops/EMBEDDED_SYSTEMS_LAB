@@ -89,7 +89,7 @@ allocator. Κάθε block γεμίζει με ένα μοτίβο που ελέ�
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 3.2: τα 9 DDT με τους 5 allocators και η αρχική έκδοση. Με $^\dagger$ σημειώνονται τα footprints που
+\caption{Τα 9 DDT με τους 5 allocators και η αρχική έκδοση. Με $^\dagger$ σημειώνονται τα footprints που
 αλλάζουν από εκτέλεση σε εκτέλεση (μέσος όρος των 10, Πίνακας~\ref{tab:q35}), και με \checkmark{} τα σημεία της καμπύλης Pareto.}
 \label{tab:q32}
 \footnotesize
@@ -131,14 +131,14 @@ $O(1)$, χωρίς αναζήτηση. Για τους allocators με λίστ�
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{pareto_z3.pdf}
-\caption{Ζητούμενο 3.3: footprint και χρόνος εκτέλεσης για τα 9 DDT με τους 5 allocators και την αρχική έκδοση, με την καμπύλη
+\caption{Footprint και χρόνος εκτέλεσης για τα 9 DDT με τους 5 allocators και την αρχική έκδοση, με την καμπύλη
 Pareto (1~KB = 1.024~B).}
 \label{fig:q33}
 \end{figure}
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 3.3: τα οκτώ σημεία της καμπύλης Pareto σε σχέση με την αρχική έκδοση.}
+\caption{Τα οκτώ σημεία της καμπύλης Pareto σε σχέση με την αρχική έκδοση.}
 \label{tab:q33}
 \small
 \begin{tabular}{clrrrr}
@@ -176,7 +176,7 @@ bytes. Τα σημεία της glibc μένουν στην καμπύλη μό�
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 3.4: οι allocators για το ταχύτερο DDT (DLL\_NS), το πιο οικονομικό σε μνήμη (SLL\_NS) και τον vector.}
+\caption{Οι allocators για το ταχύτερο DDT (DLL\_NS), το πιο οικονομικό σε μνήμη (SLL\_NS) και τον vector.}
 \label{tab:q34}
 \begin{tabular}{lrrr}
 \toprule
@@ -231,7 +231,7 @@ worst fit, όπως δόθηκε, κρατά πάντα 1~MB, και η glibc ε
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 3.5: οι μετρητές των δικών μας allocators για τα 9 DDT (10 εκτελέσεις του καθενός).}
+\caption{Οι μετρητές των δικών μας allocators για τα 9 DDT (10 εκτελέσεις του καθενός).}
 \label{tab:q35}
 \footnotesize
 \datatable{z3_counters}
@@ -274,7 +274,7 @@ worst fit, όπως δόθηκε, κρατά πάντα 1~MB, και η glibc ε
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 3.6: πώς διαχειρίζονται τα ελεύθερα blocks οι δικοί μας allocators.}
+\caption{Πώς διαχειρίζονται τα ελεύθερα blocks οι δικοί μας allocators.}
 \label{tab:q36}
 \small
 \begin{tabular}{L{3.2cm}L{6.6cm}L{5.2cm}}

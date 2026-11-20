@@ -60,7 +60,7 @@ for (auto item = dets.begin(); item != dets.end(); ++item, ++i) {
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 4.2: οι μετρητές των δικών μας allocators με flags και το fragmentation τους (μέσος όρος των 10 εκτελέσεων).}
+\caption{Οι μετρητές των δικών μας allocators με flags και το fragmentation τους (μέσος όρος των 10 εκτελέσεων).}
 \label{tab:q42}
 \footnotesize
 \datatable{z4_counters}
@@ -68,7 +68,7 @@ for (auto item = dets.begin(); item != dets.end(); ++item, ++i) {
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 4.2: το internal fragmentation ενός κόμβου λίστας.}
+\caption{Το internal fragmentation ενός κόμβου λίστας.}
 \label{tab:q42int}
 \begin{tabular}{lrrrrr}
 \toprule
@@ -97,7 +97,7 @@ internal fragmentation είναι μικρότερο στο arena, γιατί δ
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 4.3: η εκδοχή με flags για τα 9 DDT με τους 5 allocators. Η στήλη «έναντι Ζ3» συγκρίνει τον χρόνο με τον ίδιο
+\caption{Η εκδοχή με flags για τα 9 DDT με τους 5 allocators. Η στήλη «έναντι Ζ3» συγκρίνει τον χρόνο με τον ίδιο
 συνδυασμό χωρίς flags. Με $^\dagger$ σημειώνονται τα footprints που αλλάζουν από εκτέλεση σε εκτέλεση, και με \checkmark{} τα
 σημεία της καμπύλης Pareto της ένωσης (ενότητα~\ref{sec:q44}).}
 \label{tab:q43}
@@ -109,7 +109,7 @@ internal fragmentation είναι μικρότερο στο arena, γιατί δ
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 4.3: η μεταβολή του χρόνου με flags σε σχέση με το Ζητούμενο~3.}
+\caption{Η μεταβολή του χρόνου με flags σε σχέση με το Ζητούμενο~3.}
 \label{tab:q43sum}
 \begin{tabular}{lrrr}
 \toprule
@@ -154,14 +154,14 @@ best και worst fit κάθε free πρέπει να βρει τη θέση τ�
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{pareto_z4.pdf}
-\caption{Ζητούμενο 4.4: footprint και χρόνος εκτέλεσης για την εκδοχή με flags (μπλε σταυροί) και για το Ζητούμενο~3 (γκρι
+\caption{Footprint και χρόνος εκτέλεσης για την εκδοχή με flags (μπλε σταυροί) και για το Ζητούμενο~3 (γκρι
 κουκκίδες), με την καμπύλη Pareto της ένωσης (1~KB = 1.024~B).}
 \label{fig:q44}
 \end{figure}
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 4.4: τα εννέα σημεία της καμπύλης Pareto της ένωσης.}
+\caption{Τα εννέα σημεία της καμπύλης Pareto της ένωσης.}
 \label{tab:q44}
 \begin{tabular}{cllrr}
 \toprule
@@ -193,7 +193,7 @@ flags, αντικατέστησε τη SLL\_NS + first fit του Ζητουμέ
 
 \begin{table}[H]
 \centering
-\caption{Ζητούμενο 4.5: οι βέλτιστες επιλογές σε κάθε ζητούμενο.}
+\caption{Οι βέλτιστες επιλογές σε κάθε ζητούμενο.}
 \label{tab:q45}
 \small
 \begin{tabular}{L{3.6cm}L{5.6cm}L{5.6cm}}
