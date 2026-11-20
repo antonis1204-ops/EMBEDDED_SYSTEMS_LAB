@@ -1,0 +1,28 @@
+R03 (x86-64 helper machine, 20/11; valgrind 3.22.0, g++ 13): what the two Massif options of F01 p.5 change.
+valgrind.org could not be reached from here, so the meaning is taken from 'valgrind --tool=massif --help' and checked by running nms-orig twice.
+
+valgrind --tool=massif --help:
+    --threshold=<m.n>         significance threshold, as a percentage [1.0]
+    --peak-inaccuracy=<m.n>   maximum peak inaccuracy, as a percentage [1.0]
+
+1) Defaults:  valgrind --tool=massif ./bin/nms-orig input=data/detrac_y5s_640.bin;  ms_print m.out
+2) F01 p.5:   valgrind --tool=massif --threshold=0 --peak-inaccuracy=0 ...;           ms_print --threshold=0 m.out
+
+== run 1
+ Detailed snapshots: [10, 18 (peak), 27, 41, 45, 52, 62, 72]
+ peak snapshot: 18    303,113,990          994,464          994,304           160            0
+ lines 'in 1+ places, all below ms_print's threshold': 8
+ entries of the peak tree that go through nms_orig:
+->29.71% (295,488B) 0x10B6CB: void std::vector<Detection, std::allocator<Detection> >::_M_realloc_insert<Detec
+
+== run 2
+ Detailed snapshots: [9, 18 (peak), 34, 47, 55, 65]
+ peak snapshot: 18    303,113,990          994,464          994,304           160            0
+ lines 'in 1+ places, all below ms_print's threshold': 0
+ entries of the peak tree that go through nms_orig:
+->29.71% (295,488B) 0x10B6CB: void std::vector<Detection, std::allocator<Detection> >::_M_realloc_insert<Detec
+->00.05% (448B) 0x10B7D7: std::_Rb_tree_iterator<std::pair<float const, std::vector<Detection, std::allocator<
+
+Result: with the default threshold (1%) the peak tree merges every entry under 1% into one line, so the 448 B of the std::map
+nodes of nms_orig are hidden and the method of F01 p.5 would give 295,488 B instead of 295,936 B. With --threshold=0 every entry
+is shown. In this program the peak itself (snapshot 18, 994,464 B) is the same in both runs.
