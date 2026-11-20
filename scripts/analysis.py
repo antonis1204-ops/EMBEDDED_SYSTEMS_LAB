@@ -262,8 +262,9 @@ def tex_cells(p, front):
 def tex_counters(p, with_fragmentation):
     """DDT, allocator, mmap_bytes and malloc_bytes of the 10 runs, and the fragmentation of A16."""
     pairs = STATS[p['exe']]
-    cells = [tex_name(p), p['alloc'], values_with_counts([a for a, _ in pairs]),
-             values_with_counts([b for _, b in pairs])]
+    def tex_values(values):  # the value alone if all 10 runs agree, otherwise every value with ×times
+        return gr(values[0]) if len(set(values)) == 1 else values_with_counts(values)
+    cells = [tex_name(p), p['alloc'], tex_values([a for a, _ in pairs]), tex_values([b for _, b in pairs])]
     if with_fragmentation:
         cells.append(gr(fragmentation(p['exe'])[0] * 100, 1) + r'\,\%')
     return cells

@@ -18,12 +18,16 @@
 \usepackage[margin=2.3cm]{geometry}
 \usepackage{graphicx}
 \usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}  % text column without stretched spaces
 \usepackage{float}
 \usepackage{xcolor}
 \usepackage{listings}
 \usepackage{caption}
 \usepackage{amssymb}
 \usepackage[hidelinks]{hyperref}
+\usepackage{newunicodechar}
+\newunicodechar{✔}{\ensuremath{\checkmark}}  % the code font does not have this character
 
 \graphicspath{{../runs/R07_analysis/}}
 \captionsetup{font=small, labelfont=bf}

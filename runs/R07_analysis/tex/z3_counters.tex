@@ -2,44 +2,44 @@
 \toprule
 DDT & allocator & mmap\_bytes & malloc\_bytes (αιχμή) \\
 \midrule
-vector & worst-fit & 1.048.576 ×10 & 295.616 ×10 \\
-SLL & worst-fit & 1.048.576 ×10 & 163.680 ×10 \\
-DLL & worst-fit & 1.048.576 ×10 & 178.560 ×10 \\
-SLLR & worst-fit & 1.048.576 ×10 & 163.680 ×10 \\
-DLLR & worst-fit & 1.048.576 ×10 & 178.560 ×10 \\
-SLL\_NS & worst-fit & 1.048.576 ×10 & 162.624 ×10 \\
-DLL\_NS & worst-fit & 1.048.576 ×10 & 177.408 ×10 \\
-SLLR\_NS & worst-fit & 1.048.576 ×10 & 162.624 ×10 \\
-DLLR\_NS & worst-fit & 1.048.576 ×10 & 177.408 ×10 \\
+vector & worst-fit & 1.048.576 & 295.616 \\
+SLL & worst-fit & 1.048.576 & 163.680 \\
+DLL & worst-fit & 1.048.576 & 178.560 \\
+SLLR & worst-fit & 1.048.576 & 163.680 \\
+DLLR & worst-fit & 1.048.576 & 178.560 \\
+SLL\_NS & worst-fit & 1.048.576 & 162.624 \\
+DLL\_NS & worst-fit & 1.048.576 & 177.408 \\
+SLLR\_NS & worst-fit & 1.048.576 & 162.624 \\
+DLLR\_NS & worst-fit & 1.048.576 & 177.408 \\
 \midrule
-vector & arena & 1.363.968 ×10 & 505.632 ×10 \\
-SLL & arena & 155.648 ×10 & 149.760 ×10 \\
-DLL & arena & 167.936 ×10 & 164.736 ×10 \\
-SLLR & arena & 155.648 ×10 & 149.760 ×10 \\
-DLLR & arena & 167.936 ×10 & 164.736 ×10 \\
-SLL\_NS & arena & 151.552 ×10 & 147.840 ×10 \\
-DLL\_NS & arena & 167.936 ×10 & 162.624 ×10 \\
-SLLR\_NS & arena & 151.552 ×10 & 147.840 ×10 \\
-DLLR\_NS & arena & 167.936 ×10 & 162.624 ×10 \\
+vector & arena & 1.363.968 & 505.632 \\
+SLL & arena & 155.648 & 149.760 \\
+DLL & arena & 167.936 & 164.736 \\
+SLLR & arena & 155.648 & 149.760 \\
+DLLR & arena & 167.936 & 164.736 \\
+SLL\_NS & arena & 151.552 & 147.840 \\
+DLL\_NS & arena & 167.936 & 162.624 \\
+SLLR\_NS & arena & 151.552 & 147.840 \\
+DLLR\_NS & arena & 167.936 & 162.624 \\
 \midrule
-vector & first-fit & 528.384 ×10 & 295.616 ×10 \\
+vector & first-fit & 528.384 & 295.616 \\
 SLL & first-fit & 163.840 ×7, 167.936 ×3 & 163.680 ×3, 163.696 ×7 \\
-DLL & first-fit & 180.224 ×10 & 178.560 ×10 \\
+DLL & first-fit & 180.224 & 178.560 \\
 SLLR & first-fit & 163.840 ×6, 167.936 ×4 & 163.680 ×4, 163.696 ×6 \\
-DLLR & first-fit & 180.224 ×10 & 178.560 ×10 \\
-SLL\_NS & first-fit & 163.840 ×10 & 162.624 ×5, 162.640 ×5 \\
-DLL\_NS & first-fit & 180.224 ×10 & 177.408 ×10 \\
-SLLR\_NS & first-fit & 163.840 ×10 & 162.624 ×6, 162.640 ×4 \\
-DLLR\_NS & first-fit & 180.224 ×10 & 177.408 ×10 \\
+DLLR & first-fit & 180.224 & 178.560 \\
+SLL\_NS & first-fit & 163.840 & 162.624 ×5, 162.640 ×5 \\
+DLL\_NS & first-fit & 180.224 & 177.408 \\
+SLLR\_NS & first-fit & 163.840 & 162.624 ×6, 162.640 ×4 \\
+DLLR\_NS & first-fit & 180.224 & 177.408 \\
 \midrule
-vector & best-fit & 335.872 ×8, 446.464 ×2 & 295.616 ×10 \\
+vector & best-fit & 335.872 ×8, 446.464 ×2 & 295.616 \\
 SLL & best-fit & 163.840 ×4, 167.936 ×6 & 163.680 ×6, 163.696 ×4 \\
-DLL & best-fit & 180.224 ×10 & 178.560 ×10 \\
+DLL & best-fit & 180.224 & 178.560 \\
 SLLR & best-fit & 163.840 ×9, 167.936 ×1 & 163.680 ×1, 163.696 ×9 \\
-DLLR & best-fit & 180.224 ×10 & 178.560 ×10 \\
-SLL\_NS & best-fit & 163.840 ×10 & 162.624 ×5, 162.640 ×5 \\
-DLL\_NS & best-fit & 180.224 ×10 & 177.408 ×10 \\
-SLLR\_NS & best-fit & 163.840 ×10 & 162.624 ×5, 162.640 ×5 \\
-DLLR\_NS & best-fit & 180.224 ×10 & 177.408 ×10 \\
+DLLR & best-fit & 180.224 & 178.560 \\
+SLL\_NS & best-fit & 163.840 & 162.624 ×5, 162.640 ×5 \\
+DLL\_NS & best-fit & 180.224 & 177.408 \\
+SLLR\_NS & best-fit & 163.840 & 162.624 ×5, 162.640 ×5 \\
+DLLR\_NS & best-fit & 180.224 & 177.408 \\
 \bottomrule
 \end{tabular}
