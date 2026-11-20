@@ -9,9 +9,16 @@
 \usepackage{polyglossia}
 \setdefaultlanguage{greek}
 \setotherlanguage{english}
-% Γραμματοσειρές Computer Modern Unicode με ελληνικά (υπάρχουν στο TeX Live, στο Overleaf και στο πακέτο fonts-cmu)
-\setmainfont{CMU Serif}
-\newfontfamily\greekfont{CMU Serif}
+% Γραμματοσειρές Computer Modern Unicode με ελληνικά (υπάρχουν στο TeX Live, στο Overleaf και στο πακέτο fonts-cmu).
+% Η main_arial.tex ορίζει το \arialtrial: τότε το κείμενο είναι σε Arial, όπως η αναφορά της 1ης άσκησης, ή, όπου δεν υπάρχει
+% η Arial, σε Liberation Sans, που έχει τις ίδιες διαστάσεις χαρακτήρων.
+\ifdefined\arialtrial
+  \IfFontExistsTF{Arial}{\def\bodyfont{Arial}}{\def\bodyfont{Liberation Sans}}
+\else
+  \def\bodyfont{CMU Serif}
+\fi
+\setmainfont{\bodyfont}
+\newfontfamily\greekfont{\bodyfont}
 \setsansfont{CMU Sans Serif}
 \setmonofont{CMU Typewriter Text}
 
