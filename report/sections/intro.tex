@@ -25,7 +25,7 @@ candidates σε ένα \code{std::map<float, std::vector<Detection>>}, με έν
   \item το \textbf{memory footprint}, δηλαδή τη μέγιστη μνήμη που χρησιμοποιεί η \code{nms()}.
 \end{itemize}
 Οι στόχοι συγκρούονται, γιατί μια δομή που είναι γρήγορη μπορεί να χρειάζεται περισσότερη μνήμη, γι' αυτό συγκρίνουμε τις λύσεις
-με Pareto plots. Στις διαφάνειες της διάλεξης, ως μέτρο της ενέργειας χρησιμοποιείται η σχέση \lect{13}
+με Pareto plots. Στις διαφάνειες της διάλεξης, ως μέτρο της ενέργειας χρησιμοποιείται η σχέση
 \[
 f\bigl(\#\mathit{MemAccesses}(\mathit{DDT}, \mathit{DMM}, \mathit{Application}),\;
 \mathit{MemorySize}(\mathit{Footprint}, \mathit{Technology})\bigr).
@@ -39,7 +39,7 @@ f\bigl(\#\mathit{MemAccesses}(\mathit{DDT}, \mathit{DMM}, \mathit{Application}),
 run των 192 frames (Πίνακας~\ref{tab:ops}). Η δομή δέχεται σχεδόν μόνο εισαγωγές στο τέλος, μία ταξινόμηση, σειριακή διάσχιση
 και πολλές διαγραφές από τη μέση, ενώ δεν γίνεται ποτέ πρόσβαση σε τυχαία θέση. Αυτό το προφίλ εξηγεί τα περισσότερα
 αποτελέσματα της αναφοράς, γιατί, όπως αναφέρεται στις διαφάνειες της διάλεξης, «Different DDTs are optimal for different
-access patterns and operations» \lect{31}.
+access patterns and operations».
 
 \begin{table}[H]
 \centering

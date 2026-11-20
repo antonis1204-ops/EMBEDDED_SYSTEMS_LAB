@@ -135,7 +135,6 @@ def convert(s, section_number):
     s = re.sub(r'\\datatable\{([^}]+)\}', lambda m: open(os.path.join(ROOT, 'runs/R07_analysis/tex', m.group(1) + '.tex'),
                                                       encoding='utf-8').read(), s)
     s = unwrap(s, '\\resizebox')
-    s = re.sub(r'\\lect\{([^}]+)\}', r'(διαφ.~\1)', s)
     s = texttt_dashes(s.replace('\\code{', '\\texttt{'))
     s = re.sub(r'\\paragraph\{', r'\\textbf{', s)                       # run-in bold, as in the PDF
     for drop in ('\\footnotesize', '\\small', '\\centering', '\\addlinespace', '\\appendix'):
