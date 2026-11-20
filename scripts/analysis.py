@@ -12,9 +12,9 @@ import statistics
 import matplotlib
 matplotlib.use('Agg')  # write files, no window
 import matplotlib.pyplot as plt
+import matplotlib.ticker
 plt.rcParams.update({'font.size': 11})  # readable when the figure is scaled to the width of the report
 from matplotlib.lines import Line2D
-from matplotlib.patches import Patch
 
 from massif_nms import nms_bytes  # the Massif method of [Z1.3], in the same folder
 
@@ -149,46 +149,34 @@ def values_with_counts(values):
 
 # ---------------------------------------------------------------- plots
 
-# Colour = allocator (glibc, the default, in neutral grey; the four others pass the colour-blind checks of every pair),
-# shape = DDT family (the sentinel and roving variants share the shape of their family).
-COLORS = {'glibc': '#8a8a85', 'worst-fit': '#eda100', 'arena': '#2a78d6', 'first-fit': '#1baf7a',
-          'best-fit': '#008300'}
-FAMILY = {'vector': 'o', 'SLL': 's', 'DLL': '^'}
+# The look of the Pareto plots of the first lab: every point in grey, the Pareto front as a red staircase with red dots,
+# the original version as a black star and, in Z4, the points with flags as blue crosses. Red and blue pass the
+# colour-blind checks. Which DDT and allocator each point of the front is, is in the tables of the report.
+GREY, RED, BLUE = '#c8c8c4', '#e34948', '#2a78d6'
 
 
-def marker(ddt):
-    return FAMILY['vector'] if ddt == 'vector' else FAMILY['DLL'] if 'double' in ddt else FAMILY['SLL']
-
-
-def draw(ax, points, front, numbers, hollow=()):
-    """The points (the ones in `hollow` without fill), the Pareto curve as a staircase and, next to the points of the
-    curve, their numbers (`numbers`: point -> number), which are the numbers of the table of the report."""
+def draw(ax, points, front, numbers, crosses=()):
+    """The points, the Pareto front and, next to the points of the front, their numbers (`numbers`: point -> number),
+    which are the numbers of the tables of the report."""
     for p in points:
         x, y = p['fp'] / 1024, p['time']
         if p['ddt'] == 'orig':
-            ax.plot(x, y, '*', ms=13, color='black', zorder=3)
-            continue
-        color = COLORS[p['alloc']]
-        ax.plot(x, y, marker(p['ddt']), ms=7, color=color, mfc='white' if p in hollow else color, mew=1.2, zorder=3)
-    ax.step([p['fp'] / 1024 for p in front], [p['time'] for p in front], where='post', color='black', lw=1, zorder=2)
+            ax.plot(x, y, '*', ms=12, color='black', zorder=4)
+        elif p in crosses:
+            ax.plot(x, y, 'x', ms=7, mew=1.6, color=BLUE, zorder=3)
+        else:
+            ax.plot(x, y, 'o', ms=5, color=GREY, zorder=2)
+    xs, ys = [p['fp'] / 1024 for p in front], [p['time'] for p in front]
+    ax.step(xs, ys, where='post', color=RED, lw=1.8, zorder=5)
+    ax.plot(xs, ys, 'o', ms=5.5, color=RED, zorder=6)
     for p, n in numbers:
-        ax.annotate(str(n), (p['fp'] / 1024, p['time']), textcoords='offset points', fontsize=10, weight='bold',
-                    xytext=(6, 3) if n % 2 else (6, -12))  # up and down in turn, so that close numbers do not overlap
+        ax.annotate(str(n), (p['fp'] / 1024, p['time']), textcoords='offset points', fontsize=10, zorder=7,
+                    xytext=(6, 3) if n % 2 else (6, -13),  # up and down in turn, so that close numbers do not overlap
+                    bbox=dict(boxstyle='square,pad=0.05', fc='white', ec='none', alpha=0.85))
     ax.set_xlabel('Memory footprint της nms() (KB)')
     ax.set_ylabel('Χρόνος εκτέλεσης (ms)')
-    ax.grid(color='#e6e6e3', lw=0.6)
+    ax.grid(color='#e6e6e3', lw=0.8)
     ax.set_axisbelow(True)
-    for side in ('top', 'right'):
-        ax.spines[side].set_visible(False)
-
-
-def legend(fig, allocators, extra=()):
-    handles = [Patch(color=COLORS[a], label=a) for a in allocators]
-    handles += [Line2D([], [], ls='none', marker=m, color='black', mfc='none', label=f) for f, m in FAMILY.items()]
-    handles += [Line2D([], [], ls='none', marker='*', ms=11, color='black', label='αρχική'),
-                Line2D([], [], color='black', lw=1, label='καμπύλη Pareto')] + list(extra)
-    fig.legend(handles=handles, loc='lower center', ncol=(len(handles) + 1) // 2, fontsize=10, frameon=False,
-               handlelength=1.4, columnspacing=1.5)
 
 
 def save(fig, name):
@@ -199,19 +187,30 @@ def save(fig, name):
     plt.close(fig)
 
 
-def plot(name, points, allocators, hollow=(), extra=()):
-    """Two parts: all the points, and a zoom on the lists, where the Pareto curve is. The points of the curve are
-    numbered by footprint, as in the tables of the report."""
+def plot(name, points, names, crosses=()):
+    """Two parts: all the points, with a logarithmic footprint axis (128, 256, 512, 1024 KB), and a zoom on the lists,
+    where the Pareto front is. `names`: the legend labels of the grey points, of the crosses and of the front. The
+    points of the front are numbered by footprint, as in the tables of the report."""
     front = pareto(points)
     near = [p for p in points if p['fp'] < 200 * 1024 and p['time'] < 120]
     numbered = list(zip(front, range(1, len(front) + 1)))
-    fig, (whole, zoom) = plt.subplots(1, 2, figsize=(10, 4.6))
-    draw(whole, points, front, [(p, n) for p, n in numbered if p not in near], hollow)
+    fig, (whole, zoom) = plt.subplots(1, 2, figsize=(10, 4.4))
+    draw(whole, points, front, [(p, n) for p, n in numbered if p not in near], crosses)
+    whole.set_xscale('log', base=2)
+    whole.set_xticks([t for t in (128, 256, 512, 1024) if t < max(p['fp'] for p in points) / 1024 * 1.2])
+    whole.xaxis.set_major_formatter(matplotlib.ticker.ScalarFormatter())
+    whole.xaxis.set_minor_locator(matplotlib.ticker.NullLocator())
+    whole.set_xlim(left=120)
     whole.set_title('Όλα τα σημεία', fontsize=12)
-    draw(zoom, near, [p for p in front if p in near], [(p, n) for p, n in numbered if p in near], hollow)
+    draw(zoom, near, [p for p in front if p in near], [(p, n) for p, n in numbered if p in near], crosses)
     zoom.set_title('Μεγέθυνση στις λίστες', fontsize=12)
-    fig.subplots_adjust(bottom=0.27, wspace=0.28)
-    legend(fig, allocators, extra)
+    handles = [Line2D([], [], ls='none', marker='o', ms=5, color=GREY, label=names[0])]
+    if crosses:
+        handles.append(Line2D([], [], ls='none', marker='x', ms=7, mew=1.6, color=BLUE, label=names[1]))
+    handles += [Line2D([], [], color=RED, lw=1.8, marker='o', ms=5.5, label=f'{names[-1]} ({len(front)})'),
+                Line2D([], [], ls='none', marker='*', ms=11, color='black', label='αρχική έκδοση')]
+    fig.subplots_adjust(bottom=0.24, wspace=0.28)
+    fig.legend(handles=handles, loc='lower center', ncol=len(handles), fontsize=10)
     save(fig, name)
     return front
 
@@ -300,11 +299,10 @@ def main():
     z3 = [point(d, a, False) for a in ALLOCATORS for d in DDTS]  # z3 includes the 9 glibc points of z2
     z4 = [point(d, a, True) for a in ALLOCATORS for d in DDTS]
 
-    front2 = plot('pareto_z2', [orig] + z2, ['glibc'])
-    front3 = plot('pareto_z3', [orig] + z3, ALLOCATORS)
-    filled = Line2D([], [], ls='none', marker='o', color='black', label='με flags')
-    hollow = Line2D([], [], ls='none', marker='o', color='black', mfc='white', label='με erase (Ζ3)')
-    front4 = plot('pareto_z4', [orig] + z4 + z3, ALLOCATORS, hollow=z3, extra=[filled, hollow])
+    front2 = plot('pareto_z2', [orig] + z2, ['τα 9 DDT με glibc', 'καμπύλη Pareto'])
+    front3 = plot('pareto_z3', [orig] + z3, ['9 DDT × 5 allocators (45)', 'καμπύλη Pareto'])
+    front4 = plot('pareto_z4', [orig] + z4 + z3, ['Ζ3, με erase (45)', 'Ζ4, με flags (45)', 'καμπύλη Pareto της ένωσης'],
+                  crosses=z4)
 
     out = ['# R07 — Ανάλυση των μετρήσεων (παράγεται από το `scripts/analysis.py`· μην το διορθώνεις με το χέρι)', '',
            'Χρόνος: μέσος όρος, variance και τυπική απόκλιση των 60 τιμών (3 εκτελέσεις × runs=20, Α5). L2 refills nms():',
