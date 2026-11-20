@@ -1,0 +1,71 @@
+% Αναφορά 2ης εργαστηριακής άσκησης — Σχεδιασμός Ενσωματωμένων Συστημάτων
+% Μεταγλώττιση με XeLaTeX, μέσα στον φάκελο report/ του repository (δύο φορές, για τον πίνακα περιεχομένων):
+%   xelatex main.tex && xelatex main.tex
+% Οι πίνακες των μετρήσεων (../runs/R07_analysis/tex/) και τα γραφήματα (../runs/R07_analysis/*.pdf) παράγονται από το
+% scripts/analysis.py, οπότε οι αριθμοί τους δεν γράφονται με το χέρι.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage{greek}
+\setotherlanguage{english}
+% Γραμματοσειρές Computer Modern Unicode με ελληνικά (υπάρχουν στο TeX Live, στο Overleaf και στο πακέτο fonts-cmu)
+\setmainfont{CMU Serif}
+\newfontfamily\greekfont{CMU Serif}
+\setsansfont{CMU Sans Serif}
+\setmonofont{CMU Typewriter Text}
+
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{caption}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{../runs/R07_analysis/}}
+\captionsetup{font=small, labelfont=bf}
+\setlength{\emergencystretch}{3em}  % fewer lines that run into the margin
+\lstset{basicstyle=\ttfamily\footnotesize, breaklines=true, columns=fullflexible, frame=single,
+        numbers=left, numberstyle=\tiny\color{gray}, keepspaces=true, showstringspaces=false,
+        commentstyle=\color{gray}, keywordstyle=\bfseries}
+\newcommand{\code}[1]{\texttt{#1}}
+% Παραπομπή στη διαφάνεια N της διάλεξης για DDTR και DMM
+\newcommand{\lect}[1]{(διάλ.~#1)}
+% Πίνακας μετρήσεων που γράφει το scripts/analysis.py
+\newcommand{\datatable}[1]{\input{../runs/R07_analysis/tex/#1.tex}}
+
+\begin{document}
+
+% ------------------------------------------------------------------ εξώφυλλο
+\begin{titlepage}
+\centering
+{\large Εθνικό Μετσόβιο Πολυτεχνείο\\ Σχολή Ηλεκτρολόγων Μηχανικών και Μηχανικών Υπολογιστών\par}
+\vspace{3cm}
+{\LARGE\bfseries Σχεδιασμός Ενσωματωμένων Συστημάτων\par}
+\vspace{0.6cm}
+{\Large 2η Εργαστηριακή Άσκηση\par}
+\vspace{0.4cm}
+{\large Βελτιστοποίηση Δυναμικών Δομών Δεδομένων (DDTR) και\\ Dynamic Memory Management (DMM) στο NMS του YOLOv5\par}
+\vfill
+{\large [Ονοματεπώνυμο 1] — ΑΜ: [.....]\\[2pt] [Ονοματεπώνυμο 2] — ΑΜ: [.....]\par}
+\vspace{1.5cm}
+{\large Νοέμβριος 2026\par}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\input{sections/intro}
+\input{sections/q1}
+\input{sections/q2}
+\input{sections/q3}
+\input{sections/q4}
+\input{sections/conclusions}
+
+\appendix
+\input{sections/appendix}
+
+\end{document}

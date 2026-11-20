@@ -1,0 +1,17 @@
+\begin{tabular}{llrrrrc}
+\toprule
+DDT & allocator & footprint (B) & χρόνος (ms) & variance (ms²) & αστοχίες L2 & Pareto \\
+\midrule
+αρχική & — & 295.936 & 347,41 & 0,2426 & 185.456 &  \\
+\midrule
+vector & glibc & 295.992 & 357,26 & 0,2385 & 187.199 &  \\
+SLL & glibc & 149.232 & 104,15 & 0,2713 & 185.731 &  \\
+DLL & glibc & 156.672 & 87,54 & 0,0274 & 185.763 &  \\
+SLLR & glibc & 149.328 & 104,15 & 0,0316 & 184.462 &  \\
+DLLR & glibc & 156.768 & 88,08 & 0,0185 & 185.346 &  \\
+SLL\_NS & glibc & 148.224 & 103,68 & 0,2793 & 185.631 & $\checkmark$ \\
+DLL\_NS & glibc & 155.616 & 87,01 & 0,1138 & 185.675 & $\checkmark$ \\
+SLLR\_NS & glibc & 148.320 & 102,70 & 0,0330 & 185.671 & $\checkmark$ \\
+DLLR\_NS & glibc & 155.712 & 86,35 & 0,0462 & 185.436 & $\checkmark$ \\
+\bottomrule
+\end{tabular}

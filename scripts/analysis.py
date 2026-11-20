@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # The analysis of all the measurements (R07): the tables of questions 1-4 and the Pareto plots.
 # Inputs: runs/R02_board (board: time, perf, ALLOC_STATS), the Massif of the PC (R03, R04, R06) and the size of a
-# std::map node (R05). Outputs in runs/R07_analysis: tables.md, and pareto_z2/z3/z4 as .png (to look at) and .pdf
-# (for the report). Each decision of ΑΠΟΦΑΣΕΙΣ.md is one function here: times() A5, perf() A6, footprint() A7,
+# std::map node (R05). Outputs in runs/R07_analysis: tables.md, pareto_z2/z3/z4 as .png (to look at) and .pdf
+# (for the report), and in tex/ the tables of the report as LaTeX (report/main.tex reads them). Each decision of ΑΠΟΦΑΣΕΙΣ.md is one function here: times() A5, perf() A6, footprint() A7,
 # pareto() A14, fragmentation() A16.
 #   python3 scripts/analysis.py        (needs matplotlib; on Ubuntu: sudo apt install python3-matplotlib)
 import os
@@ -20,6 +20,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 RUNS = os.path.join(ROOT, 'runs')
 BOARD = os.path.join(RUNS, 'R02_board')
 OUT = os.path.join(RUNS, 'R07_analysis')
+TEX = os.path.join(OUT, 'tex')
 
 # The 9 DDTs, in the order of scripts/ddts.sh, with the short names of the report
 DDTS = re.search(r'DDTS="([^"]*)"', open(os.path.join(ROOT, 'scripts', 'ddts.sh')).read()).group(1).split()
@@ -185,7 +186,9 @@ def legend(fig, allocators, extra=()):
 
 def save(fig, name):
     for ext in ('png', 'pdf'):
-        fig.savefig(f'{OUT}/{name}.{ext}', dpi=150, bbox_inches='tight')
+        # without a creation date, so that the same data give the same file
+        fig.savefig(f'{OUT}/{name}.{ext}', dpi=150, bbox_inches='tight',
+                    metadata={'CreationDate': None} if ext == 'pdf' else None)
     plt.close(fig)
 
 
@@ -231,6 +234,60 @@ def table_rows(points, front, with_counters):
     return rows
 
 
+# ---------------------------------------------------------------- LaTeX tables of the report
+
+def tex_table(name, columns, align, rows, groups=()):
+    """Writes tex/<name>.tex: one booktabs tabular, with a midrule before each row number in `groups`."""
+    lines = [r'\begin{tabular}{' + align + '}', r'\toprule', ' & '.join(columns) + r' \\', r'\midrule']
+    for i, cells in enumerate(rows):
+        if i in groups:
+            lines.append(r'\midrule')
+        lines.append(' & '.join(cells) + r' \\')
+    lines += [r'\bottomrule', r'\end{tabular}']
+    open(f'{TEX}/{name}.tex', 'w').write('\n'.join(lines) + '\n')
+
+
+def tex_name(p):
+    return 'αρχική' if p['ddt'] == 'orig' else SHORT[p['ddt']].replace('_', r'\_')
+
+
+def tex_cells(p, front):
+    """DDT, allocator, footprint (with a dagger if it changes from run to run), time, variance, L2 refills, Pareto."""
+    fp = gr(p['fp']) + (r'$^\dagger$' if p['fp_min'] != p['fp_max'] else '')
+    alloc = '—' if p['ddt'] == 'orig' else p['alloc']
+    return [tex_name(p), alloc, fp, gr(p['time'], 2), gr(p['var'], 4), gr(p['l2d_nms']),
+            r'$\checkmark$' if p in front else '']
+
+
+def tex_counters(p, with_fragmentation):
+    """DDT, allocator, mmap_bytes and malloc_bytes of the 10 runs, and the fragmentation of A16."""
+    pairs = STATS[p['exe']]
+    cells = [tex_name(p), p['alloc'], values_with_counts([a for a, _ in pairs]),
+             values_with_counts([b for _, b in pairs])]
+    if with_fragmentation:
+        cells.append(gr(fragmentation(p['exe'])[0] * 100, 1) + r'\,\%')
+    return cells
+
+
+def write_tex(orig, z2, z3, z4, front2, front3, front4):
+    os.makedirs(TEX, exist_ok=True)
+    head = ['DDT', 'allocator', 'footprint (B)', 'χρόνος (ms)', 'variance (ms²)', 'αστοχίες L2', 'Pareto']
+    tex_table('z2', head, 'llrrrrc', [tex_cells(p, front2) for p in [orig] + z2], groups=[1])
+    tex_table('z3', head, 'llrrrrc', [tex_cells(p, front3) for p in [orig] + z3], groups=range(1, 46, 9))
+    rows = []
+    for p3, p4 in zip(z3, z4):
+        cells = tex_cells(p4, front4)
+        change = (p4['time'] / p3['time'] - 1) * 100
+        sign = '+' if change > 0 else '−'  # a real minus sign, not a hyphen
+        rows.append(cells[:6] + [sign + gr(abs(change), 1) + r'\,\%', cells[6]])
+    tex_table('z4', head[:6] + ['έναντι Ζ3', 'Pareto'], 'llrrrrrc', rows, groups=range(9, 45, 9))
+    counters = ['DDT', 'allocator', r'mmap\_bytes', r'malloc\_bytes (αιχμή)']
+    tex_table('z3_counters', counters, 'llrr', [tex_counters(p, False) for p in z3 if p['alloc'] in OWN],
+              groups=range(9, 36, 9))
+    tex_table('z4_counters', counters + ['fragmentation'], 'llrrr',
+              [tex_counters(p, True) for p in z4 if p['alloc'] in OWN], groups=range(9, 36, 9))
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     orig = point('orig', 'glibc', False)
@@ -238,10 +295,10 @@ def main():
     z3 = [point(d, a, False) for a in ALLOCATORS for d in DDTS]  # z3 includes the 9 glibc points of z2
     z4 = [point(d, a, True) for a in ALLOCATORS for d in DDTS]
 
-    front2 = plot('pareto_z2', 'Ζ2: τα 9 DDT με glibc και η αρχική έκδοση', [orig] + z2, ['glibc'])
-    front3 = plot('pareto_z3', 'Ζ3: 9 DDT × 5 allocators και η αρχική έκδοση', [orig] + z3, ALLOCATORS)
+    front2 = plot('pareto_z2', 'Ζ2 — τα 9 DDT με glibc και η αρχική έκδοση', [orig] + z2, ['glibc'])
+    front3 = plot('pareto_z3', 'Ζ3 — 9 DDT × 5 allocators και η αρχική έκδοση', [orig] + z3, ALLOCATORS)
     hollow = Line2D([], [], ls='none', marker='o', color='black', mfc='none', label='Ζ3 (χωρίς γέμισμα)')
-    front4 = plot('pareto_z4', 'Ζ4: εκδοχή με flags (γεμάτα) μαζί με τα σημεία του Ζ3 (άδεια)', [orig] + z4 + z3,
+    front4 = plot('pareto_z4', 'Ζ4 — εκδοχή με flags (γεμάτα) μαζί με τα σημεία του Ζ3 (άδεια)', [orig] + z4 + z3,
                   ALLOCATORS, hollow=z3, extra=[hollow])
 
     out = ['# R07 — Ανάλυση των μετρήσεων (παράγεται από το `scripts/analysis.py`· μην το διορθώνεις με το χέρι)', '',
@@ -318,7 +375,8 @@ def main():
             f'Μεταβολή του μέσου όρου (απόλυτη) αν αφαιρεθούν τα 1α runs: διάμεσος {gr(statistics.median(change), 2)}%, '
             f'το πολύ {gr(max(change), 2)}%.', '']
     open(f'{OUT}/tables.md', 'w').write('\n'.join(out))
-    print(f'written {OUT}/tables.md and pareto_z2/z3/z4 (.png, .pdf)')
+    write_tex(orig, z2, z3, z4, front2, front3, front4)
+    print(f'written {OUT}/tables.md, pareto_z2/z3/z4 (.png, .pdf) and the LaTeX tables in {TEX}')
 
 
 if __name__ == '__main__':

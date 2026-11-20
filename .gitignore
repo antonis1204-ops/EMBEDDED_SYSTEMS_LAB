@@ -6,3 +6,7 @@ lab2.tar.gz
 lab2_results.tar.gz
 # Settings that VS Code writes on its own when the folder is opened (e.g. by the CMake Tools extension)
 .vscode/
+report/*.aux
+report/*.log
+report/*.toc
+report/*.out
