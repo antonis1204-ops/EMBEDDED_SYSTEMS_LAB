@@ -3,23 +3,17 @@
 %   xelatex main.tex && xelatex main.tex
 % Οι πίνακες των μετρήσεων (../runs/R07_analysis/tex/) και τα γραφήματα (../runs/R07_analysis/*.pdf) παράγονται από το
 % scripts/analysis.py, οπότε οι αριθμοί τους δεν γράφονται με το χέρι.
-\documentclass[11pt,a4paper]{article}
+\documentclass[12pt,a4paper]{article}
 
 \usepackage{fontspec}
 \usepackage{polyglossia}
 \setdefaultlanguage{greek}
 \setotherlanguage{english}
-% Γραμματοσειρές Computer Modern Unicode με ελληνικά (υπάρχουν στο TeX Live, στο Overleaf και στο πακέτο fonts-cmu).
-% Η main_arial.tex ορίζει το \arialtrial: τότε το κείμενο είναι σε Arial, όπως η αναφορά της 1ης άσκησης, ή, όπου δεν υπάρχει
-% η Arial, σε Liberation Sans, που έχει τις ίδιες διαστάσεις χαρακτήρων.
-\ifdefined\arialtrial
-  \IfFontExistsTF{Arial}{\def\bodyfont{Arial}}{\def\bodyfont{Liberation Sans}}
-\else
-  \def\bodyfont{CMU Serif}
-\fi
+% Arial 12pt, όπως η αναφορά της 1ης άσκησης. Όπου δεν υπάρχει η Arial (π.χ. Linux), μπαίνει η Liberation Sans, που έχει τις
+% ίδιες διαστάσεις χαρακτήρων. Ο κώδικας σε CMU Typewriter (TeX Live, Overleaf, πακέτο fonts-cmu).
+\IfFontExistsTF{Arial}{\def\bodyfont{Arial}}{\def\bodyfont{Liberation Sans}}
 \setmainfont{\bodyfont}
 \newfontfamily\greekfont{\bodyfont}
-\setsansfont{CMU Sans Serif}
 \setmonofont{CMU Typewriter Text}
 
 \usepackage[margin=2.3cm]{geometry}

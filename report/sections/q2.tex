@@ -24,7 +24,7 @@
 δουλεύει με όλα τα DDT. Οι αλλαγές είναι τέσσερις, και είναι οι εξής:
 \begin{itemize}
   \item \textbf{Το map.} Δηλώνεται ως \code{std::map<float, Dets> m;}, και στη γραμμή που δημιουργεί τη δομή μιας νέας κλάσης
-    γράφουμε \code{Dets()} αντί για \code{std::vector<Detection>()}.
+    γράφουμε \code{Dets()} αντί για \code{std::\allowbreak vector<Detection>()}.
   \item \textbf{Η σύγκριση.} Η \code{sort()} της DDTR συγκρίνει με τον \code{operator<}. Για να έρθει πρώτο το πλαίσιο με το
     μεγαλύτερο confidence, «μικρότερο» πρέπει να σημαίνει «με μεγαλύτερο confidence», οπότε ο \code{operator<} επιστρέφει
     \code{a.conf > b.conf}. Η \code{cmp()} της αρχικής δεν χρειάζεται πια και τη σβήσαμε.
