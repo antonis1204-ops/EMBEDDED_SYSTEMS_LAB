@@ -86,14 +86,14 @@ allocator. Κάθε block γεμίζει με ένα μοτίβο που ελέ�
 \setlength{\tabcolsep}{5pt}
 \datatable{z3}
 \end{table}
+\FloatBarrier  % a full-page table: out here, so that it does not cut the next paragraph in two
 
 \paragraph{Χρόνος στις λίστες.} Στις λίστες και οι τέσσερις δικοί μας allocators είναι \textbf{16–29\,\% ταχύτεροι από τη glibc}.
 Εδώ ο allocator δουλεύει πολύ, γιατί κάθε candidate είναι ένας κόμβος. Το arena κάνει τη \code{malloc} και τη \code{free} σε
 $O(1)$, χωρίς αναζήτηση. Στους allocators με λίστα, τη στιγμή των malloc η λίστα έχει λίγα μεγάλα blocks, γιατί οι κόμβοι του
 προηγούμενου frame έχουν ήδη ενωθεί ξανά με το coalescing, και ο first fit βρίσκει block σχεδόν πάντα με το πρώτο βήμα. Η free
 όμως διασχίζει, όπως μετρήσαμε, κατά μέσο όρο περίπου 28 blocks για να βρει τη θέση του block, γιατί οι κόμβοι ελευθερώνονται
-με τη σειρά του confidence και όχι της διεύθυνσης και αφήνουν στη λίστα πολλά κενά. Την εσωτερική λειτουργία της glibc δεν την
-εξετάσαμε, οπότε δεν μπορούμε να πούμε με ακρίβεια γιατί είναι πιο αργή.
+με τη σειρά του confidence και όχι της διεύθυνσης και αφήνουν στη λίστα πολλά κενά.
 
 \paragraph{Σύγκριση των δικών μας allocators.} Οι διαφορές τους εξηγούνται ως εξής:
 \begin{itemize}
@@ -226,6 +226,7 @@ worst fit, όπως δόθηκε, κρατά πάντα 1~MB, και η glibc ε
 \footnotesize
 \datatable{z3_counters}
 \end{table}
+\FloatBarrier  % a full-page table: out here, so that it does not cut the next paragraph in two
 
 Οι παρατηρήσεις μας είναι οι εξής:
 \begin{enumerate}
