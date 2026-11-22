@@ -57,7 +57,7 @@ for (auto item = dets.begin(); item != dets.end(); ++item, ++i) {
     υπολογίζουμε από τα μεγέθη, γιατί για να το μετρήσουμε θα έπρεπε να αλλάξουμε τη μορφή των blocks μόνο στο build των μετρητών.
 \end{itemize}
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \caption{Οι μετρητές των δικών μας allocators με flags και το fragmentation τους (μέσος όρος των 10 εκτελέσεων).}
 \label{tab:q42}
@@ -65,7 +65,7 @@ for (auto item = dets.begin(); item != dets.end(); ++item, ++i) {
 \datatable{z4_counters}
 \end{table}
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \caption{Το internal fragmentation ενός κόμβου λίστας.}
 \label{tab:q42int}
@@ -88,7 +88,7 @@ DLL (\code{next}, \code{prev}, \code{Detection}) & 168~B & 192~B & 12,5\,\% & 17
 % ------------------------------------------------------------------
 \subsection{Πίνακας μετρήσεων και εξήγηση ανά περίπτωση}\label{sec:q43}
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \caption{Η εκδοχή με flags για τα 9 DDT με τους 5 allocators. Η στήλη «έναντι Ζ3» συγκρίνει τον χρόνο με τον ίδιο
 συνδυασμό χωρίς flags. Με $^\dagger$ σημειώνονται τα footprints που αλλάζουν από εκτέλεση σε εκτέλεση, και με \checkmark{} τα
@@ -100,7 +100,7 @@ DLL (\code{next}, \code{prev}, \code{Detection}) & 168~B & 192~B & 12,5\,\% & 17
 
 Τα flags αλλάζουν τον χρόνο προς τρεις κατευθύνσεις, ανάλογα με το DDT (Πίνακας~\ref{tab:q43sum}).
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \caption{Η μεταβολή του χρόνου με flags σε σχέση με το Ζητούμενο~3.}
 \label{tab:q43sum}
@@ -145,7 +145,7 @@ blocks, έναντι 28 με \code{erase} (ενότητα~\ref{sec:q32}). Έτσ
 Στο Σχήμα~\ref{fig:q44} τα σημεία της εκδοχής με flags είναι μπλε σταυροί και του Ζητουμένου~3 γκρι κουκκίδες. Σχεδιάζουμε μία καμπύλη Pareto, της ένωσης των δύο συνόλων, γιατί αυτή δείχνει
 ποια σημεία, από οποιαδήποτε εκδοχή, είναι βέλτιστα. Οι αριθμοί αντιστοιχούν στον Πίνακα~\ref{tab:q44}.
 
-\begin{figure}[H]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{pareto_z4.pdf}
 \caption{Footprint και χρόνος εκτέλεσης για την εκδοχή με flags (μπλε σταυροί) και για το Ζητούμενο~3 (γκρι
@@ -153,7 +153,7 @@ blocks, έναντι 28 με \code{erase} (ενότητα~\ref{sec:q32}). Έτσ
 \label{fig:q44}
 \end{figure}
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \caption{Τα εννέα σημεία της καμπύλης Pareto της ένωσης.}
 \label{tab:q44}
@@ -185,7 +185,7 @@ flags, αντικατέστησε τη SLL\_NS + first fit του Ζητουμέ
 % ------------------------------------------------------------------
 \subsection{Βέλτιστο DDT και allocator με flags}\label{sec:q45}
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \caption{Οι βέλτιστες επιλογές σε κάθε ζητούμενο. Όπου η επιλογή μας για τον χρόνο διαφέρει από το ελάχιστο, δίνεται σε
 παρένθεση. Στο Ζητούμενο~2 ο roving pointer δεν βοηθά τον βρόχο μας (ενότητα~\ref{sec:q23}), και στο Ζητούμενο~3 η διαφορά από τον

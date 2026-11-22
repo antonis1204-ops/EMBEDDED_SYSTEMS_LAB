@@ -5,7 +5,7 @@
 ή τον αλγόριθμο. Τη μετρήσαμε με το ίδιο πρωτόκολλο που χρησιμοποιούμε στα Ζητούμενα 2–4, ώστε να μπαίνει στα ίδια Pareto
 plots. Τα αποτελέσματα δίνονται στον Πίνακα~\ref{tab:q1}.
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \caption{Η αρχική έκδοση στην πλακέτα (χρόνος και αστοχίες της L2) και στο Massif (footprint).}
 \label{tab:q1}
@@ -36,7 +36,7 @@ footprint της \code{nms()} (Massif) & \textbf{295.936~B} \\
 Τρέξαμε τρεις φορές την εντολή \code{./bin/nms-orig input=data/detrac\_y5s\_640.bin runs=20}. Κάθε run τυπώνει τον συνολικό
 χρόνο της \code{nms()} για τα 192 frames.
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \caption{Ο χρόνος της αρχικής έκδοσης σε τρεις εκτελέσεις των 20 runs.}
 \label{tab:q12}
@@ -82,7 +82,7 @@ ms_print --threshold=0 massif_orig.out > ms_print_orig.txt
 κόμβους του map της \code{nms()}. Το \code{--peak-inaccuracy} είναι η μέγιστη ανακρίβεια του peak, επίσης με προεπιλογή 1\,\%,
 και με τιμή 0 το Massif καταγράφει το peak χωρίς ανακρίβεια.
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \caption{Οι εγγραφές του δέντρου στο peak snapshot του Massif για την αρχική έκδοση.}
 \label{tab:q13}

@@ -21,7 +21,22 @@
 \usepackage{booktabs}
 \usepackage{array}
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}  % text column without stretched spaces
-\usepackage{float}
+\usepackage{flafter}             % a table or figure never comes before the place where it is defined
+\usepackage[section]{placeins}  % nor after the start of the next section or subsection
+\let\plainsubsection\subsection
+\renewcommand{\subsection}{\FloatBarrier\plainsubsection}
+% Big tables may share a page with text (at its top), and a page of tables starts at the top instead of spreading them.
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{\floatsep}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
 \usepackage{xcolor}
 \usepackage{listings}
 \usepackage{caption}
