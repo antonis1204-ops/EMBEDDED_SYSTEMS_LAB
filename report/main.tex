@@ -38,6 +38,9 @@
 \setlength{\@fpbot}{0pt plus 1fil}
 \makeatother
 \usepackage{xcolor}
+\usepackage{tikz}
+\pgfdeclarelayer{background}
+\pgfsetlayers{background,main}
 \usepackage{listings}
 \usepackage{caption}
 \usepackage{amssymb}
@@ -58,19 +61,39 @@
 \begin{document}
 
 % ------------------------------------------------------------------ εξώφυλλο
+% The cover of our first report: positions in bp from the top left corner of the page, sizes, small capitals (a 16pt
+% capital and 12.5pt capitals), letter spacing (1bp) and the light grey of Word, all as measured on that PDF.
+\definecolor{wordgray}{RGB}{192,192,192}
+\newcommand{\sm}[1]{{\fontsize{12.5}{12.5}\selectfont #1}}
+\newcommand{\up}[3]{\raisebox{#2}{\fontsize{#1}{#1}\selectfont #3}}
+\newcommand{\spaced}[1]{\addfontfeatures{LetterSpace=#1}}  % in % of the font size: 6.27 is 1bp at 16pt
 \begin{titlepage}
-\centering
-{\large Εθνικό Μετσόβιο Πολυτεχνείο\\ Σχολή Ηλεκτρολόγων Μηχανικών και Μηχανικών Υπολογιστών\par}
-\vspace{3cm}
-{\LARGE\bfseries Σχεδιασμός Ενσωματωμένων Συστημάτων\par}
-\vspace{0.6cm}
-{\Large 2η Εργαστηριακή Άσκηση\par}
-\vspace{0.4cm}
-{\large (Dynamic Data Type Refinement \& Dynamic Memory Management)\par}
-\vfill
-{\large Αλιφραγκής Αντώνιος — ΑΜ: 03122146\\[2pt] Θωμόπουλος Μάριος Φανούριος — ΑΜ: 03122030\par}
-\vspace{1.5cm}
-{\large Νοέμβριος 2026\par}
+\begin{tikzpicture}[remember picture, overlay, shift={(current page.north west)}, x=1bp, y=-1bp,
+                    every node/.style={inner sep=0pt, outer sep=0pt}]
+  \node[anchor=north west] at (90.02, 86.02) {\includegraphics[width=81.16bp, height=79.53bp]{ntua_logo.png}};
+  \begin{scope}[every node/.append style={anchor=base west, font=\fontsize{16}{16}\selectfont\itshape}]
+    \node at (181.8, 85.17) {Ε\sm{ΘΝΙΚΟ} Μ\sm{ΕΤΣΟΒΙΟ} Π\sm{ΟΛΥΤΕΧΝΕΙΟ}};
+    \node at (181.8, 104.07) {Σ\sm{ΧΟΛΗ} Η\sm{ΛΕΚΤΡΟΛΟΓΩΝ} Μ\sm{ΗΧΑΝΙΚΩΝ}};
+    \node at (181.8, 122.97) {\sm{ΚΑΙ} Μ\sm{ΗΧΑΝΙΚΩΝ} Υ\sm{ΠΟΛΟΓΙΣΤΩΝ}};
+    \node (l1) at (181.8, 141.87) {ΣΧΕΔΙΑΣΜΟΣ ΕΝΣΩΜΑΤΩΜΕΝΩΝ};
+    \node (l2) at (181.8, 160.77) {ΣΥΣΤΗΜΑΤΩΝ};
+    \node (l3) at (181.8, 179.57) {9\up{11.2}{6.2bp}{ο}\kern0.5bp\ Ε\sm{ΞΑΜΗΝΟ} \sm{/} Ρ\sm{ΟΗ} Υ};
+  \end{scope}
+  \begin{scope}[every node/.append style={anchor=base}]
+    \node[font=\fontsize{26}{26}\selectfont\bfseries] (t) at (297.64, 331.99) {2\up{18.2}{9.08bp}{η} ΕΡΓΑΣΤΗΡΙΑΚΗ ΑΣΚΗΣΗ};
+    \draw[line width=0.38bp] ([yshift=-5.51bp]t.base west) -- ([yshift=-5.51bp]t.base east);
+    \node[font=\fontsize{16}{16}\selectfont\bfseries\itshape\spaced{6.27}] at (297.64, 376.77) {DYNAMIC DATA TYPE REFINEMENT \& DYNAMIC};
+    \node[font=\fontsize{16}{16}\selectfont\bfseries\itshape\spaced{6.27}] at (297.64, 395.57) {MEMORY MANAGEMENT};
+    \node[font=\fontsize{16}{16}\selectfont\bfseries\spaced{2.7}] (n1) at (297.64, 541.47) {ΑΛΙΦΡΑΓΚΗΣ ΑΝΤΩΝΙΟΣ A.Μ.:03122146};
+    \node[font=\fontsize{16}{16}\selectfont\bfseries\spaced{2.7}] (n2) at (297.64, 560.37) {ΘΩΜΟΠΟΥΛΟΣ ΜΑΡΙΟΣ ΦΑΝΟΥΡΙΟΣ A.Μ.:03122030};
+    \node[font=\fontsize{16}{16}\selectfont\bfseries] (g) at (297.64, 605.17) {ΟΜΑΔΑ 20};
+    \node[font=\fontsize{16}{16}\selectfont] at (297.64, 769.87) {2026};
+  \end{scope}
+  \begin{pgfonlayer}{background}
+    \foreach \n in {l1, l2, l3, n1, n2, g}
+      \fill[wordgray] ([yshift=13.4bp]\n.base west) rectangle ([yshift=-5.4bp]\n.base east);
+  \end{pgfonlayer}
+\end{tikzpicture}
 \end{titlepage}
 
 \tableofcontents
