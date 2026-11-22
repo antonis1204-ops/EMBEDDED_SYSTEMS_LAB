@@ -19,7 +19,8 @@
 % ------------------------------------------------------------------
 \subsection{Ενσωμάτωση της βιβλιοθήκης DDTR στη \code{nms()}}\label{sec:q21}
 
-Αλλάξαμε μόνο το \code{postprocess.cpp}, και κρατήσαμε το \code{std::map} και το \code{res} όπως ζητά η εκφώνηση. Ο τύπος
+Αλλάξαμε μόνο το \code{postprocess.cpp}, και κρατήσαμε το \code{std::map} και το \code{res} όπως ζητά η εκφώνηση. Ο κώδικας
+της λύσης είναι στον φάκελο \code{code/}, που παραδίδουμε μαζί με την αναφορά. Ο τύπος
 \code{Dets} επιλέγει το DDT και τον allocator κατά τη μεταγλώττιση, από τα ορίσματα του \code{build.sh}, οπότε ένας κώδικας
 δουλεύει με όλα τα DDT. Οι αλλαγές είναι τέσσερις, και είναι οι εξής:
 \begin{itemize}
@@ -42,7 +43,7 @@ for (auto item = dets.begin(); item != dets.end(); ++item) {
   ++next;
   while (next != dets.end()) {
     if (iou(item->bbox, next->bbox) > nms_thresh)
-      next = dets.erase(next);  // returns the box after the erased one
+      next = dets.erase(next);
     else
       ++next;
   }

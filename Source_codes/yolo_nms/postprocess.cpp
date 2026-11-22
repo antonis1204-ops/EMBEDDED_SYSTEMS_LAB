@@ -33,7 +33,6 @@ static float iou(float lbox[4], float rbox[4]) {
   return interBoxS / (lbox[2] * lbox[3] + rbox[2] * rbox[3] - interBoxS);
 }
 
-// The sort() of the DDTR orders with operator<: "smaller" means higher confidence, so the best box comes first.
 static bool operator<(const Detection& a, const Detection& b) {
   return a.conf > b.conf;
 }
@@ -51,10 +50,7 @@ void nms(std::vector<Detection>& res, float* output, float conf_thresh, float nm
   for (auto it = m.begin(); it != m.end(); it++) {
     auto& dets = it->second;
     dets.sort();
-    // Iterators, not indices: on a list dets[n] and dets.begin() + n walk from the first node.
 #ifdef NMS_FLAG
-    // A rejected box is not erased but marked with 1 in the flags, one per box in the sorted order;
-    // marked boxes are skipped, so the same pairs are compared as with erase.
     Flags removed(dets.size(), 0);
     std::size_t i = 0;
     for (auto item = dets.begin(); item != dets.end(); ++item, ++i) {
@@ -73,7 +69,7 @@ void nms(std::vector<Detection>& res, float* output, float conf_thresh, float nm
       ++next;
       while (next != dets.end()) {
         if (iou(item->bbox, next->bbox) > nms_thresh)
-          next = dets.erase(next);  // returns the box after the erased one
+          next = dets.erase(next);
         else
           ++next;
       }

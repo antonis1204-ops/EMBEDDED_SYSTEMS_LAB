@@ -1,0 +1,70 @@
+R08b (Claude, x86-64, 22/11): how long the free list is when malloc and when free are called, and how many blocks each
+free walks to find the place of the block, for first, best and worst fit, all 9 DDTs, with erase and with flags.
+NOT a measurement for the report's tables: it checks the explanation of 3.2. It corrects R08 (free_list_search.txt),
+which measured only the mallocs; the pseudo-report had concluded from it, without measuring, that the frees are short too.
+Method: a copy of Source_codes/yolo_nms; in each fit allocator, counters for the mallocs, the blocks visited by the search
+of malloc, the frees, the blocks passed by the while loop of insert() when called from free(), and the length of the free
+list at every malloc and free (and its maximum). One run (runs=1), with the address randomization off (setarch -R).
+Columns: variant DDT allocator mallocs .. steps/malloc .. list_at_malloc(avg) frees .. steps/free .. list_at_free(avg) max_list
+
+erase double_linked_list best_fit 76342 malloc 2.01 steps/malloc 2.0 list_at_malloc 76342 free 27.42 steps/free 50.4 list_at_free 132 max_list
+erase double_linked_list_no_sentinel best_fit 74970 malloc 2.00 steps/malloc 2.0 list_at_malloc 74970 free 27.69 steps/free 50.4 list_at_free 131 max_list
+erase roving_double_linked_list best_fit 76342 malloc 2.01 steps/malloc 2.0 list_at_malloc 76342 free 27.42 steps/free 50.4 list_at_free 132 max_list
+erase roving_double_linked_list_no_sentinel best_fit 74970 malloc 2.00 steps/malloc 2.0 list_at_malloc 74970 free 27.69 steps/free 50.4 list_at_free 131 max_list
+erase roving_single_linked_list best_fit 76342 malloc 2.01 steps/malloc 2.0 list_at_malloc 76342 free 27.42 steps/free 50.4 list_at_free 132 max_list
+erase roving_single_linked_list_no_sentinel best_fit 74970 malloc 2.00 steps/malloc 2.0 list_at_malloc 74970 free 27.70 steps/free 50.4 list_at_free 131 max_list
+erase single_linked_list best_fit 76342 malloc 2.01 steps/malloc 2.0 list_at_malloc 76342 free 27.42 steps/free 50.4 list_at_free 132 max_list
+erase single_linked_list_no_sentinel best_fit 74970 malloc 2.00 steps/malloc 2.0 list_at_malloc 74970 free 27.70 steps/free 50.4 list_at_free 131 max_list
+erase vector best_fit 5119 malloc 3.73 steps/malloc 3.8 list_at_malloc 5119 free 2.40 steps/free 3.8 list_at_free 8 max_list
+flags double_linked_list best_fit 77028 malloc 2.01 steps/malloc 2.0 list_at_malloc 77028 free 32.75 steps/free 61.8 list_at_free 187 max_list
+flags double_linked_list_no_sentinel best_fit 75656 malloc 2.00 steps/malloc 2.0 list_at_malloc 75656 free 33.21 steps/free 62.6 list_at_free 186 max_list
+flags roving_double_linked_list best_fit 77028 malloc 2.01 steps/malloc 2.0 list_at_malloc 77028 free 32.75 steps/free 61.8 list_at_free 187 max_list
+flags roving_double_linked_list_no_sentinel best_fit 75656 malloc 2.00 steps/malloc 2.0 list_at_malloc 75656 free 33.21 steps/free 62.6 list_at_free 186 max_list
+flags roving_single_linked_list best_fit 77028 malloc 2.01 steps/malloc 2.0 list_at_malloc 77028 free 32.76 steps/free 61.8 list_at_free 186 max_list
+flags roving_single_linked_list_no_sentinel best_fit 75656 malloc 2.00 steps/malloc 2.0 list_at_malloc 75656 free 33.22 steps/free 62.6 list_at_free 187 max_list
+flags single_linked_list best_fit 77028 malloc 2.01 steps/malloc 2.0 list_at_malloc 77028 free 32.76 steps/free 61.8 list_at_free 186 max_list
+flags single_linked_list_no_sentinel best_fit 75656 malloc 2.00 steps/malloc 2.0 list_at_malloc 75656 free 33.22 steps/free 62.6 list_at_free 187 max_list
+flags vector best_fit 5805 malloc 3.83 steps/malloc 3.9 list_at_malloc 5805 free 2.58 steps/free 3.9 list_at_free 8 max_list
+erase double_linked_list first_fit 76342 malloc 1.00 steps/malloc 5.6 list_at_malloc 76342 free 27.51 steps/free 52.7 list_at_free 135 max_list
+erase double_linked_list_no_sentinel first_fit 74970 malloc 1.00 steps/malloc 2.0 list_at_malloc 74970 free 27.56 steps/free 50.4 list_at_free 131 max_list
+erase roving_double_linked_list first_fit 76342 malloc 1.00 steps/malloc 5.6 list_at_malloc 76342 free 27.51 steps/free 52.7 list_at_free 135 max_list
+erase roving_double_linked_list_no_sentinel first_fit 74970 malloc 1.00 steps/malloc 2.0 list_at_malloc 74970 free 27.56 steps/free 50.4 list_at_free 131 max_list
+erase roving_single_linked_list first_fit 76342 malloc 1.01 steps/malloc 5.6 list_at_malloc 76342 free 27.57 steps/free 52.6 list_at_free 136 max_list
+erase roving_single_linked_list_no_sentinel first_fit 74970 malloc 1.00 steps/malloc 2.0 list_at_malloc 74970 free 27.57 steps/free 50.4 list_at_free 131 max_list
+erase single_linked_list first_fit 76342 malloc 1.01 steps/malloc 5.6 list_at_malloc 76342 free 27.57 steps/free 52.6 list_at_free 136 max_list
+erase single_linked_list_no_sentinel first_fit 74970 malloc 1.00 steps/malloc 2.0 list_at_malloc 74970 free 27.57 steps/free 50.4 list_at_free 131 max_list
+erase vector first_fit 5119 malloc 1.02 steps/malloc 3.8 list_at_malloc 5119 free 1.32 steps/free 4.0 list_at_free 9 max_list
+flags double_linked_list first_fit 77028 malloc 1.00 steps/malloc 5.6 list_at_malloc 77028 free 32.71 steps/free 63.1 list_at_free 186 max_list
+flags double_linked_list_no_sentinel first_fit 75656 malloc 1.00 steps/malloc 2.0 list_at_malloc 75656 free 33.06 steps/free 62.7 list_at_free 187 max_list
+flags roving_double_linked_list first_fit 77028 malloc 1.00 steps/malloc 5.6 list_at_malloc 77028 free 32.71 steps/free 63.1 list_at_free 186 max_list
+flags roving_double_linked_list_no_sentinel first_fit 75656 malloc 1.00 steps/malloc 2.0 list_at_malloc 75656 free 33.06 steps/free 62.7 list_at_free 187 max_list
+flags roving_single_linked_list first_fit 77028 malloc 1.00 steps/malloc 5.6 list_at_malloc 77028 free 32.71 steps/free 63.2 list_at_free 186 max_list
+flags roving_single_linked_list_no_sentinel first_fit 75656 malloc 1.00 steps/malloc 2.0 list_at_malloc 75656 free 33.10 steps/free 62.7 list_at_free 187 max_list
+flags single_linked_list first_fit 77028 malloc 1.00 steps/malloc 5.6 list_at_malloc 77028 free 32.71 steps/free 63.2 list_at_free 186 max_list
+flags single_linked_list_no_sentinel first_fit 75656 malloc 1.00 steps/malloc 2.0 list_at_malloc 75656 free 33.10 steps/free 62.7 list_at_free 187 max_list
+flags vector first_fit 5805 malloc 1.02 steps/malloc 4.0 list_at_malloc 5805 free 1.28 steps/free 4.1 list_at_free 9 max_list
+erase double_linked_list worst_fit 76342 malloc 4.63 steps/malloc 4.6 list_at_malloc 76342 free 27.60 steps/free 52.0 list_at_free 135 max_list
+erase double_linked_list_no_sentinel worst_fit 74970 malloc 1.00 steps/malloc 1.0 list_at_malloc 74970 free 27.60 steps/free 49.4 list_at_free 130 max_list
+erase roving_double_linked_list worst_fit 76342 malloc 4.63 steps/malloc 4.6 list_at_malloc 76342 free 27.60 steps/free 52.0 list_at_free 135 max_list
+erase roving_double_linked_list_no_sentinel worst_fit 74970 malloc 1.00 steps/malloc 1.0 list_at_malloc 74970 free 27.60 steps/free 49.4 list_at_free 130 max_list
+erase roving_single_linked_list worst_fit 76342 malloc 4.63 steps/malloc 4.6 list_at_malloc 76342 free 27.60 steps/free 52.0 list_at_free 135 max_list
+erase roving_single_linked_list_no_sentinel worst_fit 74970 malloc 1.00 steps/malloc 1.0 list_at_malloc 74970 free 27.60 steps/free 49.4 list_at_free 130 max_list
+erase single_linked_list worst_fit 76342 malloc 4.63 steps/malloc 4.6 list_at_malloc 76342 free 27.60 steps/free 52.0 list_at_free 135 max_list
+erase single_linked_list_no_sentinel worst_fit 74970 malloc 1.00 steps/malloc 1.0 list_at_malloc 74970 free 27.60 steps/free 49.4 list_at_free 130 max_list
+erase vector worst_fit 5119 malloc 2.84 steps/malloc 2.8 list_at_malloc 5119 free 1.31 steps/free 3.0 list_at_free 8 max_list
+flags double_linked_list worst_fit 77028 malloc 4.64 steps/malloc 4.6 list_at_malloc 77028 free 32.73 steps/free 62.3 list_at_free 186 max_list
+flags double_linked_list_no_sentinel worst_fit 75656 malloc 1.00 steps/malloc 1.0 list_at_malloc 75656 free 33.11 steps/free 61.7 list_at_free 186 max_list
+flags roving_double_linked_list worst_fit 77028 malloc 4.64 steps/malloc 4.6 list_at_malloc 77028 free 32.73 steps/free 62.3 list_at_free 186 max_list
+flags roving_double_linked_list_no_sentinel worst_fit 75656 malloc 1.00 steps/malloc 1.0 list_at_malloc 75656 free 33.11 steps/free 61.7 list_at_free 186 max_list
+flags roving_single_linked_list worst_fit 77028 malloc 4.64 steps/malloc 4.6 list_at_malloc 77028 free 32.73 steps/free 62.3 list_at_free 186 max_list
+flags roving_single_linked_list_no_sentinel worst_fit 75656 malloc 1.00 steps/malloc 1.0 list_at_malloc 75656 free 33.11 steps/free 61.7 list_at_free 186 max_list
+flags single_linked_list worst_fit 77028 malloc 4.64 steps/malloc 4.6 list_at_malloc 77028 free 32.73 steps/free 62.3 list_at_free 186 max_list
+flags single_linked_list_no_sentinel worst_fit 75656 malloc 1.00 steps/malloc 1.0 list_at_malloc 75656 free 33.11 steps/free 61.7 list_at_free 186 max_list
+flags vector worst_fit 5805 malloc 2.96 steps/malloc 3.0 list_at_malloc 5805 free 1.27 steps/free 3.1 list_at_free 8 max_list
+
+With the address randomization on (5 runs each): the steps per free and the longest list stay the same (27.3-27.6 and
+130-136 with erase, 32.6-33.2 and 186-188 with flags), but the list at malloc time changes with the place of the mmap pieces:
+best fit 1, 2 or 3 blocks per malloc (so R08's 3.00 was one of these cases), first fit 1.00-1.01 steps on a list of 1-6.5.
+Why: the nodes of a frame are all allocated in the insertion phase, when the previous frame's nodes have been freed and merged
+again into a few big blocks, so the list is short at malloc time. The frees come in the order of the confidence (erase in the
+loop, the rest when the map is destroyed), not of the address, so they leave many holes with no free neighbour.

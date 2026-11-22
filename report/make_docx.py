@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 # Turns the LaTeX report into a Word file (lab2_report.docx) that the students can edit by hand: the text of sections/*.tex
 # through pandoc, the numbers of the sections, tables and figures from main.aux (so compile main.tex first), the cover page
-# of the team's first report, the plots as PNG and the code of the appendix as images. LibreOffice renders the file once,
-# to find the page of every heading for the table of contents. Needs pandoc, LibreOffice, pdftotext, Pygments, Pillow and the
-# DejaVu and Liberation fonts.
+# of the team's first report and the plots as PNG. LibreOffice renders the file once, to find the page of every heading for
+# the table of contents. Needs pandoc, LibreOffice, pdftotext, Pillow and the Liberation fonts.
 #   python3 make_docx.py <first report.docx> <work folder>
 import html
 import json
@@ -14,23 +13,19 @@ import subprocess
 import sys
 import zipfile
 
-from PIL import Image, ImageDraw, ImageFont
-from pygments import lex
-from pygments.lexers import BashLexer, CppLexer
-from pygments.token import Comment, Keyword
+from PIL import ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 FIRST, WORK = sys.argv[1], sys.argv[2]
 OUT = os.path.join(HERE, 'lab2_report.docx')
-SECTIONS = ['intro', 'q1', 'q2', 'q3', 'q4', 'conclusions', 'appendix']
+SECTIONS = ['intro', 'q1', 'q2', 'q3', 'q4', 'conclusions']
 TEXT_WIDTH = 11906 - 2 * 1800            # twips: A4 with the margins of the first report (14.65 cm)
 FIGURE_WIDTH = '14.6cm'
 os.makedirs(WORK, exist_ok=True)
 
 # ---------------------------------------------------------------- numbers of the LaTeX labels
 labels = dict(re.findall(r'\\newlabel\{([^}]+)\}\{\{([^}]*)\}', open(os.path.join(HERE, 'main.aux'), encoding='utf-8').read()))
-labels = {k: re.sub(r'\\Greeknumeral \{(\d)', lambda m: 'ΑΒΓΔ'[int(m.group(1)) - 1], v) for k, v in labels.items()}  # appendix Α
 
 
 def braced(s, i):
@@ -69,65 +64,6 @@ def texttt_dashes(s):
     return out + s[pos:]
 
 
-# ---------------------------------------------------------------- the code of the appendix as images
-MONO = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono%s.ttf'
-FONTS = {style: ImageFont.truetype(MONO % style, 30) for style in ('', '-Bold')}
-WRAP, ROWS, LINE, PAD = 86, 66, 38, 16   # characters per row, rows per image, pixels per row, margin in pixels
-
-
-def code_images(path, language):
-    """PNG images of a source file, as the listings of the PDF: numbered lines, keywords in bold and comments in grey.
-    A line longer than WRAP characters breaks at a space and continues on the next row, indented a little more than the line
-    (as breaklines does in the PDF). All images have the same width, so the same letter size, and a file is cut into equal parts."""
-    text = open(os.path.join(HERE, path), encoding='utf-8').read().expandtabs(4)
-    lines, line = [], []                                    # a line is a list of (character, colour, font)
-    for kind, value in lex(text, CppLexer() if language == 'C++' else BashLexer()):
-        if kind in Comment.Preproc or kind in Keyword:
-            colour, font = '#000000', '-Bold'
-        elif kind in Comment and kind not in Comment.PreprocFile:
-            colour, font = '#808080', ''
-        else:
-            colour, font = '#000000', ''
-        for c in value:
-            if c == '\n':
-                lines.append(line)
-                line = []
-            else:
-                line.append((c, colour, font))
-    rows = []                                               # (line number or None, characters)
-    for number, line in enumerate(lines, 1):
-        lead = next((k for k, c in enumerate(line) if c[0] != ' '), 0) + 4      # the indent of the rows that continue it
-        room, indent = WRAP, []
-        while True:
-            cut = len(line) if len(line) <= room else next((k for k in range(room, room // 2, -1) if line[k][0] == ' '), room)
-            rows.append((None if indent else number, indent + line[:cut]))
-            line = line[cut:]
-            while line and line[0][0] == ' ':
-                line = line[1:]
-            if not line:
-                break
-            room, indent = WRAP - lead, [(' ', '', '')] * lead
-    width = FONTS[''].getlength('M')
-    size = -(-len(rows) // -(-len(rows) // ROWS))                                   # equal parts of at most ROWS rows
-    images = []
-    for start in range(0, len(rows), size):
-        part = rows[start:start + size]
-        image = Image.new('RGB', (int(2 * PAD + (5.5 + WRAP) * width), 2 * PAD + len(part) * LINE), 'white')
-        draw = ImageDraw.Draw(image)
-        draw.rectangle([PAD + 4.3 * width, PAD // 2, image.width - PAD // 2, image.height - PAD // 2], outline='#b0b0b0', width=2)
-        for i, (number, characters) in enumerate(part):
-            y = PAD + i * LINE
-            if number:
-                draw.text((PAD + (3.6 - len(str(number))) * width, y), str(number), font=FONTS[''], fill='#999999')
-            for j, (c, colour, font) in enumerate(characters):
-                if c != ' ':
-                    draw.text((PAD + (5 + j) * width, y), c, font=FONTS[font], fill=colour)
-        name = os.path.join(WORK, 'code_%s_%d.png' % (os.path.basename(path).replace('.', '_'), start // size))
-        image.save(name)
-        images.append(name)
-    return images
-
-
 # ---------------------------------------------------------------- LaTeX that pandoc understands
 def convert(s, section_number):
     s = re.sub(r'(?m)^\s*%.*$', '', s)                                    # comment lines
@@ -137,7 +73,7 @@ def convert(s, section_number):
     s = unwrap(s, '\\resizebox')
     s = texttt_dashes(s.replace('\\code{', '\\texttt{'))
     s = re.sub(r'\\paragraph\{', r'\\textbf{', s)                       # run-in bold, as in the PDF
-    for drop in ('\\footnotesize', '\\small', '\\centering', '\\addlinespace', '\\appendix'):
+    for drop in ('\\footnotesize', '\\small', '\\centering', '\\addlinespace'):
         s = s.replace(drop, '')
     s = re.sub(r'\\setlength\{[^}]*\}\{[^}]*\}', '', s)
     s = re.sub(r'\$([^$]*\\mathtt[^$]*)\$', lambda m: m.group(1).replace('\\mathtt{', '\\texttt{').replace(' - ', ' − '), s)  # names, as text
@@ -165,7 +101,6 @@ def convert(s, section_number):
     # headings: «ΖΗΤΟΥΜΕΝΟ 1ο — …» as in the first report, and «1.1 …» as numbered in the PDF
     s = re.sub(r'\\section\{Ζητούμενο (\d) — ([^}]*)\}',
                lambda m: '\\section*{ΖΗΤΟΥΜΕΝΟ %s\\textsuperscript{ο} — %s}' % (m.group(1), m.group(2)), s)
-    s = re.sub(r'\\section\{([^}]*)\}', r'\\section*{ΠΑΡΑΡΤΗΜΑ Α — \1}', s)          # the only other numbered section
     count = 0
 
     def sub(m):
@@ -173,8 +108,6 @@ def convert(s, section_number):
         count += 1
         return '\\subsection*{%d.%d %s}' % (section_number, count, m.group(1))
     s = re.sub(r'\\subsection\{((?:[^{}]|\{[^{}]*\})*)\}', sub, s)
-    s = re.sub(r'\\lstinputlisting\[language=([^]]+)\]\{([^}]+)\}', lambda m: '\n\n'.join(
-        '\\includegraphics[width=%s]{%s}' % (FIGURE_WIDTH, p) for p in code_images(m.group(2), m.group(1))), s)
     return s
 
 

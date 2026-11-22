@@ -1,0 +1,192 @@
+--- Source_codes/yolo_nms/allocators/first_fit_allocator.hpp	2026-11-22 17:29:04.802513410 +0000
++++ instrumented/yolo_nms/allocators/first_fit_allocator.hpp	2026-11-22 17:35:04.597219035 +0000
+@@ -14,10 +14,20 @@
+ 
+     static constexpr std::size_t MMAP_BYTES = 4096;
+     static inline header* free_list = nullptr;
++    static inline std::size_t st_mallocs = 0, st_malloc_steps = 0, st_frees = 0, st_free_steps = 0;
++    static inline std::size_t st_len_malloc = 0, st_len_free = 0, st_max_len = 0;
++    static inline bool st_in_free = false;
++    static std::size_t st_len() {
++        std::size_t n = 0;
++        for (header* b = free_list; b; b = b->next) n++;
++        if (n > st_max_len) st_max_len = n;
++        return n;
++    }
+ 
+     static header* find(std::size_t needed, header*& prev) {
+         prev = nullptr;
+         for (header* block = free_list; block; block = block->next) {
++            st_malloc_steps++;
+             if (block->size >= needed) return block;
+             prev = block;
+         }
+@@ -26,6 +36,7 @@
+ 
+     static void* malloc(std::size_t size) {
+         std::size_t needed = (sizeof(header) + size + 15) / 16 * 16;
++        st_mallocs++; st_len_malloc += st_len();
+ 
+         header* prev;
+         header* block = find(needed, prev);
+@@ -56,7 +67,9 @@
+ #ifdef ALLOC_STATS
+         malloc_bytes -= block->size;
+ #endif
++        st_frees++; st_len_free += st_len(); st_in_free = true;
+         insert(block);
++        st_in_free = false; st_len();
+     }
+ 
+     static void map(std::size_t needed) {
+@@ -78,6 +91,7 @@
+         header* before = nullptr;
+         header* after = free_list;
+         while (after && after < block) {
++            if (st_in_free) st_free_steps++;
+             before = after;
+             after = after->next;
+         }
+@@ -108,5 +122,14 @@
+     }
+ #endif
+ };
++struct first_fit_reporter {
++    ~first_fit_reporter() {
++        if (!first_fit::st_mallocs) return;
++        std::fprintf(stderr, "first_fit %zu malloc %.2f steps/malloc %.1f list_at_malloc %zu free %.2f steps/free %.1f list_at_free %zu max_list\n",
++            first_fit::st_mallocs, (double)first_fit::st_malloc_steps / first_fit::st_mallocs, (double)first_fit::st_len_malloc / first_fit::st_mallocs,
++            first_fit::st_frees, (double)first_fit::st_free_steps / first_fit::st_frees, (double)first_fit::st_len_free / first_fit::st_frees, first_fit::st_max_len);
++    }
++};
++inline first_fit_reporter first_fit_reporter_instance;
+ 
+ #endif
+--- Source_codes/yolo_nms/allocators/best_fit_allocator.hpp	2026-11-22 17:29:04.804664997 +0000
++++ instrumented/yolo_nms/allocators/best_fit_allocator.hpp	2026-11-22 17:35:04.597502957 +0000
+@@ -14,12 +14,22 @@
+ 
+     static constexpr std::size_t MMAP_BYTES = 4096;
+     static inline header* free_list = nullptr;
++    static inline std::size_t st_mallocs = 0, st_malloc_steps = 0, st_frees = 0, st_free_steps = 0;
++    static inline std::size_t st_len_malloc = 0, st_len_free = 0, st_max_len = 0;
++    static inline bool st_in_free = false;
++    static std::size_t st_len() {
++        std::size_t n = 0;
++        for (header* b = free_list; b; b = b->next) n++;
++        if (n > st_max_len) st_max_len = n;
++        return n;
++    }
+ 
+     static header* find(std::size_t needed, header*& prev) {
+         header* best = nullptr;
+         header* before = nullptr;
+         prev = nullptr;
+         for (header* block = free_list; block; block = block->next) {
++            st_malloc_steps++;
+             if (block->size >= needed && (!best || block->size < best->size)) {
+                 best = block;
+                 prev = before;
+@@ -32,6 +42,7 @@
+ 
+     static void* malloc(std::size_t size) {
+         std::size_t needed = (sizeof(header) + size + 15) / 16 * 16;
++        st_mallocs++; st_len_malloc += st_len();
+ 
+         header* prev;
+         header* block = find(needed, prev);
+@@ -62,7 +73,9 @@
+ #ifdef ALLOC_STATS
+         malloc_bytes -= block->size;
+ #endif
++        st_frees++; st_len_free += st_len(); st_in_free = true;
+         insert(block);
++        st_in_free = false; st_len();
+     }
+ 
+     static void map(std::size_t needed) {
+@@ -84,6 +97,7 @@
+         header* before = nullptr;
+         header* after = free_list;
+         while (after && after < block) {
++            if (st_in_free) st_free_steps++;
+             before = after;
+             after = after->next;
+         }
+@@ -114,5 +128,14 @@
+     }
+ #endif
+ };
++struct best_fit_reporter {
++    ~best_fit_reporter() {
++        if (!best_fit::st_mallocs) return;
++        std::fprintf(stderr, "best_fit %zu malloc %.2f steps/malloc %.1f list_at_malloc %zu free %.2f steps/free %.1f list_at_free %zu max_list\n",
++            best_fit::st_mallocs, (double)best_fit::st_malloc_steps / best_fit::st_mallocs, (double)best_fit::st_len_malloc / best_fit::st_mallocs,
++            best_fit::st_frees, (double)best_fit::st_free_steps / best_fit::st_frees, (double)best_fit::st_len_free / best_fit::st_frees, best_fit::st_max_len);
++    }
++};
++inline best_fit_reporter best_fit_reporter_instance;
+ 
+ #endif
+--- Source_codes/yolo_nms/allocators/worst_fit_allocator.hpp	2026-11-06 05:30:20.000000000 +0000
++++ instrumented/yolo_nms/allocators/worst_fit_allocator.hpp	2026-11-22 17:35:04.599173134 +0000
+@@ -18,13 +18,25 @@
+ 
+     static constexpr std::size_t MMAP_BYTES = 1 << 20;
+     static inline header* free_list = nullptr;
++    static inline std::size_t st_mallocs = 0, st_malloc_steps = 0, st_frees = 0, st_free_steps = 0;
++    static inline std::size_t st_len_malloc = 0, st_len_free = 0, st_max_len = 0;
++    static inline bool st_in_free = false;
++    static std::size_t st_len() {
++        std::size_t n = 0;
++        for (header* b = free_list; b; b = b->next) n++;
++        if (n > st_max_len) st_max_len = n;
++        return n;
++    }
+ 
+     static void* malloc(std::size_t size) {
+         std::size_t needed = (sizeof(header) + size + 15) / 16 * 16;
++        st_mallocs++; st_len_malloc += st_len();
+ 
+         header* biggest = free_list;
+-        for (header* b = free_list; b; b = b->next)
++        for (header* b = free_list; b; b = b->next) {
++            st_malloc_steps++;
+             if (b->size > biggest->size) biggest = b;
++        }
+ 
+         // Keep room for one more header, so that the free block is never used up and never
+         // has to be removed from the list.
+@@ -60,7 +72,9 @@
+ #ifdef ALLOC_STATS
+         malloc_bytes -= block->size;
+ #endif
++        st_frees++; st_len_free += st_len(); st_in_free = true;
+         insert(block);
++        st_in_free = false; st_len();
+     }
+ 
+     // Puts a block in the free list, in address order, and merges it with the free blocks
+@@ -69,6 +83,7 @@
+         header* before = nullptr;
+         header* after = free_list;
+         while (after && after < block) {
++            if (st_in_free) st_free_steps++;
+             before = after;
+             after = after->next;
+         }
+@@ -99,5 +114,14 @@
+     }
+ #endif
+ };
++struct worst_fit_reporter {
++    ~worst_fit_reporter() {
++        if (!worst_fit::st_mallocs) return;
++        std::fprintf(stderr, "worst_fit %zu malloc %.2f steps/malloc %.1f list_at_malloc %zu free %.2f steps/free %.1f list_at_free %zu max_list\n",
++            worst_fit::st_mallocs, (double)worst_fit::st_malloc_steps / worst_fit::st_mallocs, (double)worst_fit::st_len_malloc / worst_fit::st_mallocs,
++            worst_fit::st_frees, (double)worst_fit::st_free_steps / worst_fit::st_frees, (double)worst_fit::st_len_free / worst_fit::st_frees, worst_fit::st_max_len);
++    }
++};
++inline worst_fit_reporter worst_fit_reporter_instance;
+ 
+ #endif
