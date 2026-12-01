@@ -1,0 +1,109 @@
+% Αναφορά 2ης εργαστηριακής άσκησης — Σχεδιασμός Ενσωματωμένων Συστημάτων
+% Μεταγλώττιση με XeLaTeX, μέσα στον φάκελο report/ του repository (δύο φορές, για τον πίνακα περιεχομένων):
+%   xelatex main.tex && xelatex main.tex
+% Οι πίνακες των μετρήσεων (../runs/R07_analysis/tex/) και τα γραφήματα (../runs/R07_analysis/*.pdf) παράγονται από το
+% scripts/analysis.py, οπότε οι αριθμοί τους δεν γράφονται με το χέρι.
+\documentclass[12pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage{greek}
+\setotherlanguage{english}
+% Arial 12pt, όπως η αναφορά της 1ης άσκησης. Όπου δεν υπάρχει η Arial (π.χ. Linux), μπαίνει η Liberation Sans, που έχει τις
+% ίδιες διαστάσεις χαρακτήρων. Ο κώδικας σε CMU Typewriter (TeX Live, Overleaf, πακέτο fonts-cmu).
+\IfFontExistsTF{Arial}{\def\bodyfont{Arial}}{\def\bodyfont{Liberation Sans}}
+\setmainfont{\bodyfont}
+\newfontfamily\greekfont{\bodyfont}
+\setmonofont{CMU Typewriter Text}
+
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}  % text column without stretched spaces
+\usepackage{flafter}             % a table or figure never comes before the place where it is defined
+\usepackage[section]{placeins}  % nor after the start of the next section or subsection
+\let\plainsubsection\subsection
+\renewcommand{\subsection}{\FloatBarrier\plainsubsection}
+% Big tables may share a page with text (at its top), and a page of tables starts at the top instead of spreading them.
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{\floatsep}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\usepackage{xcolor}
+\usepackage{tikz}
+\pgfdeclarelayer{background}
+\pgfsetlayers{background,main}
+\usepackage{listings}
+\usepackage{caption}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+\usepackage{newunicodechar}
+\newunicodechar{✔}{\ensuremath{\checkmark}}  % the code font does not have this character
+
+\graphicspath{{../runs/R07_analysis/}}
+\captionsetup{font=small, labelfont=bf, labelsep=period}  % «Πίνακας 2.» and not «Πίνακας 2:»
+\setlength{\emergencystretch}{3em}  % fewer lines that run into the margin
+\lstset{basicstyle=\ttfamily\footnotesize, breaklines=true, columns=fullflexible, frame=single,
+        numbers=left, numberstyle=\tiny\color{gray}, keepspaces=true, showstringspaces=false,
+        commentstyle=\color{gray}, keywordstyle=\bfseries}
+\newcommand{\code}[1]{\texttt{#1}}
+% Πίνακας μετρήσεων που γράφει το scripts/analysis.py
+\newcommand{\datatable}[1]{\input{../runs/R07_analysis/tex/#1.tex}}
+
+\begin{document}
+
+% ------------------------------------------------------------------ εξώφυλλο
+% The cover of our first report: positions in bp from the top left corner of the page, sizes, small capitals (a 16pt
+% capital and 12.5pt capitals), letter spacing (1bp) and the light grey of Word, all as measured on that PDF.
+\definecolor{wordgray}{RGB}{192,192,192}
+\newcommand{\sm}[1]{{\fontsize{12.5}{12.5}\selectfont #1}}
+\newcommand{\up}[3]{\raisebox{#2}{\fontsize{#1}{#1}\selectfont #3}}
+\newcommand{\spaced}[1]{\addfontfeatures{LetterSpace=#1}}  % in % of the font size: 6.27 is 1bp at 16pt
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay, shift={(current page.north west)}, x=1bp, y=-1bp,
+                    every node/.style={inner sep=0pt, outer sep=0pt}]
+  \node[anchor=north west] at (90.02, 86.02) {\includegraphics[width=81.16bp, height=79.53bp]{ntua_logo.png}};
+  \begin{scope}[every node/.append style={anchor=base west, font=\fontsize{16}{16}\selectfont\itshape}]
+    \node at (181.8, 85.17) {Ε\sm{ΘΝΙΚΟ} Μ\sm{ΕΤΣΟΒΙΟ} Π\sm{ΟΛΥΤΕΧΝΕΙΟ}};
+    \node at (181.8, 104.07) {Σ\sm{ΧΟΛΗ} Η\sm{ΛΕΚΤΡΟΛΟΓΩΝ} Μ\sm{ΗΧΑΝΙΚΩΝ}};
+    \node at (181.8, 122.97) {\sm{ΚΑΙ} Μ\sm{ΗΧΑΝΙΚΩΝ} Υ\sm{ΠΟΛΟΓΙΣΤΩΝ}};
+    \node (l1) at (181.8, 141.87) {ΣΧΕΔΙΑΣΜΟΣ ΕΝΣΩΜΑΤΩΜΕΝΩΝ};
+    \node (l2) at (181.8, 160.77) {ΣΥΣΤΗΜΑΤΩΝ};
+    \node (l3) at (181.8, 179.57) {9\up{11.2}{6.2bp}{ο}\kern0.5bp\ Ε\sm{ΞΑΜΗΝΟ} \sm{/} Ρ\sm{ΟΗ} Υ};
+  \end{scope}
+  \begin{scope}[every node/.append style={anchor=base}]
+    \node[font=\fontsize{26}{26}\selectfont\bfseries] (t) at (297.64, 331.99) {2\up{18.2}{9.08bp}{η} ΕΡΓΑΣΤΗΡΙΑΚΗ ΑΣΚΗΣΗ};
+    \draw[line width=0.38bp] ([yshift=-5.51bp]t.base west) -- ([yshift=-5.51bp]t.base east);
+    \node[font=\fontsize{16}{16}\selectfont\bfseries\itshape\spaced{6.27}] at (297.64, 376.77) {DYNAMIC DATA TYPE REFINEMENT \& DYNAMIC};
+    \node[font=\fontsize{16}{16}\selectfont\bfseries\itshape\spaced{6.27}] at (297.64, 395.57) {MEMORY MANAGEMENT};
+    \node[font=\fontsize{16}{16}\selectfont\bfseries\spaced{2.7}] (n1) at (297.64, 541.47) {ΑΛΙΦΡΑΓΚΗΣ ΑΝΤΩΝΙΟΣ A.Μ.:03122146};
+    \node[font=\fontsize{16}{16}\selectfont\bfseries\spaced{2.7}] (n2) at (297.64, 560.37) {ΘΩΜΟΠΟΥΛΟΣ ΜΑΡΙΟΣ ΦΑΝΟΥΡΙΟΣ A.Μ.:03122030};
+    \node[font=\fontsize{16}{16}\selectfont\bfseries] (g) at (297.64, 605.17) {ΟΜΑΔΑ 20};
+    \node[font=\fontsize{16}{16}\selectfont] at (297.64, 769.87) {2026};
+  \end{scope}
+  \begin{pgfonlayer}{background}
+    \foreach \n in {l1, l2, l3, n1, n2, g}
+      \fill[wordgray] ([yshift=13.4bp]\n.base west) rectangle ([yshift=-5.4bp]\n.base east);
+  \end{pgfonlayer}
+\end{tikzpicture}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\input{sections/intro}
+\input{sections/q1}
+\input{sections/q2}
+\input{sections/q3}
+\input{sections/q4}
+\input{sections/conclusions}
+
+\end{document}
