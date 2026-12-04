@@ -1,0 +1,23 @@
+  CONF  arm-cortexa9_neon-linux-gnueabihf
+#
+# configuration written to .config
+#
+
+***********************************************************
+
+Initially reported by: Benoît Thébaudeau
+URL: http://www.advansee.com/
+
+Comment:
+Cortex-A9 with NEON support using the hard-float GNU EABI.
+
+***********************************************************
+
+WARNING! This sample may enable experimental features.
+         Please be sure to review the configuration prior
+         to building and using your toolchain!
+Now, you have been warned!
+
+***********************************************************
+
+Now configured for "arm-cortexa9_neon-linux-gnueabihf"
