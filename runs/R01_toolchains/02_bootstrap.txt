@@ -1,0 +1,144 @@
+INFO  :: *** Generating package version descriptions
+INFO  :: Master packages: autoconf automake avr-libc binutils bison cloog dtc duma elf2flt expat gcc gdb gettext glibc gmp gnuprumcu isl libelf libiconv libtool linux ltrace m4 make mingw-w64 mold moxiebox mpc mpfr musl ncurses newlib-nano newlib picolibc strace uClibc-ng zlib zstd
+INFO  :: Generating 'config/versions/autoconf.in'
+INFO  :: Generating 'config/versions/automake.in'
+INFO  :: Generating 'config/versions/avr-libc.in'
+INFO  :: Generating 'config/versions/binutils.in'
+INFO  :: Generating 'config/versions/bison.in'
+INFO  :: Generating 'config/versions/cloog.in'
+INFO  :: Generating 'config/versions/dtc.in'
+INFO  :: Generating 'config/versions/duma.in'
+INFO  :: Generating 'config/versions/elf2flt.in'
+INFO  :: Generating 'config/versions/expat.in'
+INFO  :: Generating 'config/versions/gcc.in'
+INFO  :: Generating 'config/versions/gdb.in'
+INFO  :: Generating 'config/versions/gettext.in'
+INFO  :: Generating 'config/versions/glibc.in'
+INFO  :: Generating 'config/versions/gmp.in'
+INFO  :: Generating 'config/versions/gnuprumcu.in'
+INFO  :: Generating 'config/versions/isl.in'
+INFO  :: Generating 'config/versions/libelf.in'
+INFO  :: Generating 'config/versions/libiconv.in'
+INFO  :: Generating 'config/versions/libtool.in'
+INFO  :: Generating 'config/versions/linux.in'
+INFO  :: Generating 'config/versions/ltrace.in'
+INFO  :: Generating 'config/versions/m4.in'
+INFO  :: Generating 'config/versions/make.in'
+INFO  :: Generating 'config/versions/mingw-w64.in'
+INFO  :: Generating 'config/versions/mold.in'
+INFO  :: Generating 'config/versions/moxiebox.in'
+INFO  :: Generating 'config/versions/mpc.in'
+INFO  :: Generating 'config/versions/mpfr.in'
+INFO  :: Generating 'config/versions/musl.in'
+INFO  :: Generating 'config/versions/ncurses.in'
+INFO  :: Generating 'config/versions/newlib-nano.in'
+INFO  :: Generating 'config/versions/newlib.in'
+INFO  :: Generating 'config/versions/picolibc.in'
+INFO  :: Generating 'config/versions/strace.in'
+INFO  :: Generating 'config/versions/uClibc-ng.in'
+INFO  :: Generating 'config/versions/zlib.in'
+INFO  :: Generating 'config/versions/zstd.in'
+INFO  :: *** Generating menu/choice selections
+INFO  :: Generating arch.in (choice)
+INFO  :: Generating kernel.in (choice)
+INFO  :: Generating cc.in (choice)
+INFO  :: Generating binutils.in (choice)
+INFO  :: Generating libc.in (choice)
+INFO  :: Generating linker.in (menu)
+INFO  :: Generating debug.in (menu)
+INFO  :: Generating comp_tools.in (menu)
+INFO  :: Generating comp_libs.in (menu)
+INFO  :: *** Gathering the list of data files to install
+INFO  :: *** Running autoreconf
+./bootstrap: line 836: autoreconf: command not found
+INFO  :: *** Done!
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  automake autotools-dev m4
+Suggested packages:
+  autoconf-archive gnu-standards autoconf-doc libtool gettext m4-doc
+The following NEW packages will be installed:
+  autoconf automake autotools-dev m4
+0 upgraded, 4 newly installed, 0 to remove and 90 not upgraded.
+Need to get 1186 kB of archives.
+After this operation, 4463 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 m4 amd64 1.4.19-4build1 [244 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble/main amd64 autoconf all 2.71-3 [339 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble/main amd64 autotools-dev all 20220109.1 [44.9 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble/main amd64 automake all 1:1.16.5-1.3ubuntu1 [558 kB]
+Fetched 1186 kB in 1s (1585 kB/s)
+Selecting previously unselected package m4.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 48076 files and directories currently installed.)
+Preparing to unpack .../m4_1.4.19-4build1_amd64.deb ...
+Unpacking m4 (1.4.19-4build1) ...
+Selecting previously unselected package autoconf.
+Preparing to unpack .../autoconf_2.71-3_all.deb ...
+Unpacking autoconf (2.71-3) ...
+Selecting previously unselected package autotools-dev.
+Preparing to unpack .../autotools-dev_20220109.1_all.deb ...
+Unpacking autotools-dev (20220109.1) ...
+Selecting previously unselected package automake.
+Preparing to unpack .../automake_1%3a1.16.5-1.3ubuntu1_all.deb ...
+Unpacking automake (1:1.16.5-1.3ubuntu1) ...
+Setting up m4 (1.4.19-4build1) ...
+Setting up autotools-dev (20220109.1) ...
+Setting up autoconf (2.71-3) ...
+Setting up automake (1:1.16.5-1.3ubuntu1) ...
+update-alternatives: using /usr/bin/automake-1.16 to provide /usr/bin/automake (automake) in auto mode
+Processing triggers for install-info (7.1-3build2) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+INFO  :: *** Generating package version descriptions
+INFO  :: Master packages: autoconf automake avr-libc binutils bison cloog dtc duma elf2flt expat gcc gdb gettext glibc gmp gnuprumcu isl libelf libiconv libtool linux ltrace m4 make mingw-w64 mold moxiebox mpc mpfr musl ncurses newlib-nano newlib picolibc strace uClibc-ng zlib zstd
+INFO  :: Generating 'config/versions/autoconf.in'
+INFO  :: Generating 'config/versions/automake.in'
+INFO  :: Generating 'config/versions/avr-libc.in'
+INFO  :: Generating 'config/versions/binutils.in'
+INFO  :: Generating 'config/versions/bison.in'
+INFO  :: Generating 'config/versions/cloog.in'
+INFO  :: Generating 'config/versions/dtc.in'
+INFO  :: Generating 'config/versions/duma.in'
+INFO  :: Generating 'config/versions/elf2flt.in'
+INFO  :: Generating 'config/versions/expat.in'
+INFO  :: Generating 'config/versions/gcc.in'
+INFO  :: Generating 'config/versions/gdb.in'
+INFO  :: Generating 'config/versions/gettext.in'
+INFO  :: Generating 'config/versions/glibc.in'
+INFO  :: Generating 'config/versions/gmp.in'
+INFO  :: Generating 'config/versions/gnuprumcu.in'
+INFO  :: Generating 'config/versions/isl.in'
+INFO  :: Generating 'config/versions/libelf.in'
+INFO  :: Generating 'config/versions/libiconv.in'
+INFO  :: Generating 'config/versions/libtool.in'
+INFO  :: Generating 'config/versions/linux.in'
+INFO  :: Generating 'config/versions/ltrace.in'
+INFO  :: Generating 'config/versions/m4.in'
+INFO  :: Generating 'config/versions/make.in'
+INFO  :: Generating 'config/versions/mingw-w64.in'
+INFO  :: Generating 'config/versions/mold.in'
+INFO  :: Generating 'config/versions/moxiebox.in'
+INFO  :: Generating 'config/versions/mpc.in'
+INFO  :: Generating 'config/versions/mpfr.in'
+INFO  :: Generating 'config/versions/musl.in'
+INFO  :: Generating 'config/versions/ncurses.in'
+INFO  :: Generating 'config/versions/newlib-nano.in'
+INFO  :: Generating 'config/versions/newlib.in'
+INFO  :: Generating 'config/versions/picolibc.in'
+INFO  :: Generating 'config/versions/strace.in'
+INFO  :: Generating 'config/versions/uClibc-ng.in'
+INFO  :: Generating 'config/versions/zlib.in'
+INFO  :: Generating 'config/versions/zstd.in'
+INFO  :: *** Generating menu/choice selections
+INFO  :: Generating arch.in (choice)
+INFO  :: Generating kernel.in (choice)
+INFO  :: Generating cc.in (choice)
+INFO  :: Generating binutils.in (choice)
+INFO  :: Generating libc.in (choice)
+INFO  :: Generating linker.in (menu)
+INFO  :: Generating debug.in (menu)
+INFO  :: Generating comp_tools.in (menu)
+INFO  :: Generating comp_libs.in (menu)
+INFO  :: *** Gathering the list of data files to install
+INFO  :: *** Running autoreconf
+INFO  :: *** Done!

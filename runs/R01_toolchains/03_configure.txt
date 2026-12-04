@@ -1,0 +1,1352 @@
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking how to create a pax tar archive... gnutar
+checking whether make supports nested variables... (cached) yes
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking whether ln -s works... yes
+checking whether install takes --strip-program option... yes
+checking for ggrep... no
+checking for grep... grep
+checking for absolute path to grep... /usr/bin/grep
+checking for gegrep... no
+checking for egrep... egrep
+checking for absolute path to egrep... /usr/bin/egrep
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for sed... /usr/bin/sed
+checking for GNU sed >= 4.0... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking how to run the C preprocessor... gcc -E
+checking for flex... no
+checking for lex... no
+checking for bison... no
+checking for byacc... no
+checking if bison is the parser generator... no
+checking whether g++ supports C++11 features by default... yes
+checking if gcc can static link... yes
+checking for ranlib... ranlib
+checking for gobjcopy... no
+checking for objcopy... objcopy
+checking for absolute path to objcopy... /usr/bin/objcopy
+checking for gobjdump... no
+checking for objdump... objdump
+checking for absolute path to objdump... /usr/bin/objdump
+checking for greadelf... no
+checking for readelf... readelf
+checking for absolute path to readelf... /usr/bin/readelf
+checking for flex... no
+configure: error: missing required tool: flex
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libfl-dev libfl2
+Suggested packages:
+  bison-doc flex-doc
+The following NEW packages will be installed:
+  bison flex libfl-dev libfl2
+0 upgraded, 4 newly installed, 0 to remove and 90 not upgraded.
+Need to get 1066 kB of archives.
+After this operation, 3583 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 flex amd64 2.6.4-8.2build1 [301 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 bison amd64 2:3.8.2+dfsg-1ubuntu0.24.04.1 [749 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble/main amd64 libfl2 amd64 2.6.4-8.2build1 [9768 B]
+Get:4 http://archive.ubuntu.com/ubuntu noble/main amd64 libfl-dev amd64 2.6.4-8.2build1 [6250 B]
+Fetched 1066 kB in 1s (849 kB/s)
+Selecting previously unselected package flex.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 48367 files and directories currently installed.)
+Preparing to unpack .../flex_2.6.4-8.2build1_amd64.deb ...
+Unpacking flex (2.6.4-8.2build1) ...
+Selecting previously unselected package bison.
+Preparing to unpack .../bison_2%3a3.8.2+dfsg-1ubuntu0.24.04.1_amd64.deb ...
+Unpacking bison (2:3.8.2+dfsg-1ubuntu0.24.04.1) ...
+Selecting previously unselected package libfl2:amd64.
+Preparing to unpack .../libfl2_2.6.4-8.2build1_amd64.deb ...
+Unpacking libfl2:amd64 (2.6.4-8.2build1) ...
+Selecting previously unselected package libfl-dev:amd64.
+Preparing to unpack .../libfl-dev_2.6.4-8.2build1_amd64.deb ...
+Unpacking libfl-dev:amd64 (2.6.4-8.2build1) ...
+Setting up flex (2.6.4-8.2build1) ...
+Setting up libfl2:amd64 (2.6.4-8.2build1) ...
+Setting up bison (2:3.8.2+dfsg-1ubuntu0.24.04.1) ...
+update-alternatives: using /usr/bin/bison.yacc to provide /usr/bin/yacc (yacc) in auto mode
+Setting up libfl-dev:amd64 (2.6.4-8.2build1) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for install-info (7.1-3build2) ...
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking how to create a pax tar archive... gnutar
+checking whether make supports nested variables... (cached) yes
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking whether ln -s works... yes
+checking whether install takes --strip-program option... yes
+checking for ggrep... no
+checking for grep... grep
+checking for absolute path to grep... /usr/bin/grep
+checking for gegrep... no
+checking for egrep... egrep
+checking for absolute path to egrep... /usr/bin/egrep
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for sed... /usr/bin/sed
+checking for GNU sed >= 4.0... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking how to run the C preprocessor... gcc -E
+checking for flex... flex
+checking for lex output file root... lex.yy
+checking for lex library... none needed
+checking whether yytext is a pointer... yes
+checking for bison... bison -y
+checking if bison is the parser generator... yes
+checking whether g++ supports C++11 features by default... yes
+checking if gcc can static link... yes
+checking for ranlib... ranlib
+checking for gobjcopy... no
+checking for objcopy... objcopy
+checking for absolute path to objcopy... /usr/bin/objcopy
+checking for gobjdump... no
+checking for objdump... objdump
+checking for absolute path to objdump... /usr/bin/objdump
+checking for greadelf... no
+checking for readelf... readelf
+checking for absolute path to readelf... /usr/bin/readelf
+checking for flex... flex
+checking for makeinfo... no
+configure: error: missing required tool: makeinfo
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libauthen-sasl-perl libclone-perl libdata-dump-perl libencode-locale-perl
+  libfile-listing-perl libfont-afm-perl libhtml-form-perl libhtml-format-perl
+  libhtml-parser-perl libhtml-tagset-perl libhtml-tree-perl
+  libhttp-cookies-perl libhttp-daemon-perl libhttp-date-perl
+  libhttp-message-perl libhttp-negotiate-perl libio-html-perl
+  libio-socket-ssl-perl liblwp-mediatypes-perl liblwp-protocol-https-perl
+  libmailtools-perl libnet-http-perl libnet-smtp-ssl-perl libnet-ssleay-perl
+  libtext-unidecode-perl libtimedate-perl libtry-tiny-perl liburi-perl
+  libwww-perl libwww-robotrules-perl libxml-libxml-perl
+  libxml-namespacesupport-perl libxml-parser-perl libxml-sax-base-perl
+  libxml-sax-expat-perl libxml-sax-perl perl-openssl-defaults tex-common
+  texinfo-lib
+Suggested packages:
+  libdigest-hmac-perl libgssapi-perl libio-compress-brotli-perl
+  libcrypt-ssleay-perl libsub-name-perl libbusiness-isbn-perl
+  libregexp-ipv6-perl libauthen-ntlm-perl libxml-sax-expatxs-perl debhelper
+  texlive-base texlive-latex-base texlive-plain-generic
+  texlive-fonts-recommended
+The following NEW packages will be installed:
+  libauthen-sasl-perl libclone-perl libdata-dump-perl libencode-locale-perl
+  libfile-listing-perl libfont-afm-perl libhtml-form-perl libhtml-format-perl
+  libhtml-parser-perl libhtml-tagset-perl libhtml-tree-perl
+  libhttp-cookies-perl libhttp-daemon-perl libhttp-date-perl
+  libhttp-message-perl libhttp-negotiate-perl libio-html-perl
+  libio-socket-ssl-perl liblwp-mediatypes-perl liblwp-protocol-https-perl
+  libmailtools-perl libnet-http-perl libnet-smtp-ssl-perl libnet-ssleay-perl
+  libtext-unidecode-perl libtimedate-perl libtry-tiny-perl liburi-perl
+  libwww-perl libwww-robotrules-perl libxml-libxml-perl
+  libxml-namespacesupport-perl libxml-parser-perl libxml-sax-base-perl
+  libxml-sax-expat-perl libxml-sax-perl perl-openssl-defaults tex-common
+  texinfo texinfo-lib
+0 upgraded, 40 newly installed, 0 to remove and 90 not upgraded.
+Need to get 3738 kB of archives.
+After this operation, 16.4 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 libclone-perl amd64 0.46-1build3 [10.7 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble/main amd64 libdata-dump-perl all 1.25-1 [25.9 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble/main amd64 libencode-locale-perl all 1.05-3 [11.6 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble/main amd64 libtimedate-perl all 2.3300-2 [34.0 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libhttp-date-perl all 6.06-1ubuntu0.24.04.1 [10.6 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble/main amd64 libfile-listing-perl all 6.16-1 [11.3 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble/main amd64 libfont-afm-perl all 1.20-4 [13.0 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble/main amd64 libhtml-tagset-perl all 3.20-6 [11.3 kB]
+Get:9 http://archive.ubuntu.com/ubuntu noble/main amd64 liburi-perl all 5.27-1 [88.0 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libhtml-parser-perl amd64 3.81-1ubuntu0.1 [86.0 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble/main amd64 libio-html-perl all 1.004-3 [15.9 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble/main amd64 liblwp-mediatypes-perl all 6.04-2 [20.1 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble/main amd64 libhttp-message-perl all 6.45-1ubuntu1 [78.2 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble/main amd64 libhtml-form-perl all 6.11-1 [32.1 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble/main amd64 libhtml-tree-perl all 5.07-3 [200 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble/main amd64 libhtml-format-perl all 2.16-2 [36.9 kB]
+Get:17 http://archive.ubuntu.com/ubuntu noble/main amd64 libhttp-cookies-perl all 6.11-1 [18.2 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libhttp-daemon-perl all 6.16-1ubuntu0.24.04.1 [22.8 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble/main amd64 libhttp-negotiate-perl all 6.01-2 [12.4 kB]
+Get:20 http://archive.ubuntu.com/ubuntu noble/main amd64 perl-openssl-defaults amd64 7build3 [6626 B]
+Get:21 http://archive.ubuntu.com/ubuntu noble/main amd64 libnet-ssleay-perl amd64 1.94-1build4 [316 kB]
+Get:22 http://archive.ubuntu.com/ubuntu noble/main amd64 libio-socket-ssl-perl all 2.085-1 [195 kB]
+Get:23 http://archive.ubuntu.com/ubuntu noble/main amd64 libnet-http-perl all 6.23-1 [22.3 kB]
+Get:24 http://archive.ubuntu.com/ubuntu noble/main amd64 libtry-tiny-perl all 0.31-2 [20.8 kB]
+Get:25 http://archive.ubuntu.com/ubuntu noble/main amd64 libwww-robotrules-perl all 6.02-1 [12.6 kB]
+Get:26 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libwww-perl all 6.76-1ubuntu0.1 [139 kB]
+Get:27 http://archive.ubuntu.com/ubuntu noble/main amd64 liblwp-protocol-https-perl all 6.13-1 [9006 B]
+Get:28 http://archive.ubuntu.com/ubuntu noble/main amd64 libnet-smtp-ssl-perl all 1.04-2 [6218 B]
+Get:29 http://archive.ubuntu.com/ubuntu noble/main amd64 libmailtools-perl all 2.21-2 [80.4 kB]
+Get:30 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtext-unidecode-perl all 1.30-3 [105 kB]
+Get:31 http://archive.ubuntu.com/ubuntu noble/main amd64 libxml-namespacesupport-perl all 1.12-2 [13.5 kB]
+Get:32 http://archive.ubuntu.com/ubuntu noble/main amd64 libxml-sax-base-perl all 1.09-3 [18.9 kB]
+Get:33 http://archive.ubuntu.com/ubuntu noble/main amd64 libxml-sax-perl all 1.02+dfsg-3 [57.0 kB]
+Get:34 http://archive.ubuntu.com/ubuntu noble/main amd64 libxml-libxml-perl amd64 2.0207+dfsg+really+2.0134-1build4 [304 kB]
+Get:35 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libxml-parser-perl amd64 2.47-1ubuntu0.24.04.1 [204 kB]
+Get:36 http://archive.ubuntu.com/ubuntu noble/main amd64 libxml-sax-expat-perl all 0.51-2 [8644 B]
+Get:37 http://archive.ubuntu.com/ubuntu noble/universe amd64 tex-common all 6.18 [32.8 kB]
+Get:38 http://archive.ubuntu.com/ubuntu noble/universe amd64 texinfo-lib amd64 7.1-3build2 [133 kB]
+Get:39 http://archive.ubuntu.com/ubuntu noble/universe amd64 texinfo all 7.1-3build2 [1273 kB]
+Get:40 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libauthen-sasl-perl all 2.1700-1ubuntu0.1 [40.8 kB]
+Fetched 3738 kB in 10s (380 kB/s)
+Selecting previously unselected package libclone-perl:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 48571 files and directories currently installed.)
+Preparing to unpack .../00-libclone-perl_0.46-1build3_amd64.deb ...
+Unpacking libclone-perl:amd64 (0.46-1build3) ...
+Selecting previously unselected package libdata-dump-perl.
+Preparing to unpack .../01-libdata-dump-perl_1.25-1_all.deb ...
+Unpacking libdata-dump-perl (1.25-1) ...
+Selecting previously unselected package libencode-locale-perl.
+Preparing to unpack .../02-libencode-locale-perl_1.05-3_all.deb ...
+Unpacking libencode-locale-perl (1.05-3) ...
+Selecting previously unselected package libtimedate-perl.
+Preparing to unpack .../03-libtimedate-perl_2.3300-2_all.deb ...
+Unpacking libtimedate-perl (2.3300-2) ...
+Selecting previously unselected package libhttp-date-perl.
+Preparing to unpack .../04-libhttp-date-perl_6.06-1ubuntu0.24.04.1_all.deb ...
+Unpacking libhttp-date-perl (6.06-1ubuntu0.24.04.1) ...
+Selecting previously unselected package libfile-listing-perl.
+Preparing to unpack .../05-libfile-listing-perl_6.16-1_all.deb ...
+Unpacking libfile-listing-perl (6.16-1) ...
+Selecting previously unselected package libfont-afm-perl.
+Preparing to unpack .../06-libfont-afm-perl_1.20-4_all.deb ...
+Unpacking libfont-afm-perl (1.20-4) ...
+Selecting previously unselected package libhtml-tagset-perl.
+Preparing to unpack .../07-libhtml-tagset-perl_3.20-6_all.deb ...
+Unpacking libhtml-tagset-perl (3.20-6) ...
+Selecting previously unselected package liburi-perl.
+Preparing to unpack .../08-liburi-perl_5.27-1_all.deb ...
+Unpacking liburi-perl (5.27-1) ...
+Selecting previously unselected package libhtml-parser-perl:amd64.
+Preparing to unpack .../09-libhtml-parser-perl_3.81-1ubuntu0.1_amd64.deb ...
+Unpacking libhtml-parser-perl:amd64 (3.81-1ubuntu0.1) ...
+Selecting previously unselected package libio-html-perl.
+Preparing to unpack .../10-libio-html-perl_1.004-3_all.deb ...
+Unpacking libio-html-perl (1.004-3) ...
+Selecting previously unselected package liblwp-mediatypes-perl.
+Preparing to unpack .../11-liblwp-mediatypes-perl_6.04-2_all.deb ...
+Unpacking liblwp-mediatypes-perl (6.04-2) ...
+Selecting previously unselected package libhttp-message-perl.
+Preparing to unpack .../12-libhttp-message-perl_6.45-1ubuntu1_all.deb ...
+Unpacking libhttp-message-perl (6.45-1ubuntu1) ...
+Selecting previously unselected package libhtml-form-perl.
+Preparing to unpack .../13-libhtml-form-perl_6.11-1_all.deb ...
+Unpacking libhtml-form-perl (6.11-1) ...
+Selecting previously unselected package libhtml-tree-perl.
+Preparing to unpack .../14-libhtml-tree-perl_5.07-3_all.deb ...
+Unpacking libhtml-tree-perl (5.07-3) ...
+Selecting previously unselected package libhtml-format-perl.
+Preparing to unpack .../15-libhtml-format-perl_2.16-2_all.deb ...
+Unpacking libhtml-format-perl (2.16-2) ...
+Selecting previously unselected package libhttp-cookies-perl.
+Preparing to unpack .../16-libhttp-cookies-perl_6.11-1_all.deb ...
+Unpacking libhttp-cookies-perl (6.11-1) ...
+Selecting previously unselected package libhttp-daemon-perl.
+Preparing to unpack .../17-libhttp-daemon-perl_6.16-1ubuntu0.24.04.1_all.deb ...
+Unpacking libhttp-daemon-perl (6.16-1ubuntu0.24.04.1) ...
+Selecting previously unselected package libhttp-negotiate-perl.
+Preparing to unpack .../18-libhttp-negotiate-perl_6.01-2_all.deb ...
+Unpacking libhttp-negotiate-perl (6.01-2) ...
+Selecting previously unselected package perl-openssl-defaults:amd64.
+Preparing to unpack .../19-perl-openssl-defaults_7build3_amd64.deb ...
+Unpacking perl-openssl-defaults:amd64 (7build3) ...
+Selecting previously unselected package libnet-ssleay-perl:amd64.
+Preparing to unpack .../20-libnet-ssleay-perl_1.94-1build4_amd64.deb ...
+Unpacking libnet-ssleay-perl:amd64 (1.94-1build4) ...
+Selecting previously unselected package libio-socket-ssl-perl.
+Preparing to unpack .../21-libio-socket-ssl-perl_2.085-1_all.deb ...
+Unpacking libio-socket-ssl-perl (2.085-1) ...
+Selecting previously unselected package libnet-http-perl.
+Preparing to unpack .../22-libnet-http-perl_6.23-1_all.deb ...
+Unpacking libnet-http-perl (6.23-1) ...
+Selecting previously unselected package libtry-tiny-perl.
+Preparing to unpack .../23-libtry-tiny-perl_0.31-2_all.deb ...
+Unpacking libtry-tiny-perl (0.31-2) ...
+Selecting previously unselected package libwww-robotrules-perl.
+Preparing to unpack .../24-libwww-robotrules-perl_6.02-1_all.deb ...
+Unpacking libwww-robotrules-perl (6.02-1) ...
+Selecting previously unselected package libwww-perl.
+Preparing to unpack .../25-libwww-perl_6.76-1ubuntu0.1_all.deb ...
+Unpacking libwww-perl (6.76-1ubuntu0.1) ...
+Selecting previously unselected package liblwp-protocol-https-perl.
+Preparing to unpack .../26-liblwp-protocol-https-perl_6.13-1_all.deb ...
+Unpacking liblwp-protocol-https-perl (6.13-1) ...
+Selecting previously unselected package libnet-smtp-ssl-perl.
+Preparing to unpack .../27-libnet-smtp-ssl-perl_1.04-2_all.deb ...
+Unpacking libnet-smtp-ssl-perl (1.04-2) ...
+Selecting previously unselected package libmailtools-perl.
+Preparing to unpack .../28-libmailtools-perl_2.21-2_all.deb ...
+Unpacking libmailtools-perl (2.21-2) ...
+Selecting previously unselected package libtext-unidecode-perl.
+Preparing to unpack .../29-libtext-unidecode-perl_1.30-3_all.deb ...
+Unpacking libtext-unidecode-perl (1.30-3) ...
+Selecting previously unselected package libxml-namespacesupport-perl.
+Preparing to unpack .../30-libxml-namespacesupport-perl_1.12-2_all.deb ...
+Unpacking libxml-namespacesupport-perl (1.12-2) ...
+Selecting previously unselected package libxml-sax-base-perl.
+Preparing to unpack .../31-libxml-sax-base-perl_1.09-3_all.deb ...
+Unpacking libxml-sax-base-perl (1.09-3) ...
+Selecting previously unselected package libxml-sax-perl.
+Preparing to unpack .../32-libxml-sax-perl_1.02+dfsg-3_all.deb ...
+Unpacking libxml-sax-perl (1.02+dfsg-3) ...
+Selecting previously unselected package libxml-libxml-perl.
+Preparing to unpack .../33-libxml-libxml-perl_2.0207+dfsg+really+2.0134-1build4_amd64.deb ...
+Unpacking libxml-libxml-perl (2.0207+dfsg+really+2.0134-1build4) ...
+Selecting previously unselected package libxml-parser-perl.
+Preparing to unpack .../34-libxml-parser-perl_2.47-1ubuntu0.24.04.1_amd64.deb ...
+Unpacking libxml-parser-perl (2.47-1ubuntu0.24.04.1) ...
+Selecting previously unselected package libxml-sax-expat-perl.
+Preparing to unpack .../35-libxml-sax-expat-perl_0.51-2_all.deb ...
+Unpacking libxml-sax-expat-perl (0.51-2) ...
+Selecting previously unselected package tex-common.
+Preparing to unpack .../36-tex-common_6.18_all.deb ...
+Unpacking tex-common (6.18) ...
+Selecting previously unselected package texinfo-lib.
+Preparing to unpack .../37-texinfo-lib_7.1-3build2_amd64.deb ...
+Unpacking texinfo-lib (7.1-3build2) ...
+Selecting previously unselected package texinfo.
+Preparing to unpack .../38-texinfo_7.1-3build2_all.deb ...
+Unpacking texinfo (7.1-3build2) ...
+Selecting previously unselected package libauthen-sasl-perl.
+Preparing to unpack .../39-libauthen-sasl-perl_2.1700-1ubuntu0.1_all.deb ...
+Unpacking libauthen-sasl-perl (2.1700-1ubuntu0.1) ...
+Setting up libfont-afm-perl (1.20-4) ...
+Setting up libclone-perl:amd64 (0.46-1build3) ...
+Setting up libhtml-tagset-perl (3.20-6) ...
+Setting up libauthen-sasl-perl (2.1700-1ubuntu0.1) ...
+Setting up liblwp-mediatypes-perl (6.04-2) ...
+Setting up libtry-tiny-perl (0.31-2) ...
+Setting up perl-openssl-defaults:amd64 (7build3) ...
+Setting up libxml-namespacesupport-perl (1.12-2) ...
+Setting up libencode-locale-perl (1.05-3) ...
+Setting up texinfo-lib (7.1-3build2) ...
+Setting up tex-common (6.18) ...
+update-language: texlive-base not installed and configured, doing nothing!
+Setting up libxml-sax-base-perl (1.09-3) ...
+Setting up libdata-dump-perl (1.25-1) ...
+Setting up libio-html-perl (1.004-3) ...
+Setting up libtimedate-perl (2.3300-2) ...
+Setting up libtext-unidecode-perl (1.30-3) ...
+Setting up liburi-perl (5.27-1) ...
+Setting up libnet-ssleay-perl:amd64 (1.94-1build4) ...
+Setting up libhttp-date-perl (6.06-1ubuntu0.24.04.1) ...
+Setting up libfile-listing-perl (6.16-1) ...
+Setting up libnet-http-perl (6.23-1) ...
+Setting up libxml-sax-perl (1.02+dfsg-3) ...
+update-perl-sax-parsers: Registering Perl SAX parser XML::SAX::PurePerl with priority 10...
+update-perl-sax-parsers: Updating overall Perl SAX parser modules info file...
+
+Creating config file /etc/perl/XML/SAX/ParserDetails.ini with new version
+Setting up libxml-libxml-perl (2.0207+dfsg+really+2.0134-1build4) ...
+update-perl-sax-parsers: Registering Perl SAX parser XML::LibXML::SAX::Parser with priority 50...
+update-perl-sax-parsers: Registering Perl SAX parser XML::LibXML::SAX with priority 50...
+update-perl-sax-parsers: Updating overall Perl SAX parser modules info file...
+Replacing config file /etc/perl/XML/SAX/ParserDetails.ini with new version
+Setting up libwww-robotrules-perl (6.02-1) ...
+Setting up libhtml-parser-perl:amd64 (3.81-1ubuntu0.1) ...
+Setting up libio-socket-ssl-perl (2.085-1) ...
+Setting up libhttp-message-perl (6.45-1ubuntu1) ...
+Setting up libhtml-form-perl (6.11-1) ...
+Setting up libhttp-negotiate-perl (6.01-2) ...
+Setting up libhttp-cookies-perl (6.11-1) ...
+Setting up libhtml-tree-perl (5.07-3) ...
+Setting up libhtml-format-perl (2.16-2) ...
+Setting up libnet-smtp-ssl-perl (1.04-2) ...
+Setting up libmailtools-perl (2.21-2) ...
+Setting up texinfo (7.1-3build2) ...
+Setting up libhttp-daemon-perl (6.16-1ubuntu0.24.04.1) ...
+Setting up liblwp-protocol-https-perl (6.13-1) ...
+Setting up libwww-perl (6.76-1ubuntu0.1) ...
+Setting up libxml-parser-perl (2.47-1ubuntu0.24.04.1) ...
+Setting up libxml-sax-expat-perl (0.51-2) ...
+update-perl-sax-parsers: Registering Perl SAX parser XML::SAX::Expat with priority 50...
+update-perl-sax-parsers: Updating overall Perl SAX parser modules info file...
+Replacing config file /etc/perl/XML/SAX/ParserDetails.ini with new version
+Processing triggers for install-info (7.1-3build2) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking how to create a pax tar archive... gnutar
+checking whether make supports nested variables... (cached) yes
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking whether ln -s works... yes
+checking whether install takes --strip-program option... yes
+checking for ggrep... no
+checking for grep... grep
+checking for absolute path to grep... /usr/bin/grep
+checking for gegrep... no
+checking for egrep... egrep
+checking for absolute path to egrep... /usr/bin/egrep
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for sed... /usr/bin/sed
+checking for GNU sed >= 4.0... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking how to run the C preprocessor... gcc -E
+checking for flex... flex
+checking for lex output file root... lex.yy
+checking for lex library... none needed
+checking whether yytext is a pointer... yes
+checking for bison... bison -y
+checking if bison is the parser generator... yes
+checking whether g++ supports C++11 features by default... yes
+checking if gcc can static link... yes
+checking for ranlib... ranlib
+checking for gobjcopy... no
+checking for objcopy... objcopy
+checking for absolute path to objcopy... /usr/bin/objcopy
+checking for gobjdump... no
+checking for objdump... objdump
+checking for absolute path to objdump... /usr/bin/objdump
+checking for greadelf... no
+checking for readelf... readelf
+checking for absolute path to readelf... /usr/bin/readelf
+checking for flex... flex
+checking for makeinfo... makeinfo
+checking for cut... cut
+checking for readlink... readlink
+checking for tar... tar
+checking for gzip... gzip
+checking for bzip2... bzip2
+checking for xz... xz
+checking for unzip... no
+configure: error: missing required tool: unzip
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Suggested packages:
+  zip
+The following NEW packages will be installed:
+  unzip
+0 upgraded, 1 newly installed, 0 to remove and 90 not upgraded.
+Need to get 174 kB of archives.
+After this operation, 384 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 unzip amd64 6.0-28ubuntu4.1 [174 kB]
+Fetched 174 kB in 0s (445 kB/s)
+Selecting previously unselected package unzip.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 50123 files and directories currently installed.)
+Preparing to unpack .../unzip_6.0-28ubuntu4.1_amd64.deb ...
+Unpacking unzip (6.0-28ubuntu4.1) ...
+Setting up unzip (6.0-28ubuntu4.1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking how to create a pax tar archive... gnutar
+checking whether make supports nested variables... (cached) yes
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking whether ln -s works... yes
+checking whether install takes --strip-program option... yes
+checking for ggrep... no
+checking for grep... grep
+checking for absolute path to grep... /usr/bin/grep
+checking for gegrep... no
+checking for egrep... egrep
+checking for absolute path to egrep... /usr/bin/egrep
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for sed... /usr/bin/sed
+checking for GNU sed >= 4.0... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking how to run the C preprocessor... gcc -E
+checking for flex... flex
+checking for lex output file root... lex.yy
+checking for lex library... none needed
+checking whether yytext is a pointer... yes
+checking for bison... bison -y
+checking if bison is the parser generator... yes
+checking whether g++ supports C++11 features by default... yes
+checking if gcc can static link... yes
+checking for ranlib... ranlib
+checking for gobjcopy... no
+checking for objcopy... objcopy
+checking for absolute path to objcopy... /usr/bin/objcopy
+checking for gobjdump... no
+checking for objdump... objdump
+checking for absolute path to objdump... /usr/bin/objdump
+checking for greadelf... no
+checking for readelf... readelf
+checking for absolute path to readelf... /usr/bin/readelf
+checking for flex... flex
+checking for makeinfo... makeinfo
+checking for cut... cut
+checking for readlink... readlink
+checking for tar... tar
+checking for gzip... gzip
+checking for bzip2... bzip2
+checking for xz... xz
+checking for unzip... unzip
+checking for help2man... no
+configure: error: missing required tool: help2man
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following NEW packages will be installed:
+  help2man
+0 upgraded, 1 newly installed, 0 to remove and 90 not upgraded.
+Need to get 201 kB of archives.
+After this operation, 555 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/universe amd64 help2man amd64 1.49.3 [201 kB]
+Fetched 201 kB in 1s (273 kB/s)
+Selecting previously unselected package help2man.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 50141 files and directories currently installed.)
+Preparing to unpack .../help2man_1.49.3_amd64.deb ...
+Unpacking help2man (1.49.3) ...
+Setting up help2man (1.49.3) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for install-info (7.1-3build2) ...
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking how to create a pax tar archive... gnutar
+checking whether make supports nested variables... (cached) yes
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking whether ln -s works... yes
+checking whether install takes --strip-program option... yes
+checking for ggrep... no
+checking for grep... grep
+checking for absolute path to grep... /usr/bin/grep
+checking for gegrep... no
+checking for egrep... egrep
+checking for absolute path to egrep... /usr/bin/egrep
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for sed... /usr/bin/sed
+checking for GNU sed >= 4.0... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking how to run the C preprocessor... gcc -E
+checking for flex... flex
+checking for lex output file root... lex.yy
+checking for lex library... none needed
+checking whether yytext is a pointer... yes
+checking for bison... bison -y
+checking if bison is the parser generator... yes
+checking whether g++ supports C++11 features by default... yes
+checking if gcc can static link... yes
+checking for ranlib... ranlib
+checking for gobjcopy... no
+checking for objcopy... objcopy
+checking for absolute path to objcopy... /usr/bin/objcopy
+checking for gobjdump... no
+checking for objdump... objdump
+checking for absolute path to objdump... /usr/bin/objdump
+checking for greadelf... no
+checking for readelf... readelf
+checking for absolute path to readelf... /usr/bin/readelf
+checking for flex... flex
+checking for makeinfo... makeinfo
+checking for cut... cut
+checking for readlink... readlink
+checking for tar... tar
+checking for gzip... gzip
+checking for bzip2... bzip2
+checking for xz... xz
+checking for unzip... unzip
+checking for help2man... help2man
+checking for file... file
+checking for which... which
+checking for lzip... no
+checking for zstd... no
+checking for wget... wget
+checking for curl... curl
+checking for meson... no
+checking for ninja... no
+checking whether to use getconf or sysctl to count CPUs... getconf _NPROCESSORS_ONLN
+checking for gpatch... no
+checking for patch... patch
+checking for absolute path to patch... /usr/bin/patch
+checking whether patch supports --no-backup-if-mismatch... yes
+checking for bash... /usr/bin/bash
+checking for GNU bash >= 4.0... yes
+checking for absolute path to gawk... /usr/bin/gawk
+checking for GNU awk... yes
+checking for make... /usr/bin/gmake
+checking for GNU make >= 3.81... yes
+checking for GNU make >= 4.0... yes
+checking for GNU make >= 4.4... no
+checking for libtool... 
+checking for GNU libtool >= 2.4... no
+configure: error: Required tool not found: libtool
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libltdl-dev libltdl7
+Suggested packages:
+  libtool-doc gfortran | fortran95-compiler gcj-jdk
+The following NEW packages will be installed:
+  libltdl-dev libltdl7 libtool
+0 upgraded, 3 newly installed, 0 to remove and 90 not upgraded.
+Need to get 375 kB of archives.
+After this operation, 2636 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 libltdl7 amd64 2.4.7-7build1 [40.3 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble/main amd64 libltdl-dev amd64 2.4.7-7build1 [168 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble/main amd64 libtool all 2.4.7-7build1 [166 kB]
+Fetched 375 kB in 1s (402 kB/s)
+Selecting previously unselected package libltdl7:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 50221 files and directories currently installed.)
+Preparing to unpack .../libltdl7_2.4.7-7build1_amd64.deb ...
+Unpacking libltdl7:amd64 (2.4.7-7build1) ...
+Selecting previously unselected package libltdl-dev:amd64.
+Preparing to unpack .../libltdl-dev_2.4.7-7build1_amd64.deb ...
+Unpacking libltdl-dev:amd64 (2.4.7-7build1) ...
+Selecting previously unselected package libtool.
+Preparing to unpack .../libtool_2.4.7-7build1_all.deb ...
+Unpacking libtool (2.4.7-7build1) ...
+Setting up libtool (2.4.7-7build1) ...
+Setting up libltdl7:amd64 (2.4.7-7build1) ...
+Setting up libltdl-dev:amd64 (2.4.7-7build1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking how to create a pax tar archive... gnutar
+checking whether make supports nested variables... (cached) yes
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking whether ln -s works... yes
+checking whether install takes --strip-program option... yes
+checking for ggrep... no
+checking for grep... grep
+checking for absolute path to grep... /usr/bin/grep
+checking for gegrep... no
+checking for egrep... egrep
+checking for absolute path to egrep... /usr/bin/egrep
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for sed... /usr/bin/sed
+checking for GNU sed >= 4.0... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking how to run the C preprocessor... gcc -E
+checking for flex... flex
+checking for lex output file root... lex.yy
+checking for lex library... none needed
+checking whether yytext is a pointer... yes
+checking for bison... bison -y
+checking if bison is the parser generator... yes
+checking whether g++ supports C++11 features by default... yes
+checking if gcc can static link... yes
+checking for ranlib... ranlib
+checking for gobjcopy... no
+checking for objcopy... objcopy
+checking for absolute path to objcopy... /usr/bin/objcopy
+checking for gobjdump... no
+checking for objdump... objdump
+checking for absolute path to objdump... /usr/bin/objdump
+checking for greadelf... no
+checking for readelf... readelf
+checking for absolute path to readelf... /usr/bin/readelf
+checking for flex... flex
+checking for makeinfo... makeinfo
+checking for cut... cut
+checking for readlink... readlink
+checking for tar... tar
+checking for gzip... gzip
+checking for bzip2... bzip2
+checking for xz... xz
+checking for unzip... unzip
+checking for help2man... help2man
+checking for file... file
+checking for which... which
+checking for lzip... no
+checking for zstd... no
+checking for wget... wget
+checking for curl... curl
+checking for meson... no
+checking for ninja... no
+checking whether to use getconf or sysctl to count CPUs... getconf _NPROCESSORS_ONLN
+checking for gpatch... no
+checking for patch... patch
+checking for absolute path to patch... /usr/bin/patch
+checking whether patch supports --no-backup-if-mismatch... yes
+checking for bash... /usr/bin/bash
+checking for GNU bash >= 4.0... yes
+checking for absolute path to gawk... /usr/bin/gawk
+checking for GNU awk... yes
+checking for make... /usr/bin/gmake
+checking for GNU make >= 3.81... yes
+checking for GNU make >= 4.0... yes
+checking for GNU make >= 4.4... no
+checking for libtool... 
+checking for GNU libtool >= 2.4... no
+configure: error: Required tool not found: libtool
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following NEW packages will be installed:
+  libtool-bin
+0 upgraded, 1 newly installed, 0 to remove and 90 not upgraded.
+Need to get 84.1 kB of archives.
+After this operation, 398 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 libtool-bin amd64 2.4.7-7build1 [84.1 kB]
+Fetched 84.1 kB in 0s (204 kB/s)
+Selecting previously unselected package libtool-bin.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 50296 files and directories currently installed.)
+Preparing to unpack .../libtool-bin_2.4.7-7build1_amd64.deb ...
+Unpacking libtool-bin (2.4.7-7build1) ...
+Setting up libtool-bin (2.4.7-7build1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking how to create a pax tar archive... gnutar
+checking whether make supports nested variables... (cached) yes
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking whether ln -s works... yes
+checking whether install takes --strip-program option... yes
+checking for ggrep... no
+checking for grep... grep
+checking for absolute path to grep... /usr/bin/grep
+checking for gegrep... no
+checking for egrep... egrep
+checking for absolute path to egrep... /usr/bin/egrep
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for sed... /usr/bin/sed
+checking for GNU sed >= 4.0... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking how to run the C preprocessor... gcc -E
+checking for flex... flex
+checking for lex output file root... lex.yy
+checking for lex library... none needed
+checking whether yytext is a pointer... yes
+checking for bison... bison -y
+checking if bison is the parser generator... yes
+checking whether g++ supports C++11 features by default... yes
+checking if gcc can static link... yes
+checking for ranlib... ranlib
+checking for gobjcopy... no
+checking for objcopy... objcopy
+checking for absolute path to objcopy... /usr/bin/objcopy
+checking for gobjdump... no
+checking for objdump... objdump
+checking for absolute path to objdump... /usr/bin/objdump
+checking for greadelf... no
+checking for readelf... readelf
+checking for absolute path to readelf... /usr/bin/readelf
+checking for flex... flex
+checking for makeinfo... makeinfo
+checking for cut... cut
+checking for readlink... readlink
+checking for tar... tar
+checking for gzip... gzip
+checking for bzip2... bzip2
+checking for xz... xz
+checking for unzip... unzip
+checking for help2man... help2man
+checking for file... file
+checking for which... which
+checking for lzip... no
+checking for zstd... no
+checking for wget... wget
+checking for curl... curl
+checking for meson... no
+checking for ninja... no
+checking whether to use getconf or sysctl to count CPUs... getconf _NPROCESSORS_ONLN
+checking for gpatch... no
+checking for patch... patch
+checking for absolute path to patch... /usr/bin/patch
+checking whether patch supports --no-backup-if-mismatch... yes
+checking for bash... /usr/bin/bash
+checking for GNU bash >= 4.0... yes
+checking for absolute path to gawk... /usr/bin/gawk
+checking for GNU awk... yes
+checking for make... /usr/bin/gmake
+checking for GNU make >= 3.81... yes
+checking for GNU make >= 4.0... yes
+checking for GNU make >= 4.4... no
+checking for libtool... /usr/bin/libtool
+checking for GNU libtool >= 2.4... yes
+checking for libtoolize... /usr/bin/libtoolize
+checking for GNU libtoolize >= 2.4... yes
+checking for GNU autoconf >= 2.65... yes
+checking for autoreconf... /usr/bin/autoreconf
+checking for GNU autoreconf >= 2.63... yes
+checking for GNU automake >= 1.15... yes
+checking for m4... /usr/bin/m4
+checking for GNU m4 >= 1.4.12... yes
+checking for python build information... 
+checking for python3.15... no
+checking for python3.15... no
+checking for python3.14... no
+checking for python3.14... no
+checking for python3.13... no
+checking for python3.13... no
+checking for python3.12... /usr/bin/python3.12
+checking for python3.12... python3.12
+checking for main in -lpython3.12... no
+checking for main in -lpython3.12m... no
+checking for python3.11... (cached) /usr/bin/python3.12
+checking for python3.11... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.10... (cached) /usr/bin/python3.12
+checking for python3.10... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.9... (cached) /usr/bin/python3.12
+checking for python3.9... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.8... (cached) /usr/bin/python3.12
+checking for python3.8... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.7... (cached) /usr/bin/python3.12
+checking for python3.7... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.6... (cached) /usr/bin/python3.12
+checking for python3.6... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.5... (cached) /usr/bin/python3.12
+checking for python3.5... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.4... (cached) /usr/bin/python3.12
+checking for python3.4... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.3... (cached) /usr/bin/python3.12
+checking for python3.3... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.2... (cached) /usr/bin/python3.12
+checking for python3.2... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.1... (cached) /usr/bin/python3.12
+checking for python3.1... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.0... (cached) /usr/bin/python3.12
+checking for python3.0... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.7... (cached) /usr/bin/python3.12
+checking for python2.7... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.6... (cached) /usr/bin/python3.12
+checking for python2.6... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.5... (cached) /usr/bin/python3.12
+checking for python2.5... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.4... (cached) /usr/bin/python3.12
+checking for python2.4... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.3... (cached) /usr/bin/python3.12
+checking for python2.3... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.2... (cached) /usr/bin/python3.12
+checking for python2.2... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.1... (cached) /usr/bin/python3.12
+checking for python2.1... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python... (cached) /usr/bin/python3.12
+checking for python... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+  results of the Python check:
+    Binary:      /usr/bin/python3.12
+    Library:     no
+    Include Dir: no
+checking for python version greater than 3.4... yes: 3.12
+checking for bison... /usr/bin/bison
+checking for bison >= 2.7... yes
+checking for bison >= 3.0.4... yes
+checking for dtc... no
+checking for cvs... no
+checking for svn... no
+checking for git... git
+checking for gmd5sum... no
+checking for md5sum... /usr/bin/md5sum
+checking for gsha1sum... no
+checking for sha1sum... /usr/bin/sha1sum
+checking for gsha256sum... no
+checking for sha256sum... /usr/bin/sha256sum
+checking for gsha512sum... no
+checking for sha512sum... /usr/bin/sha512sum
+checking for inline... inline
+checking for GNU libc compatible malloc... yes
+checking for GNU libc compatible realloc... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for size_t... yes
+checking for working alloca.h... yes
+checking for alloca... yes
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for shared library run path origin... done
+checking 32-bit host C ABI... no
+checking for ELF binary format... yes
+checking for the common suffixes of directories in the library search path... lib,lib,lib64
+checking whether NLS is requested... yes
+checking for CFPreferencesCopyAppValue... no
+checking for CFLocaleCopyPreferredLanguages... no
+checking for GNU gettext in libc... yes
+checking whether to use NLS... yes
+checking where the gettext function comes from... libc
+checking for pkg-config... no
+checking for ncursesw via pkg-config... no
+checking for ncursesw via fallback... 
+checking for initscr() with -lncursesw... no
+checking for ncurses via pkg-config... no
+checking for ncurses via fallback... 
+checking for initscr() with -lncurses... no
+checking for Curses library... no
+configure: error: curses library not found
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libncurses6
+Suggested packages:
+  ncurses-doc
+The following NEW packages will be installed:
+  libncurses-dev libncurses6
+0 upgraded, 2 newly installed, 0 to remove and 90 not upgraded.
+Need to get 496 kB of archives.
+After this operation, 2761 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libncurses6 amd64 6.4+20240113-1ubuntu2.2 [112 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libncurses-dev amd64 6.4+20240113-1ubuntu2.2 [384 kB]
+Fetched 496 kB in 1s (464 kB/s)
+Selecting previously unselected package libncurses6:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 50301 files and directories currently installed.)
+Preparing to unpack .../libncurses6_6.4+20240113-1ubuntu2.2_amd64.deb ...
+Unpacking libncurses6:amd64 (6.4+20240113-1ubuntu2.2) ...
+Selecting previously unselected package libncurses-dev:amd64.
+Preparing to unpack .../libncurses-dev_6.4+20240113-1ubuntu2.2_amd64.deb ...
+Unpacking libncurses-dev:amd64 (6.4+20240113-1ubuntu2.2) ...
+Setting up libncurses6:amd64 (6.4+20240113-1ubuntu2.2) ...
+Setting up libncurses-dev:amd64 (6.4+20240113-1ubuntu2.2) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking how to create a pax tar archive... gnutar
+checking whether make supports nested variables... (cached) yes
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking whether ln -s works... yes
+checking whether install takes --strip-program option... yes
+checking for ggrep... no
+checking for grep... grep
+checking for absolute path to grep... /usr/bin/grep
+checking for gegrep... no
+checking for egrep... egrep
+checking for absolute path to egrep... /usr/bin/egrep
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for sed... /usr/bin/sed
+checking for GNU sed >= 4.0... yes
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of gcc... gcc3
+checking for g++... g++
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+checking dependency style of g++... gcc3
+checking how to run the C preprocessor... gcc -E
+checking for flex... flex
+checking for lex output file root... lex.yy
+checking for lex library... none needed
+checking whether yytext is a pointer... yes
+checking for bison... bison -y
+checking if bison is the parser generator... yes
+checking whether g++ supports C++11 features by default... yes
+checking if gcc can static link... yes
+checking for ranlib... ranlib
+checking for gobjcopy... no
+checking for objcopy... objcopy
+checking for absolute path to objcopy... /usr/bin/objcopy
+checking for gobjdump... no
+checking for objdump... objdump
+checking for absolute path to objdump... /usr/bin/objdump
+checking for greadelf... no
+checking for readelf... readelf
+checking for absolute path to readelf... /usr/bin/readelf
+checking for flex... flex
+checking for makeinfo... makeinfo
+checking for cut... cut
+checking for readlink... readlink
+checking for tar... tar
+checking for gzip... gzip
+checking for bzip2... bzip2
+checking for xz... xz
+checking for unzip... unzip
+checking for help2man... help2man
+checking for file... file
+checking for which... which
+checking for lzip... no
+checking for zstd... no
+checking for wget... wget
+checking for curl... curl
+checking for meson... no
+checking for ninja... no
+checking whether to use getconf or sysctl to count CPUs... getconf _NPROCESSORS_ONLN
+checking for gpatch... no
+checking for patch... patch
+checking for absolute path to patch... /usr/bin/patch
+checking whether patch supports --no-backup-if-mismatch... yes
+checking for bash... /usr/bin/bash
+checking for GNU bash >= 4.0... yes
+checking for absolute path to gawk... /usr/bin/gawk
+checking for GNU awk... yes
+checking for make... /usr/bin/gmake
+checking for GNU make >= 3.81... yes
+checking for GNU make >= 4.0... yes
+checking for GNU make >= 4.4... no
+checking for libtool... /usr/bin/libtool
+checking for GNU libtool >= 2.4... yes
+checking for libtoolize... /usr/bin/libtoolize
+checking for GNU libtoolize >= 2.4... yes
+checking for GNU autoconf >= 2.65... yes
+checking for autoreconf... /usr/bin/autoreconf
+checking for GNU autoreconf >= 2.63... yes
+checking for GNU automake >= 1.15... yes
+checking for m4... /usr/bin/m4
+checking for GNU m4 >= 1.4.12... yes
+checking for python build information... 
+checking for python3.15... no
+checking for python3.15... no
+checking for python3.14... no
+checking for python3.14... no
+checking for python3.13... no
+checking for python3.13... no
+checking for python3.12... /usr/bin/python3.12
+checking for python3.12... python3.12
+checking for main in -lpython3.12... no
+checking for main in -lpython3.12m... no
+checking for python3.11... (cached) /usr/bin/python3.12
+checking for python3.11... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.10... (cached) /usr/bin/python3.12
+checking for python3.10... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.9... (cached) /usr/bin/python3.12
+checking for python3.9... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.8... (cached) /usr/bin/python3.12
+checking for python3.8... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.7... (cached) /usr/bin/python3.12
+checking for python3.7... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.6... (cached) /usr/bin/python3.12
+checking for python3.6... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.5... (cached) /usr/bin/python3.12
+checking for python3.5... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.4... (cached) /usr/bin/python3.12
+checking for python3.4... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.3... (cached) /usr/bin/python3.12
+checking for python3.3... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.2... (cached) /usr/bin/python3.12
+checking for python3.2... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.1... (cached) /usr/bin/python3.12
+checking for python3.1... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python3.0... (cached) /usr/bin/python3.12
+checking for python3.0... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.7... (cached) /usr/bin/python3.12
+checking for python2.7... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.6... (cached) /usr/bin/python3.12
+checking for python2.6... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.5... (cached) /usr/bin/python3.12
+checking for python2.5... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.4... (cached) /usr/bin/python3.12
+checking for python2.4... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.3... (cached) /usr/bin/python3.12
+checking for python2.3... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.2... (cached) /usr/bin/python3.12
+checking for python2.2... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python2.1... (cached) /usr/bin/python3.12
+checking for python2.1... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+checking for python... (cached) /usr/bin/python3.12
+checking for python... (cached) python3.12
+checking for main in -lpython3.12... (cached) no
+checking for main in -lpython3.12m... (cached) no
+  results of the Python check:
+    Binary:      /usr/bin/python3.12
+    Library:     no
+    Include Dir: no
+checking for python version greater than 3.4... yes: 3.12
+checking for bison... /usr/bin/bison
+checking for bison >= 2.7... yes
+checking for bison >= 3.0.4... yes
+checking for dtc... no
+checking for cvs... no
+checking for svn... no
+checking for git... git
+checking for gmd5sum... no
+checking for md5sum... /usr/bin/md5sum
+checking for gsha1sum... no
+checking for sha1sum... /usr/bin/sha1sum
+checking for gsha256sum... no
+checking for sha256sum... /usr/bin/sha256sum
+checking for gsha512sum... no
+checking for sha512sum... /usr/bin/sha512sum
+checking for inline... inline
+checking for GNU libc compatible malloc... yes
+checking for GNU libc compatible realloc... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for size_t... yes
+checking for working alloca.h... yes
+checking for alloca... yes
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for shared library run path origin... done
+checking 32-bit host C ABI... no
+checking for ELF binary format... yes
+checking for the common suffixes of directories in the library search path... lib,lib,lib64
+checking whether NLS is requested... yes
+checking for CFPreferencesCopyAppValue... no
+checking for CFLocaleCopyPreferredLanguages... no
+checking for GNU gettext in libc... yes
+checking whether to use NLS... yes
+checking where the gettext function comes from... libc
+checking for pkg-config... no
+checking for ncursesw via pkg-config... no
+checking for ncursesw via fallback... 
+checking for initscr() with -lncursesw... yes
+checking for nodelay() with -lncursesw... yes
+checking for working ncursesw/curses.h... yes
+checking for working ncursesw.h... no
+checking for working ncurses.h... yes
+checking for Curses Panel library with ncursesw/panel.h... yes
+checking for Curses Menu library with ncursesw/menu.h... yes
+checking for build time... Fri Dec  4 14:26:58 2026
+checking if the manual needs to be installed... no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating paths.sh
+config.status: creating kconfig/Makefile
+config.status: creating config/configure.in
+config.status: creating config.h
+config.status: executing depfiles commands

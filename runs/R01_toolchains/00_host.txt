@@ -1,0 +1,50 @@
+PRETTY_NAME="Ubuntu 24.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.1 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Linux MainPC 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+8
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       541Mi       6.6Gi       4.1Mi       804Mi       7.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.3G  954G   1% /
+Get:1 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Hit:2 http://archive.ubuntu.com/ubuntu noble InRelease
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:4 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1264 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:6 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [250 kB]
+Get:7 http://security.ubuntu.com/ubuntu noble-security/main amd64 Components [46.3 kB]
+Get:8 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1258 kB]
+Get:9 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1510 kB]
+Get:10 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [257 kB]
+Get:11 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Components [76.9 kB]
+Get:12 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1916 kB]
+Get:13 http://security.ubuntu.com/ubuntu noble-security/restricted Translation-en [435 kB]
+Get:14 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+Get:15 http://security.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.2 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble-updates/main Translation-en [323 kB]
+Get:17 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Components [181 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1730 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [348 kB]
+Get:20 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Components [389 kB]
+Get:21 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2010 kB]
+Get:22 http://archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [455 kB]
+Get:23 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [59.6 kB]
+Get:24 http://archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [15.1 kB]
+Get:25 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Components [940 B]
+Get:26 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Components [5772 B]
+Get:27 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+Get:28 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Components [12.6 kB]
+Fetched 13.0 MB in 3s (4030 kB/s)
+Reading package lists...
