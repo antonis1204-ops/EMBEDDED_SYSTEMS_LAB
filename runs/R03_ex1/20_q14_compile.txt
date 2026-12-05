@@ -1,0 +1,7 @@
+phods.c: In function ‘main’:
+phods.c:161:38: warning: unused variable ‘j’ [-Wunused-variable]
+  161 |       motion_vectors_y[N/B][M/B], i, j;
+      |                                      ^
+phods.c:161:35: warning: unused variable ‘i’ [-Wunused-variable]
+  161 |       motion_vectors_y[N/B][M/B], i, j;
+      |                                   ^

@@ -1,0 +1,25 @@
+7.3
+armhf
+ldd (Debian EGLIBC 2.13-38) 2.13
+Processor	: ARMv7 Processor rev 0 (v7l)
+processor	: 0
+BogoMIPS	: 935.93
+
+Features	: swp half thumb fastmult vfp edsp neon vfpv3 tls 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc09
+CPU revision	: 0
+
+Hardware	: ARM-Versatile Express
+Revision	: 0000
+Serial		: 0000000000000000
+total 5133
+-rw-r--r-- 1 root root   79169 Sep 20  2013 config-3.2.0-4-vexpress
+lrwxrwxrwx 1 root root      27 Dec 16  2013 initrd.img -> initrd.img-3.2.0-4-vexpress
+-rw-r--r-- 1 root root 1974185 Dec 16  2013 initrd.img-3.2.0-4-vexpress
+drwxr-xr-x 2 root root   12288 Dec 16  2013 lost+found
+-rw-r--r-- 1 root root 1126250 Sep 20  2013 System.map-3.2.0-4-vexpress
+lrwxrwxrwx 1 root root      24 Dec 16  2013 vmlinuz -> vmlinuz-3.2.0-4-vexpress
+-rw-r--r-- 1 root root 2037032 Sep 20  2013 vmlinuz-3.2.0-4-vexpress

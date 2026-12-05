@@ -1,0 +1,6 @@
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis 15252 Dec  5 19:14 phods_crosstool.out
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis  8902 Dec  5 19:14 phods_linaro.out
+   text	   data	    bss	    dec	    hex	filename
+   4354	    320	      4	   4678	   1246	phods_crosstool.out
+   3135	    316	      4	   3455	    d7f	phods_linaro.out
+phods_linaro.out: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, for GNU/Linux 3.1.1, BuildID[sha1]=ccc0d2969c6f6b8b9b962cbb20119637c6d4ca77, not stripped

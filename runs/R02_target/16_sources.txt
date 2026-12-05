@@ -1,0 +1,46 @@
+# deb http://ftp.debian.org/debian wheezy main
+
+deb http://ftp.debian.org/debian wheezy main
+deb-src http://ftp.debian.org/debian wheezy main
+
+deb http://security.debian.org/ wheezy/updates main
+deb-src http://security.debian.org/ wheezy/updates main
+
+# wheezy-updates, previously known as 'volatile'
+deb http://ftp.debian.org/debian wheezy-updates main
+deb-src http://ftp.debian.org/debian wheezy-updates main
+64d1b5594f2521307afd0d95fdf644640f139fc648687c5b2d539df4bf5486d6  /etc/apt/sources.list
+Get:1 http://archive.debian.org jessie Release.gpg [2,420 B]
+Get:2 http://archive.debian.org jessie/updates Release.gpg [1,601 B]
+Get:3 http://archive.debian.org jessie Release [148 kB]
+Get:4 http://archive.debian.org jessie/updates Release [43.2 kB]
+Ign http://archive.debian.org jessie Release
+Ign http://archive.debian.org jessie/updates Release
+Get:5 http://archive.debian.org jessie/contrib Translation-en [38.3 kB]
+Get:6 http://archive.debian.org jessie/main Translation-en [4,581 kB]
+Get:7 http://archive.debian.org jessie/non-free Translation-en [72.0 kB]
+Get:8 http://archive.debian.org jessie/main Sources [7,063 kB]
+Get:9 http://archive.debian.org jessie/updates/main Sources [366 kB]
+Get:10 http://archive.debian.org jessie/updates/contrib Sources [1,439 B]
+Get:11 http://archive.debian.org jessie/updates/non-free Sources [1,915 B]
+Get:12 http://archive.debian.org jessie/updates/main armhf Packages [759 kB]
+Get:13 http://archive.debian.org jessie/updates/contrib armhf Packages [1,138 B]
+Get:14 http://archive.debian.org jessie/updates/non-free armhf Packages [4,243 B]
+Get:15 http://archive.debian.org jessie/updates/contrib Translation-en [1,211 B]
+Get:16 http://archive.debian.org jessie/updates/main Translation-en [401 kB]
+Get:17 http://archive.debian.org jessie/updates/non-free Translation-en [11.8 kB]
+Get:18 http://archive.debian.org jessie/contrib Sources [50.4 kB]
+Get:19 http://archive.debian.org jessie/non-free Sources [99.2 kB]
+Get:20 http://archive.debian.org jessie/main armhf Packages [6,675 kB]
+Get:21 http://archive.debian.org jessie/contrib armhf Packages [37.8 kB]
+Get:22 http://archive.debian.org jessie/non-free armhf Packages [62.5 kB]
+Ign http://archive.debian.org jessie/contrib Translation-en_US
+Ign http://archive.debian.org jessie/main Translation-en_US
+Ign http://archive.debian.org jessie/non-free Translation-en_US
+Ign http://archive.debian.org jessie/updates/contrib Translation-en_US
+Ign http://archive.debian.org jessie/updates/main Translation-en_US
+Ign http://archive.debian.org jessie/updates/non-free Translation-en_US
+Fetched 20.4 MB in 1min 57s (174 kB/s)
+Reading package lists...
+W: GPG error: http://archive.debian.org jessie Release: The following signatures were invalid: KEYEXPIRED 1587841717
+W: GPG error: http://archive.debian.org jessie/updates Release: The following signatures couldn't be verified because the public key is not available: NO_PUBKEY 9D6D8F6BC857C906 NO_PUBKEY AA8E81B4331F7F50
