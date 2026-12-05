@@ -1,0 +1,12 @@
+== misc/Makefile
+84:routines := \
+213:routines_no_fortify += \
+== misc/Versions
+libc {
+  GLIBC_2.0 {
+    # global variables
+== Makeconfig
+926:+gccwarn += -Werror
+1211:override ASFLAGS += -Werror=undef $(ASFLAGS-config) $(asflags-cpu) $(as-sframe)
+== shlib-versions
+DEFAULT			GLIBC_2.4

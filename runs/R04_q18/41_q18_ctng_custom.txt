@@ -1,0 +1,106 @@
+144:config GLIBC_CUSTOM_LOCATION
+145-    string "Custom source location"
+146-    help
+147-      Path to the directory or tarball with the sources.
+148-
+149-endif
+150-
+--
+2767:config GLIBC_ORACLE_CUSTOM_LOCATION
+2768-    string "Custom source location"
+2769-    help
+2770-      Path to the directory or tarball with the sources.
+2771-
+2772-endif
+2773-
+2122:            src_custom custom_location patch_order; do
+2123-        eval "CT_DoLog DEBUG \"Package iterator: set ${v}='\${CT_${use}_${v^^}}'\""
+2124-        eval "local ${v}=\${CT_${use}_${v^^}}"
+2125-    done
+2126-
+2127-    if [ -z "${pkg_name}" ]; then
+2128-        CT_Abort "Internal ct-ng error: '${sym}' not defined, please report a bug"
+2129-    fi
+2130-
+2131-    for v in archive_filename archive_dirname; do
+2132-        # kconfig and shell have different quoting rules, so it seems impossible to make
+2133-        # kconfig quote '$' properly for eval (i.e. not have it expanded when loading the
+2134-        # .config). Therefore, use '@' instead of '$' in kconfig files and substitute it
+--
+2238:    elif [ "${src_custom}" = "y" ]; then
+2239-        # Will be handled during extraction/patching
+2240-        basename="${dir_name}"
+2241-        :;
+2242-    else
+2243-        CT_Abort "No known source for ${pkg_name}"
+2244-    fi
+2245-}
+2246-
+2247-# Obtain the sources for a component, either from a tarball, version control system
+2248-# or a custom location.
+2249-CT_Fetch()
+2250-{
+--
+2320:    if test "${src_custom}" != "y" -a \
+2321-            \( "${patch_order}" = 'bundled' -o "${patch_order}" = 'bundled,bundled_exp' \) -a \
+2322-            ! -d "${CT_BUILD_DIR}/overlay/${dir_name}"; then
+2323-        src_dir="${CT_COMMON_SRC_DIR}"
+2324-    else
+2325-        src_dir="${CT_SRC_DIR}"
+2326-    fi
+2327-
+2328:    if [ "${src_custom}" != "y" ]; then
+2329-        # Non-custom: extract to shared location
+2330-        # If the previous extraction/patching was aborted, clean up.
+2331-        if [ -r "${src_dir}/.${basename}.extracting" -o \
+2332-                -r "${src_dir}/.${basename}.patching" ]; then
+2333-            CT_DoLog WARN "Sources for ${basename} were partially extracted/patched, cleaning up"
+2334-            CT_DoExecLog ALL rm -rf "${src_dir}/${basename}"
+2335-            CT_DoExecLog ALL rm -f "${src_dir}/.${basename}".*
+2336-        fi
+2337-
+2338-        if [ -f "${src_dir}/.${basename}.extracted" -a -d "${src_dir}/${basename}" ]; then
+2339-            CT_DoLog DEBUG "Already extracted ${basename}"
+2340-        else
+--
+2444:    if [ "${src_custom}" = "y" ]; then
+2445-        # Custom sources: unpack or copy into per-target directory. Note that
+2446-        # ${src_dir} is never ${CT_COMMON_SRC_DIR} in this case.
+2447:        if [ -d "${custom_location}" ]; then
+2448:            CT_DoExecLog ALL cp -av "${custom_location}" "${src_dir}/${dir_name}"
+2449:        elif [ -f "${custom_location}" ]; then
+2450-            # Assume "foo.tar.gz" (or likes) contain the "foo" directory
+2451-            local bn
+2452-
+2453:            CT_Extract "${custom_location}" "${src_dir}"
+2454:            bn=`CT_GetFileBasename "${custom_location##*/}"`
+2455:            CT_TestOrAbort "Unknown file extension: ${custom_location}" -n "${bn}"
+2456-            CT_DoExecLog ALL mv -v "${src_dir}/${bn%${ext}}" "${src_dir}/${dir_name}"
+2457-        else
+2458:            CT_Abort "Neither file nor directory: ${custom_location}"
+2459-        fi
+2460-    elif [ "${src_dir}" = "${CT_SRC_DIR}" ]; then
+2461-        # Sources specific to this target, just move (if we use overlay, symlinks
+2462-        # would be overwritten and overlayed files will end up in a separate dir).
+2463-        CT_DoExecLog ALL mv "${src_dir}/${basename}" "${CT_SRC_DIR}/${dir_name}"
+2464-    else
+2465-        # Common source, just symlink
+2466-        CT_DoExecLog ALL ln -s "${src_dir}/${basename}" "${CT_SRC_DIR}/${dir_name}"
+2467-    fi
+2468-
+2469-    # Check if it has overlays and if it has, apply
+2470-    if [ "${CT_TARGET_USE_OVERLAY}" = "y" -a \
+--
+2534:        elif [ "${src_custom}" = "y" ]; then
+2535-            tmp+="-custom"
+2536-        fi
+2537-        if [ -n "${choicename}" -a "${pkg}" != "${component}" ]; then
+2538-            tmp+=" (${choicename})"
+2539-        fi
+2540-    }
+2541-
+2542-    CT_PackageRun "${pkg}" __do_GetPkgBuildVersion
+2543-    eval "${var}=\"${tmp}\""
+2544-}
+2545-
+2546-# Finally, load paths.sh. For --enable-local build, it is located in

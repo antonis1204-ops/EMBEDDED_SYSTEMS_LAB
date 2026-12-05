@@ -1,0 +1,15 @@
+== misc/mlab_foo.c
+int mlab_foo (void);
+
+int
+mlab_foo (void)
+{
+  return 20;
+}
+== misc/Makefile
+84:routines := mlab_foo \
+== misc/Versions
+libc {
+  GLIBC_2.0 {
+    mlab_foo;
+    # global variables
