@@ -1,0 +1,9 @@
+== /home/antonis_alifragkis/x-tools/arm-cortexa9_neon-linux-gnueabihf/bin/arm-cortexa9_neon-linux-gnueabihf
+  -marm                       		[enabled]
+  -mthumb                     		[disabled]
+== /home/antonis_alifragkis/linaro/gcc-linaro-arm-linux-gnueabihf-4.8-2014.04_linux/bin/arm-linux-gnueabihf
+--with-mode=thumb
+  -marm                       		[disabled]
+  -mthumb                     		[enabled]
+  -marm                       Generate code in 32 bit ARM state.
+  -mthumb                     Generate code for Thumb state.

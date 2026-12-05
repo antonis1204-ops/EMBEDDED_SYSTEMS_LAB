@@ -1,0 +1,25 @@
+== phods_crosstool.out
+    85: 000105c0   392 FUNC    GLOBAL DEFAULT   12 read_sequence
+   109: 00010e0c   604 FUNC    GLOBAL DEFAULT   12 main
+   112: 00010748  1732 FUNC    GLOBAL DEFAULT   12 phods_motion_estimation
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis 15252 Dec  5 19:14 phods_crosstool.out
+== mode/phods_crosstool_thumb.out
+    88: 000105c1   258 FUNC    GLOBAL DEFAULT   12 read_sequence
+   112: 00010aa1   600 FUNC    GLOBAL DEFAULT   12 main
+   115: 000106c3   990 FUNC    GLOBAL DEFAULT   12 phods_motion_estimation
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis 11224 Dec  5 19:48 mode/phods_crosstool_thumb.out
+== phods_linaro.out
+    86: 00008559   252 FUNC    GLOBAL DEFAULT   13 read_sequence
+   112: 00008a2d   596 FUNC    GLOBAL DEFAULT   13 main
+   117: 00008655   984 FUNC    GLOBAL DEFAULT   13 phods_motion_estimation
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis 8902 Dec  5 19:14 phods_linaro.out
+== mode/phods_linaro_arm.out
+    86: 00008558   380 FUNC    GLOBAL DEFAULT   13 read_sequence
+   112: 00008d88   640 FUNC    GLOBAL DEFAULT   13 main
+   117: 000086d4  1716 FUNC    GLOBAL DEFAULT   13 phods_motion_estimation
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis 9806 Dec  5 19:48 mode/phods_linaro_arm.out
+   text	   data	    bss	    dec	    hex	filename
+   4354	    320	      4	   4678	   1246	phods_crosstool.out
+   3482	    320	      4	   3806	    ede	mode/phods_crosstool_thumb.out
+   3135	    316	      4	   3455	    d7f	phods_linaro.out
+   4039	    316	      4	   4359	   1107	mode/phods_linaro_arm.out
