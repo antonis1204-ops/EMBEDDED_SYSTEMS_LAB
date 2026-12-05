@@ -1,0 +1,35 @@
+     1: 000083e4     0 FUNC    GLOBAL DEFAULT  UND printf@GLIBC_2.4 (2)
+     2: 000083f0     0 FUNC    GLOBAL DEFAULT  UND fopen@GLIBC_2.4 (2)
+     3: 000083fc     0 FUNC    GLOBAL DEFAULT  UND gettimeofday@GLIBC_2.4 (2)
+     4: 00008408     0 FUNC    GLOBAL DEFAULT  UND puts@GLIBC_2.4 (2)
+     5: 00008414     0 FUNC    GLOBAL DEFAULT  UND __libc_start_main@GLIBC_2.4 (2)
+     7: 0000842c     0 FUNC    GLOBAL DEFAULT  UND exit@GLIBC_2.4 (2)
+     8: 00008438     0 FUNC    GLOBAL DEFAULT  UND fprintf@GLIBC_2.4 (2)
+     9: 00008444     0 FUNC    GLOBAL DEFAULT  UND fgetc@GLIBC_2.4 (2)
+    10: 00008450     0 FUNC    GLOBAL DEFAULT  UND fclose@GLIBC_2.4 (2)
+    11: 0000845c     0 FUNC    GLOBAL DEFAULT  UND fputc@GLIBC_2.4 (2)
+    12: 00008468     0 FUNC    GLOBAL DEFAULT  UND abort@GLIBC_2.4 (2)
+    40: 000084a8     0 FUNC    LOCAL  DEFAULT   13 call_weak_fn
+    50: 000084cd     0 FUNC    LOCAL  DEFAULT   13 deregister_tm_clones
+    53: 000084f1     0 FUNC    LOCAL  DEFAULT   13 register_tm_clones
+    55: 0000851d     0 FUNC    LOCAL  DEFAULT   13 __do_global_dtors_aux
+    59: 00008535     0 FUNC    LOCAL  DEFAULT   13 frame_dummy
+    85: 00008cc1     2 FUNC    GLOBAL DEFAULT   13 __libc_csu_fini
+    86: 00008559   252 FUNC    GLOBAL DEFAULT   13 read_sequence
+    89: 000083e4     0 FUNC    GLOBAL DEFAULT  UND printf@@GLIBC_2.4
+    91: 000083f0     0 FUNC    GLOBAL DEFAULT  UND fopen@@GLIBC_2.4
+    94: 00008cc4     0 FUNC    GLOBAL DEFAULT   14 _fini
+    96: 000083fc     0 FUNC    GLOBAL DEFAULT  UND gettimeofday@@GLIBC_2.4
+    98: 00008408     0 FUNC    GLOBAL DEFAULT  UND puts@@GLIBC_2.4
+    99: 00008414     0 FUNC    GLOBAL DEFAULT  UND __libc_start_main@@GLIBC_2.4
+   102: 0000842c     0 FUNC    GLOBAL DEFAULT  UND exit@@GLIBC_2.4
+   104: 00008438     0 FUNC    GLOBAL DEFAULT  UND fprintf@@GLIBC_2.4
+   105: 00008c81    64 FUNC    GLOBAL DEFAULT   13 __libc_csu_init
+   107: 00008479     0 FUNC    GLOBAL DEFAULT   13 _start
+   108: 00008444     0 FUNC    GLOBAL DEFAULT  UND fgetc@@GLIBC_2.4
+   111: 00008450     0 FUNC    GLOBAL DEFAULT  UND fclose@@GLIBC_2.4
+   112: 00008a2d   596 FUNC    GLOBAL DEFAULT   13 main
+   113: 0000845c     0 FUNC    GLOBAL DEFAULT  UND fputc@@GLIBC_2.4
+   117: 00008655   984 FUNC    GLOBAL DEFAULT   13 phods_motion_estimation
+   118: 00008468     0 FUNC    GLOBAL DEFAULT  UND abort@@GLIBC_2.4
+   119: 000083c4     0 FUNC    GLOBAL DEFAULT   11 _init

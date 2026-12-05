@@ -1,0 +1,9 @@
+Permission denied, please try again.
+== ./phods_crosstool_static.out
+Previous frame doesn't exist.
+exit=255
+	not a dynamic executable
+== ./phods_linaro_static.out
+Previous frame doesn't exist.
+exit=255
+	not a dynamic executable

@@ -1,0 +1,6 @@
+lrwxrwxrwx 1 root root 12 Dec 30  2012 /lib/arm-linux-gnueabihf/libc.so.6 -> libc-2.13.so
+lrwxrwxrwx 1 root root 30 Dec 30  2012 /lib/ld-linux-armhf.so.3 -> arm-linux-gnueabihf/ld-2.13.so
+GLIBC_2.10
+GLIBC_2.11
+GLIBC_2.12
+GLIBC_2.13

@@ -1,0 +1,5 @@
+./phods_crosstool.out: /lib/arm-linux-gnueabihf/libc.so.6: version `GLIBC_2.34' not found (required by ./phods_crosstool.out)
+exit=1
+./phods_crosstool.out: /lib/arm-linux-gnueabihf/libc.so.6: version `GLIBC_2.34' not found (required by ./phods_crosstool.out)
+	libc.so.6 => /lib/arm-linux-gnueabihf/libc.so.6 (0x76e73000)
+	/lib/ld-linux-armhf.so.3 (0x76f5e000)

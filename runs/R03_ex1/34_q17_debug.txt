@@ -1,0 +1,34 @@
+phods_crosstool.out:                 ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, for GNU/Linux 3.2.0, with debug_info, not stripped
+phods_crosstool_static.out:          ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), statically linked, for GNU/Linux 3.2.0, with debug_info, not stripped
+phods_crosstool_static_stripped.out: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), statically linked, for GNU/Linux 3.2.0, stripped
+phods_crosstool_stripped.out:        ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, for GNU/Linux 3.2.0, stripped
+phods_linaro.out:                    ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, for GNU/Linux 3.1.1, BuildID[sha1]=ccc0d2969c6f6b8b9b962cbb20119637c6d4ca77, not stripped
+phods_linaro_static.out:             ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), statically linked, for GNU/Linux 3.1.1, BuildID[sha1]=33290017c2caeae32ff37f893301606b0d649d2a, not stripped
+phods_linaro_static_stripped.out:    ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), statically linked, for GNU/Linux 3.1.1, BuildID[sha1]=33290017c2caeae32ff37f893301606b0d649d2a, stripped
+phods_linaro_stripped.out:           ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, for GNU/Linux 3.1.1, BuildID[sha1]=ccc0d2969c6f6b8b9b962cbb20119637c6d4ca77, stripped
+== phods_crosstool.out
+  [26] .debug_aranges    PROGBITS        00000000 0020b0 0000a8 00      0   0  8
+  [27] .debug_info       PROGBITS        00000000 002158 0001fd 00      0   0  1
+  [28] .debug_abbrev     PROGBITS        00000000 002355 000122 00      0   0  1
+  [29] .debug_line       PROGBITS        00000000 002477 0001cb 00      0   0  1
+  [30] .debug_str        PROGBITS        00000000 002642 0003ef 01  MS  0   0  1
+  [31] .debug_line_str   PROGBITS        00000000 002a31 000066 01  MS  0   0  1
+  [32] .debug_rnglists   PROGBITS        00000000 002a97 000038 00      0   0  1
+== phods_crosstool_static.out
+  [19] .debug_aranges    PROGBITS        00000000 06cfc8 002a00 00      0   0  8
+  [20] .debug_info       PROGBITS        00000000 06f9c8 0e3c6a 00      0   0  1
+  [21] .debug_abbrev     PROGBITS        00000000 153632 02e140 00      0   0  1
+  [22] .debug_line       PROGBITS        00000000 181772 070c34 00      0   0  1
+  [23] .debug_frame      PROGBITS        00000000 1f23a8 009060 00      0   0  4
+  [24] .debug_str        PROGBITS        00000000 1fb408 015f92 01  MS  0   0  1
+  [25] .debug_line_str   PROGBITS        00000000 21139a 00062f 01  MS  0   0  1
+  [26] .debug_loclists   PROGBITS        00000000 2119c9 0606a0 00      0   0  1
+  [27] .debug_rnglists   PROGBITS        00000000 272069 00b38d 00      0   0  1
+== phods_crosstool_static_stripped.out
+== phods_crosstool_stripped.out
+== phods_linaro.out
+  [27] .debug_frame      PROGBITS        00000000 000f50 000044 00      0   0  4
+== phods_linaro_static.out
+  [29] .debug_frame      PROGBITS        00000000 05d2bc 008a60 00      0   0  4
+== phods_linaro_static_stripped.out
+== phods_linaro_stripped.out

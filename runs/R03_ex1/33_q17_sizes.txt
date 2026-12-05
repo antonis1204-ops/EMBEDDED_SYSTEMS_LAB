@@ -1,0 +1,17 @@
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis   15252 Dec  5 19:14 phods_crosstool.out
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis 2697448 Dec  5 19:29 phods_crosstool_static.out
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis  447380 Dec  5 19:29 phods_crosstool_static_stripped.out
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis    9672 Dec  5 19:29 phods_crosstool_stripped.out
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis    8902 Dec  5 19:14 phods_linaro.out
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis  508791 Dec  5 19:29 phods_linaro_static.out
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis  383160 Dec  5 19:29 phods_linaro_static_stripped.out
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis    5288 Dec  5 19:29 phods_linaro_stripped.out
+   text	   data	    bss	    dec	    hex	filename
+   4354	    320	      4	   4678	   1246	phods_crosstool.out
+ 433488	  11864	  10944	 456296	  6f668	phods_crosstool_static.out
+ 433488	  11864	  10944	 456296	  6f668	phods_crosstool_static_stripped.out
+   4354	    320	      4	   4678	   1246	phods_crosstool_stripped.out
+   3135	    316	      4	   3455	    d7f	phods_linaro.out
+ 377230	   3952	   4436	 385618	  5e252	phods_linaro_static.out
+ 377230	   3952	   4436	 385618	  5e252	phods_linaro_static_stripped.out
+   3135	    316	      4	   3455	    d7f	phods_linaro_stripped.out

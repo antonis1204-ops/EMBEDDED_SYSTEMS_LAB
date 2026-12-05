@@ -1,0 +1,38 @@
+    <16>   DW_AT_name        : (indirect string, offset: 0): ../sysdeps/arm/start.S
+    <1e>   DW_AT_producer    : (indirect string, offset: 0x58): GNU AS 2.47
+    <31>   DW_AT_producer    : (indirect string, offset: 0xda): GNU C11 16.2.0 -U _FORTIFY_SOURCE -U _FORTIFY_SOURCE -mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard -mtls-dialect=gnu -marm -march=armv7-a+mp+sec+simd -g -O2 -std=gnu11 -fgnu89-inline -fmerge-all-constants -frounding-math -ftrapping-math -fno-stack-protector -fno-common -fmath-errno -fPIE -ftls-model=initial-exec
+    <36>   DW_AT_name        : (indirect string, offset: 0x6e): abi-note.c
+    <45>   DW_AT_name        : (indirect string, offset: 0xb2): unsigned char
+    <4c>   DW_AT_name        : (indirect string, offset: 0x212): short unsigned int
+    <53>   DW_AT_name        : (indirect string, offset: 0x9a): unsigned int
+    <5a>   DW_AT_name        : (indirect string, offset: 0x95): long unsigned int
+    <61>   DW_AT_name        : (indirect string, offset: 0xb4): signed char
+    <68>   DW_AT_name        : (indirect string, offset: 0x245): short int
+    <6d>   DW_AT_name        : (indirect string, offset: 0x22a): __int32_t
+    <7b>   DW_AT_name        : int
+    <80>   DW_AT_name        : (indirect string, offset: 0x80): __uint32_t
+    <8e>   DW_AT_name        : (indirect string, offset: 0x24f): long long int
+    <95>   DW_AT_name        : (indirect string, offset: 0x90): long long unsigned int
+    <9c>   DW_AT_name        : (indirect string, offset: 0x254): long int
+    <a3>   DW_AT_name        : (indirect string, offset: 0xbb): char
+    <a8>   DW_AT_name        : (indirect string, offset: 0x22c): int32_t
+    <b4>   DW_AT_name        : (indirect string, offset: 0x82): uint32_t
+    <c0>   DW_AT_name        : (indirect string, offset: 0xc0): Elf32_Word
+    <d6>   DW_AT_name        : (indirect string, offset: 0x25d): n_namesz
+    <e2>   DW_AT_name        : (indirect string, offset: 0xcb): n_descsz
+    <ee>   DW_AT_name        : (indirect string, offset: 0x79): n_type
+    <fb>   DW_AT_name        : (indirect string, offset: 0xa7): Elf32_Nhdr
+    <119>   DW_AT_name        : (indirect string, offset: 0x239): long double
+    <120>   DW_AT_name        : (indirect string, offset: 0xd4): _Bool
+    <12e>   DW_AT_name        : (indirect string, offset: 0x225): nhdr
+    <13a>   DW_AT_name        : (indirect string, offset: 0x8b): name
+    <146>   DW_AT_name        : (indirect string, offset: 0x234): desc
+    <167>   DW_AT_name        : (indirect string, offset: 0x64): __abi_tag
+    <187>   DW_AT_producer    : (indirect string, offset: 0xda): GNU C11 16.2.0 -U _FORTIFY_SOURCE -U _FORTIFY_SOURCE -mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard -mtls-dialect=gnu -marm -march=armv7-a+mp+sec+simd -g -O2 -std=gnu11 -fgnu89-inline -fmerge-all-constants -frounding-math -ftrapping-math -fno-stack-protector -fno-common -fmath-errno -fPIE -ftls-model=initial-exec
+    <18c>   DW_AT_name        : (indirect string, offset: 0x266): init.c
+    <199>   DW_AT_name        : (indirect string, offset: 0x26d): _IO_stdin_used
+    <1ad>   DW_AT_name        : int
+    <1cc>   DW_AT_name        : (indirect string, offset: 0x3c3): ../sysdeps/arm/crti.S
+    <1d4>   DW_AT_producer    : (indirect string, offset: 0x58): GNU AS 2.47
+    <1ef>   DW_AT_name        : (indirect string, offset: 0x3d9): ../sysdeps/arm/crtn.S
+    <1f7>   DW_AT_producer    : (indirect string, offset: 0x58): GNU AS 2.47
