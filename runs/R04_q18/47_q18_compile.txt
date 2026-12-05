@@ -1,0 +1,4 @@
+my_foo.out: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, for GNU/Linux 3.2.0, with debug_info, not stripped
+ 0x00000001 (NEEDED)                     Shared library: [libc.so.6]
+     3: 00000000     0 FUNC    GLOBAL DEFAULT  UND mlab_foo@GLIBC_2.4 (3)
+     5: 00000000     0 FUNC    GLOBAL DEFAULT  UND __libc_start_main@GLIBC_2.34 (2)

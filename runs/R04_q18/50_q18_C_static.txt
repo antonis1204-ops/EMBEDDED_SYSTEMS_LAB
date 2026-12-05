@@ -1,0 +1,4 @@
+my_foo.out: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), statically linked, for GNU/Linux 3.2.0, with debug_info, not stripped
+mlab_foo() = 20
+exit=0
+	not a dynamic executable

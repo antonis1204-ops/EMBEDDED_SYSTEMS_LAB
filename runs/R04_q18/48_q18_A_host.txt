@@ -1,0 +1,2 @@
+-bash: ./my_foo.out: cannot execute binary file: Exec format error
+exit=126

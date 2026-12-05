@@ -1,0 +1,6 @@
+./my_foo.out: /lib/arm-linux-gnueabihf/libc.so.6: version `GLIBC_2.34' not found (required by ./my_foo.out)
+exit=1
+./my_foo.out: /lib/arm-linux-gnueabihf/libc.so.6: version `GLIBC_2.34' not found (required by ./my_foo.out)
+	libc.so.6 => /lib/arm-linux-gnueabihf/libc.so.6 (0x76e23000)
+	/lib/ld-linux-armhf.so.3 (0x76f0e000)
+mlab_foo in target libc: 0
