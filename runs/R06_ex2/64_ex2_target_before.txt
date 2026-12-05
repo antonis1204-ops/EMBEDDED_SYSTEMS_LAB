@@ -1,0 +1,11 @@
+Linux debian-armhf 3.2.0-4-vexpress #1 SMP Debian 3.2.51-1 armv7l GNU/Linux
+total 5133
+-rw-r--r-- 1 root root   79169 Sep 20  2013 config-3.2.0-4-vexpress
+lrwxrwxrwx 1 root root      27 Dec 16  2013 initrd.img -> initrd.img-3.2.0-4-vexpress
+-rw-r--r-- 1 root root 1974185 Dec 16  2013 initrd.img-3.2.0-4-vexpress
+drwxr-xr-x 2 root root   12288 Dec 16  2013 lost+found
+-rw-r--r-- 1 root root 1126250 Sep 20  2013 System.map-3.2.0-4-vexpress
+lrwxrwxrwx 1 root root      24 Dec 16  2013 vmlinuz -> vmlinuz-3.2.0-4-vexpress
+-rw-r--r-- 1 root root 2037032 Sep 20  2013 vmlinuz-3.2.0-4-vexpress
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/mmcblk0p2   24G  841M   22G   4% /

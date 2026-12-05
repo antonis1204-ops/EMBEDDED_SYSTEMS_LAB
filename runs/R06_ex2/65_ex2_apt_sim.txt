@@ -1,0 +1,156 @@
+Get:1 http://archive.debian.org jessie Release.gpg [2,420 B]
+Get:2 http://archive.debian.org jessie/updates Release.gpg [1,601 B]
+Hit http://archive.debian.org jessie Release
+Hit http://archive.debian.org jessie/updates Release
+Ign http://archive.debian.org jessie Release
+Ign http://archive.debian.org jessie/main Sources/DiffIndex
+Ign http://archive.debian.org jessie/contrib Sources/DiffIndex
+Ign http://archive.debian.org jessie/updates Release
+Ign http://archive.debian.org jessie/non-free Sources/DiffIndex
+Ign http://archive.debian.org jessie/main armhf Packages/DiffIndex
+Ign http://archive.debian.org jessie/contrib armhf Packages/DiffIndex
+Ign http://archive.debian.org jessie/non-free armhf Packages/DiffIndex
+Hit http://archive.debian.org jessie/contrib Translation-en
+Hit http://archive.debian.org jessie/main Translation-en
+Hit http://archive.debian.org jessie/non-free Translation-en
+Ign http://archive.debian.org jessie/updates/main Sources/DiffIndex
+Ign http://archive.debian.org jessie/updates/contrib Sources/DiffIndex
+Ign http://archive.debian.org jessie/updates/non-free Sources/DiffIndex
+Ign http://archive.debian.org jessie/updates/main armhf Packages/DiffIndex
+Ign http://archive.debian.org jessie/updates/contrib armhf Packages/DiffIndex
+Ign http://archive.debian.org jessie/updates/non-free armhf Packages/DiffIndex
+Hit http://archive.debian.org jessie/updates/contrib Translation-en
+Hit http://archive.debian.org jessie/updates/main Translation-en
+Hit http://archive.debian.org jessie/updates/non-free Translation-en
+Hit http://archive.debian.org jessie/main Sources
+Hit http://archive.debian.org jessie/contrib Sources
+Hit http://archive.debian.org jessie/updates/main Sources
+Hit http://archive.debian.org jessie/updates/contrib Sources
+Hit http://archive.debian.org jessie/updates/non-free Sources
+Hit http://archive.debian.org jessie/updates/main armhf Packages
+Hit http://archive.debian.org jessie/updates/contrib armhf Packages
+Hit http://archive.debian.org jessie/updates/non-free armhf Packages
+Hit http://archive.debian.org jessie/non-free Sources
+Hit http://archive.debian.org jessie/main armhf Packages
+Hit http://archive.debian.org jessie/contrib armhf Packages
+Hit http://archive.debian.org jessie/non-free armhf Packages
+Ign http://archive.debian.org jessie/contrib Translation-en_US
+Ign http://archive.debian.org jessie/main Translation-en_US
+Ign http://archive.debian.org jessie/non-free Translation-en_US
+Ign http://archive.debian.org jessie/updates/contrib Translation-en_US
+Ign http://archive.debian.org jessie/updates/main Translation-en_US
+Ign http://archive.debian.org jessie/updates/non-free Translation-en_US
+Fetched 4,021 B in 3s (1,207 B/s)
+Reading package lists...
+W: GPG error: http://archive.debian.org jessie Release: The following signatures were invalid: KEYEXPIRED 1587841717
+W: GPG error: http://archive.debian.org jessie/updates Release: The following signatures couldn't be verified because the public key is not available: NO_PUBKEY 9D6D8F6BC857C906 NO_PUBKEY AA8E81B4331F7F50
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following package was automatically installed and is no longer required:
+  libgssglue1
+Use 'apt-get autoremove' to remove it.
+The following extra packages will be installed:
+  binutils cpp cpp-4.9 dmsetup gcc gcc-4.9 gcc-4.9-base libasan1 libatomic1
+  libc-bin libc-dev-bin libc6 libc6-dev libcloog-isl4 libdevmapper1.02.1
+  libgcc-4.9-dev libgcc1 libgmp10 libgomp1 libgssapi-krb5-2 libisl10
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libmpc3 libmpfr4
+  libstdc++6 libtirpc1 libubsan0 libudev1 linux-libc-dev linux-source-3.16
+  locales locales-all make manpages-dev nfs-common
+Suggested packages:
+  binutils-doc cpp-doc gcc-4.9-locales gcc-multilib autoconf automake libtool
+  flex bison gdb gcc-doc gcc-4.9-doc libgcc1-dbg libgomp1-dbg libitm1-dbg
+  libatomic1-dbg libasan1-dbg liblsan0-dbg libtsan0-dbg libubsan0-dbg
+  libcilkrts5-dbg libquadmath-dbg glibc-doc krb5-doc krb5-user libncurses-dev
+  ncurses-dev libqt4-dev pkg-config make-doc open-iscsi watchdog
+The following packages will be REMOVED:
+  gcc-4.7-base
+The following NEW packages will be installed:
+  binutils cpp cpp-4.9 gcc gcc-4.9 gcc-4.9-base libasan1 libatomic1
+  libc-dev-bin libc6-dev libcloog-isl4 libgcc-4.9-dev libgmp10 libgomp1
+  libisl10 libmpc3 libmpfr4 libubsan0 libudev1 linux-libc-dev linux-source
+  linux-source-3.16 make manpages-dev
+The following packages will be upgraded:
+  dmsetup libc-bin libc6 libdevmapper1.02.1 libgcc1 libgssapi-krb5-2
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libstdc++6 libtirpc1
+  locales locales-all nfs-common
+15 upgraded, 24 newly installed, 1 to remove and 229 not upgraded.
+Inst libudev1 (215-17+deb8u13 Debian-Security:8/oldoldstable [armhf]) []
+Inst dmsetup [2:1.02.74-8] (2:1.02.90-2.2+deb8u1 Debian:8.11/oldstable [armhf]) []
+Inst libdevmapper1.02.1 [2:1.02.74-8] (2:1.02.90-2.2+deb8u1 Debian:8.11/oldstable [armhf]) []
+Inst libkeyutils1 [1.5.5-3] (1.5.9-5+b1 Debian:8.11/oldstable [armhf]) []
+Inst libk5crypto3 [1.10.1+dfsg-5+deb7u1] (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf]) []
+Inst libgssapi-krb5-2 [1.10.1+dfsg-5+deb7u1] (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf]) []
+Inst libkrb5support0 [1.10.1+dfsg-5+deb7u1] (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf]) [libkrb5-3:armhf ]
+Inst libkrb5-3 [1.10.1+dfsg-5+deb7u1] (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf]) []
+Inst nfs-common [1:1.2.6-4] (1:1.2.8-9+deb8u1 Debian-Security:8/oldoldstable [armhf]) []
+Inst libtirpc1 [0.2.2-5] (0.2.5-1+deb8u3 Debian-Security:8/oldoldstable [armhf]) []
+Inst locales [2.13-38] (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [all]) []
+Inst locales-all [2.13-38] (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf]) []
+Inst libc6 [2.13-38] (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf]) []
+Conf libc6 (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf]) []
+Inst libc-bin [2.13-38] (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf])
+Conf libc-bin (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf])
+Remv gcc-4.7-base [4.7.2-5] [libstdc++6:armhf libgcc1:armhf ]
+Inst gcc-4.9-base (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf]) [libstdc++6:armhf libgcc1:armhf ]
+Conf gcc-4.9-base (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf]) [libstdc++6:armhf libgcc1:armhf ]
+Inst libstdc++6 [4.7.2-5] (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf]) [libgcc1:armhf ]
+Conf libstdc++6 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf]) [libgcc1:armhf ]
+Inst libgcc1 [1:4.7.2-5] (1:4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Conf libgcc1 (1:4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Inst libasan1 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Inst libatomic1 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Inst libgmp10 (2:6.0.0+dfsg-6 Debian:8.11/oldstable [armhf])
+Inst libisl10 (0.12.2-2 Debian:8.11/oldstable [armhf])
+Inst libcloog-isl4 (0.18.2-1+b2 Debian:8.11/oldstable [armhf])
+Inst libgomp1 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Inst libmpfr4 (3.1.2-2 Debian:8.11/oldstable [armhf])
+Inst libubsan0 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Inst libmpc3 (1.0.2-1 Debian:8.11/oldstable [armhf])
+Inst binutils (2.25-5+deb8u1 Debian:8.11/oldstable [armhf])
+Inst cpp-4.9 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Inst cpp (4:4.9.2-2 Debian:8.11/oldstable [armhf])
+Inst libgcc-4.9-dev (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Inst gcc-4.9 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Inst gcc (4:4.9.2-2 Debian:8.11/oldstable [armhf])
+Inst libc-dev-bin (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf])
+Inst linux-libc-dev (3.16.84-1 Debian-Security:8/oldoldstable [armhf])
+Inst libc6-dev (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf])
+Inst linux-source-3.16 (3.16.84-1 Debian-Security:8/oldoldstable [all])
+Inst linux-source (3.16+63+deb8u7 Debian-Security:8/oldoldstable [all])
+Inst make (4.0-8.1 Debian:8.11/oldstable [armhf])
+Inst manpages-dev (3.74-1 Debian:8.11/oldstable [all])
+Conf libudev1 (215-17+deb8u13 Debian-Security:8/oldoldstable [armhf])
+Conf dmsetup (2:1.02.90-2.2+deb8u1 Debian:8.11/oldstable [armhf])
+Conf libdevmapper1.02.1 (2:1.02.90-2.2+deb8u1 Debian:8.11/oldstable [armhf])
+Conf libkeyutils1 (1.5.9-5+b1 Debian:8.11/oldstable [armhf])
+Conf libkrb5support0 (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf])
+Conf libk5crypto3 (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf])
+Conf libkrb5-3 (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf])
+Conf libgssapi-krb5-2 (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf])
+Conf libtirpc1 (0.2.5-1+deb8u3 Debian-Security:8/oldoldstable [armhf])
+Conf nfs-common (1:1.2.8-9+deb8u1 Debian-Security:8/oldoldstable [armhf])
+Conf locales (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [all])
+Conf locales-all (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf])
+Conf libasan1 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Conf libatomic1 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Conf libgmp10 (2:6.0.0+dfsg-6 Debian:8.11/oldstable [armhf])
+Conf libisl10 (0.12.2-2 Debian:8.11/oldstable [armhf])
+Conf libcloog-isl4 (0.18.2-1+b2 Debian:8.11/oldstable [armhf])
+Conf libgomp1 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Conf libmpfr4 (3.1.2-2 Debian:8.11/oldstable [armhf])
+Conf libubsan0 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Conf libmpc3 (1.0.2-1 Debian:8.11/oldstable [armhf])
+Conf binutils (2.25-5+deb8u1 Debian:8.11/oldstable [armhf])
+Conf cpp-4.9 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Conf cpp (4:4.9.2-2 Debian:8.11/oldstable [armhf])
+Conf libgcc-4.9-dev (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Conf gcc-4.9 (4.9.2-10+deb8u2 Debian-Security:8/oldoldstable [armhf])
+Conf gcc (4:4.9.2-2 Debian:8.11/oldstable [armhf])
+Conf libc-dev-bin (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf])
+Conf linux-libc-dev (3.16.84-1 Debian-Security:8/oldoldstable [armhf])
+Conf libc6-dev (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf])
+Conf linux-source-3.16 (3.16.84-1 Debian-Security:8/oldoldstable [all])
+Conf linux-source (3.16+63+deb8u7 Debian-Security:8/oldoldstable [all])
+Conf make (4.0-8.1 Debian:8.11/oldstable [armhf])
+Conf manpages-dev (3.74-1 Debian:8.11/oldstable [all])

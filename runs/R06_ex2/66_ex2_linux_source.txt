@@ -1,0 +1,7 @@
+Get:1 Downloading linux-source-3.16 3.16.84-1 [84.0 MB]
+Fetched 84.0 MB in 1min 14s (1,133 kB/s)
+-rw-r--r-- 1 root root 83968596 Jun  9  2020 /root/linux-source-3.16_3.16.84-1_all.deb
+
+/usr/src:
+total 80220
+-rw-r--r-- 1 root root 82143940 Jun  9  2020 linux-source-3.16.tar.xz

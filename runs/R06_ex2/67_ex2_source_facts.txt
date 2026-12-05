@@ -1,0 +1,34 @@
+VERSION = 3
+PATCHLEVEL = 16
+SUBLEVEL = 84
+EXTRAVERSION =
+89:deb-pkg: FORCE
+90-	$(MAKE) KBUILD_SRC=
+91-	$(call cmd,builddeb)
+92-
+93-clean-dirs += $(objtree)/debian/
+29:typedef _Bool			bool;
+scripts/dtc/dtc-lexer.lex.c_shipped:640:YYLTYPE yylloc;
+scripts/dtc/dtc-parser.tab.c_shipped:73:YYLTYPE yylloc;
+22:#define __NR_syscalls  (388)
+		CALL(sys_kcmp)
+		CALL(sys_finit_module)
+/* 380 */	CALL(sys_sched_setattr)
+		CALL(sys_sched_getattr)
+		CALL(sys_renameat2)
+		CALL(sys_ni_syscall)		/* seccomp */
+		CALL(sys_ni_syscall)		/* getrandom */
+/* 385 */	CALL(sys_memfd_create)
+#ifndef syscalls_counted
+.equ syscalls_padding, ((NR_syscalls + 3) & ~3) - NR_syscalls
+#define syscalls_counted
+#endif
+.rept syscalls_padding
+		CALL(sys_ni_syscall)
+.endr
+407:#define __NR_kcmp			(__NR_SYSCALL_BASE+378)
+408:#define __NR_finit_module		(__NR_SYSCALL_BASE+379)
+409:#define __NR_sched_setattr		(__NR_SYSCALL_BASE+380)
+410:#define __NR_sched_getattr		(__NR_SYSCALL_BASE+381)
+411:#define __NR_renameat2			(__NR_SYSCALL_BASE+382)
+412:#define __NR_memfd_create		(__NR_SYSCALL_BASE+385)

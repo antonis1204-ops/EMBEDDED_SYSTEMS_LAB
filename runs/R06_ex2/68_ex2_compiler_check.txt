@@ -1,0 +1,9 @@
+== /home/antonis_alifragkis/x-tools/arm-cortexa9_neon-linux-gnueabihf/bin/arm-cortexa9_neon-linux-gnueabihf-
+arm-cortexa9_neon-linux-gnueabihf-gcc (crosstool-NG 1.29.0.42_f1a846a) 16.2.0
+#define __STDC_VERSION__ 202311L
+<stdin>:1:15: error: ‘bool’ cannot be defined via ‘typedef’
+<stdin>:1:15: note: ‘bool’ is a keyword with ‘-std=c23’ onwards
+<stdin>:1:1: warning: useless type name in empty declaration
+== /home/antonis_alifragkis/linaro/gcc-linaro-arm-linux-gnueabihf-4.8-2014.04_linux/bin/arm-linux-gnueabihf-
+arm-linux-gnueabihf-gcc (crosstool-NG linaro-1.13.1-4.8-2014.04 - Linaro GCC 4.8-2014.04) 4.8.3 20140401 (prerelease)
+OK: typedef _Bool bool
