@@ -1,0 +1,5 @@
+== div_a9.out
+   10360:	eb000009 	bl	1038c <__divsi3>
+== div_a15.out
+   10364:	e713f312 	sdiv	r3, r2, r3
+true_x86.out: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=ea23a64e77cde743fdd579039ee9c4704d4f8398, for GNU/Linux 3.2.0, stripped

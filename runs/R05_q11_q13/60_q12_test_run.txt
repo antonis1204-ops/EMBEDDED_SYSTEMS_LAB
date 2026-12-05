@@ -1,0 +1,9 @@
+== ./div_a9.out
+100 / 1 = 100
+exit=0
+== ./div_a15.out
+bash: line 1:  2334 Illegal instruction     $p
+exit=132
+== ./true_x86.out
+bash: ./true_x86.out: cannot execute binary file
+exit=126

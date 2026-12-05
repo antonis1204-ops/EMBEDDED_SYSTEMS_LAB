@@ -1,0 +1,47 @@
+       -mfloat-abi=name
+           Specifies which floating-point ABI to use.  Permissible values are: soft, softfp and hard.
+
+           Specifying soft causes GCC to generate output containing  library  calls  for  floating-point  operations.
+           softfp  allows the generation of code using hardware floating-point instructions, but still uses the soft-
+           float calling conventions.  hard allows generation of floating-point instructions  and  uses  FPU-specific
+           calling conventions.
+
+           The  default  depends  on the specific target configuration.  Note that the hard-float and soft-float ABIs
+           are not link-compatible; you must compile your  entire  program  with  the  same  ABI,  and  link  with  a
+           compatible set of libraries.
+
+       -mgeneral-regs-only
+           Generate  code  which  uses only the general-purpose registers.  This will prevent the compiler from using
+           floating-point and Advanced SIMD registers but will not impose any restrictions on the assembler.
+
+       -mlittle-endian
+           Generate code for a processor running in little-endian  mode.   This  is  the  default  for  all  standard
+           configurations.
+
+       -mbig-endian
+           Generate  code  for  a  processor running in big-endian mode; the default is to compile code for a little-
+           endian processor.
+--
+       -mfloat-abi=name
+           Specifies which floating-point ABI to use.  Permissible values are: soft, softfp and hard.
+
+           Specifying soft causes GCC to generate output containing  library  calls  for  floating-point  operations.
+           softfp  allows the generation of code using hardware floating-point instructions, but still uses the soft-
+           float calling conventions.  hard allows generation of floating-point instructions  and  uses  FPU-specific
+           calling conventions.
+
+           The  default  depends  on the specific target configuration.  Note that the hard-float and soft-float ABIs
+           are not link-compatible; you must compile your  entire  program  with  the  same  ABI,  and  link  with  a
+           compatible set of libraries.
+
+       -mhard-float
+       -msoft-float
+           Select hardware or software floating-point implementations.  The default is soft float.
+
+       -mdouble-float
+       -mno-double-float
+           When  -mhard-float  is  in  effect, enable generation of double-precision float instructions.  This is the
+           default except when compiling for CK803.
+
+       -mfdivdu
+       -mno-fdivdu

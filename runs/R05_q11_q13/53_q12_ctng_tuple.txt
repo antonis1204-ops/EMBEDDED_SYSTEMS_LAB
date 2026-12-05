@@ -1,0 +1,31 @@
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in:90:config ARCH_ARM_TUPLE_USE_EABIHF
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-91-    bool
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-92-    prompt "append 'hf' to the tuple (EXPERIMENTAL)"
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-93-    depends on ARCH_FLOAT_HW
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-94-    depends on ARCH_ARM_EABI    # Until we only support that...
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-95-    default y
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-96-    help
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-97-      Is you say 'y' here, then the tuple for the toolchain will end
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-98-      up with *eabihf, instead of the usual *eabi.
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-99-
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-100-      *eabihf is used to denote that the toolchain *is* using the
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-101-      hard-float ABI, while *eabi is just an indication of using the
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-102-      soft-float ABI.
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-103-
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/arch/arm.in-104-      Ie. all one can say is:  *eabihf ⊢ hard-float ABI
+--
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in:121:config TARGET_VENDOR
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-122-    string
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-123-    prompt "Tuple's vendor string"
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-124-    depends on !OMIT_TARGET_VENDOR
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-125-    default "unknown"
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-126-    help
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-127-      Vendor part of the target tuple.
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-128-      
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-129-      A tuple is of the form arch-vendor-kernel-system.
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-130-      You can set the second part, vendor, to whatever you see fit.
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-131-      Use a single word, or use underscores "_" to separate words.
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-132-      Use neither dash nor space, as it breaks things.
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-133-      
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-134-      Keep the default (unknown) if you don't know better.
+/home/antonis_alifragkis/crosstool/share/crosstool-ng/config/toolchain.in-135-
