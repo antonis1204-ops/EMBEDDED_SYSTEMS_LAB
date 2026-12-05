@@ -1,0 +1,8 @@
+  -march=                     		armv7-a+mp+sec+simd
+  -mcpu=                      		cortex-a9
+  -mfloat-abi=                		hard
+  -mfpu=                      		neon
+  -mhard-float                		-mfloat-abi=hard
+  -msoft-float                		-mfloat-abi=soft
+  Known ARM FPUs (for use with the -mfpu= option):
+  Known floating-point ABIs (for use with the -mfloat-abi= option):
