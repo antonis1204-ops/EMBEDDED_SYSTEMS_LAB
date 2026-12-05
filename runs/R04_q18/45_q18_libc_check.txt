@@ -1,0 +1,5 @@
+arm-cortexa9_neon-linux-gnueabihf-gcc (crosstool-NG 1.29.0.42_f1a846a) 16.2.0
+/home/antonis_alifragkis/x-tools-mlab/arm-cortexa9_neon-linux-gnueabihf/arm-cortexa9_neon-linux-gnueabihf/sysroot/lib/libc.so.6
+    49: 000ef81c     8 FUNC    GLOBAL DEFAULT   11 mlab_foo@@GLIBC_2.4
+/home/antonis_alifragkis/x-tools-mlab/arm-cortexa9_neon-linux-gnueabihf/arm-cortexa9_neon-linux-gnueabihf/sysroot/usr/lib/libc.a
+/home/antonis_alifragkis/x-tools-mlab/arm-cortexa9_neon-linux-gnueabihf/arm-cortexa9_neon-linux-gnueabihf/sysroot/usr/lib/libc.a:mlab_foo.o:00000000 T mlab_foo

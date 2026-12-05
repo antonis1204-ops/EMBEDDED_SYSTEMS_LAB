@@ -1,0 +1,9 @@
+198:config GLIBC_VERY_NEW
+199-    bool "newer than anything below"
+200-    depends on EXPERIMENTAL
+201-    depends on GLIBC_SRC_DEVEL || GLIBC_SRC_CUSTOM
+202-    select GLIBC_2_44_or_later
+203-    select GLIBC_later_than_2_44
+204-    depends on !GLIBC_REQUIRE_2_44_or_older
+205-    depends on !GLIBC_REQUIRE_older_than_2_44
+206-    select GLIBC_2_43_or_later
