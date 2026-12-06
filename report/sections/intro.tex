@@ -1,0 +1,8 @@
+% ================================================================== ΕΙΣΑΓΩΓΗ
+\section*{Εισαγωγή}
+\addcontentsline{toc}{section}{Εισαγωγή}
+
+Η άσκηση έγινε με host το Ubuntu 24.04 στο WSL2 και με target ένα εικονικό μηχάνημα ARM στο QEMU, την πλακέτα vexpress-a9 με
+το Debian wheezy armhf της εκφώνησης και τον πυρήνα \code{3.2.0-4-vexpress}. Χρησιμοποιήσαμε δύο cross compilers. Ο πρώτος
+είναι αυτός που χτίσαμε με το crosstool-ng από το sample \code{arm-cortexa9\_neon-linux-gnueabihf}, με gcc 16.2.0 και glibc
+2.44. Ο δεύτερος είναι ο έτοιμος compiler της Linaro, με gcc 4.8.3 και glibc 2.19.
