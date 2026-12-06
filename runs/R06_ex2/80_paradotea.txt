@@ -1,0 +1,6 @@
+total 2460
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis    7931 Dec  6 17:17 Makefile
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   11098 Dec  6 17:17 calls.S
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis     166 Dec  6 17:17 greeting.c
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis     307 Dec  6 17:17 greeting_test.c
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis 2489392 Dec  6 17:17 vmlinuz-3.16.84

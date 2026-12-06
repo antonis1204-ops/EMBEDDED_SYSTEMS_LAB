@@ -1,0 +1,42 @@
+Linux debian-armhf 3.16.84 #2 SMP Sun Dec 6 14:52:46 EET 2026 armv7l GNU/Linux
+Module                  Size  Used by
+nfsd                  233889  2 
+auth_rpcgss            43803  1 nfsd
+oid_registry            1999  1 auth_rpcgss
+nfs_acl                 2229  1 nfsd
+nfs                   155442  0 
+lockd                  58486  2 nfs,nfsd
+fscache                49439  1 nfs
+sunrpc                186866  6 nfs,nfsd,auth_rpcgss,lockd,nfs_acl
+ipv6                  311137  26 
+ext2                   55933  1 
+loop                   14737  0 
+snd_aaci                8148  0 
+snd_ac97_codec         92208  1 snd_aaci
+pata_platform           2467  0 
+cfi_cmdset_0001        32323  2 
+libata                139308  1 pata_platform
+ac97_bus                 899  1 snd_ac97_codec
+cfi_probe               4098  0 
+cfi_util                7856  2 cfi_probe,cfi_cmdset_0001
+snd_pcm                67293  2 snd_ac97_codec,snd_aaci
+scsi_mod              158891  1 libata
+gen_probe               1959  1 cfi_probe
+i2c_versatile           2104  0 
+physmap                 2271  0 
+i2c_algo_bit            5048  1 i2c_versatile
+snd_timer              16968  1 snd_pcm
+smsc                    2326  0 
+i2c_core               30318  2 i2c_algo_bit,i2c_versatile
+chipreg                 1469  2 cfi_probe,physmap
+snd                    44640  4 snd_ac97_codec,snd_timer,snd_pcm,snd_aaci
+smsc911x               22557  0 
+libphy                 21187  2 smsc,smsc911x
+mtd                    34749  3 cfi_cmdset_0001,physmap
+soundcore               4605  1 snd
+psmouse                75038  0 
+evdev                   8972  0 
+ext4                  459408  1 
+crc16                   1121  1 ext4
+mbcache                 7622  2 ext2,ext4
+jbd2                   81864  1 ext4

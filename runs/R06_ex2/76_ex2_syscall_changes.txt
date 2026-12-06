@@ -1,0 +1,25 @@
+--- ../orig/calls.S	2026-12-06 17:01:17.842250433 +0200
++++ arch/arm/kernel/calls.S	2026-12-06 17:01:41.906778090 +0200
+@@ -395,6 +395,7 @@
+ 		CALL(sys_ni_syscall)		/* seccomp */
+ 		CALL(sys_ni_syscall)		/* getrandom */
+ /* 385 */	CALL(sys_memfd_create)
++		CALL(sys_greeting)
+ #ifndef syscalls_counted
+ .equ syscalls_padding, ((NR_syscalls + 3) & ~3) - NR_syscalls
+ #define syscalls_counted
+--- ../orig/Makefile	2026-12-06 17:01:17.842303897 +0200
++++ kernel/Makefile	2026-12-06 17:01:37.764143271 +0200
+@@ -221,3 +221,4 @@
+ 	@echo >>x509.genkey "subjectKeyIdentifier=hash"
+ 	@echo >>x509.genkey "authorityKeyIdentifier=keyid"
+ endif
++obj-y += greeting.o
+#include <linux/kernel.h>
+#include <linux/syscalls.h>
+
+SYSCALL_DEFINE0(greeting)
+{
+    printk(KERN_INFO "Greeting from kernel and team no %d\n", 20);
+    return 0;
+}

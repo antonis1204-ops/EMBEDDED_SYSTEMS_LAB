@@ -1,0 +1,36 @@
+(Reading database ... 43838 files and directories currently installed.)
+Preparing to replace linux-image-3.16.84 3.16.84-2 (using linux-image-3.16.84_3.16.84-3_armhf.deb) ...
+Unpacking replacement linux-image-3.16.84 ...
+Setting up linux-image-3.16.84 (3.16.84-3) ...
+update-initramfs: Generating /boot/initrd.img-3.16.84
+total 11177
+-rw-r--r-- 1 root root   94328 Dec  6 15:06 config-3.16.84
+-rw-r--r-- 1 root root   79169 Sep 20  2013 config-3.2.0-4-vexpress
+lrwxrwxrwx 1 root root      27 Dec 16  2013 initrd.img -> initrd.img-3.2.0-4-vexpress
+-rw-r--r-- 1 root root 2169296 Dec  6 15:09 initrd.img-3.16.84
+-rw-r--r-- 1 root root 1974185 Dec 16  2013 initrd.img-3.2.0-4-vexpress
+drwxr-xr-x 2 root root   12288 Dec 16  2013 lost+found
+-rw-r--r-- 1 root root 1403040 Dec  6 15:06 System.map-3.16.84
+-rw-r--r-- 1 root root 1126250 Sep 20  2013 System.map-3.2.0-4-vexpress
+lrwxrwxrwx 1 root root      24 Dec 16  2013 vmlinuz -> vmlinuz-3.2.0-4-vexpress
+-rwxr-xr-x 1 root root 2489392 Dec  6 15:06 vmlinuz-3.16.84
+-rw-r--r-- 1 root root 2037032 Sep 20  2013 vmlinuz-3.2.0-4-vexpress
+/home/antonis_alifragkis/qemu_armhf:
+total 1063124
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   1403040 Dec  6 17:10 System.map-3.16.84
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis     94328 Dec  6 17:10 config-3.16.84
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis 838270976 Dec  6 17:10 debian_wheezy_armhf_standard.qcow2
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis 239927296 Dec  4 18:03 debian_wheezy_armhf_standard.qcow2.orig
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   2169296 Dec  6 17:10 initrd.img-3.16.84
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   2279401 Dec 17  2013 initrd.img-3.2.0-4-vexpress
+drwxr-xr-x 2 antonis_alifragkis antonis_alifragkis      4096 Dec  6 17:08 k2
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis       558 Dec  5 19:02 sources.list
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis   2489392 Dec  6 17:10 vmlinuz-3.16.84
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   2037032 Sep 20  2013 vmlinuz-3.2.0-4-vexpress
+
+/home/antonis_alifragkis/qemu_armhf/k2:
+total 6020
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis 1403016 Dec  6 17:08 System.map-3.16.84
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   94328 Dec  6 17:08 config-3.16.84
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis 2169307 Dec  6 17:08 initrd.img-3.16.84
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis 2489088 Dec  6 17:08 vmlinuz-3.16.84

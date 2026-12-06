@@ -1,0 +1,6 @@
+Linux debian-armhf 3.16.84 #3 SMP Sun Dec 6 17:06:21 EET 2026 armv7l GNU/Linux
+System call 386 returned 0
+exit=0
+[   50.911152] IPv6: ADDRCONF(NETDEV_CHANGE): eth0: link becomes ready
+[   50.990243] Installing knfsd (copyright (C) 1996 okir@monad.swb.de).
+[  107.304506] Greeting from kernel and team no 20

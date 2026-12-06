@@ -1,0 +1,156 @@
+total 19716
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis  6740850 Dec  6 14:53 linux-headers-3.16.84_3.16.84-2_armhf.deb
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis 12672384 Dec  6 14:53 linux-image-3.16.84_3.16.84-2_armhf.deb
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   770822 Dec  6 14:53 linux-libc-dev_3.16.84-2_armhf.deb
+2
+/* This file is auto generated, version 2 */
+/* SMP */
+#define UTS_MACHINE "arm"
+#define UTS_VERSION "#2 SMP Sun Dec 6 14:52:46 EET 2026"
+#define LINUX_COMPILE_BY "antonis_alifragkis"
+#define LINUX_COMPILE_HOST "MainPC"
+#define LINUX_COMPILER "gcc version 4.8.3 20140401 (prerelease) (crosstool-NG linaro-1.13.1-4.8-2014.04 - Linaro GCC 4.8-2014.04) "
+Debian 'dpkg-deb' package archive backend version 1.22.6 (amd64).
+drwxr-xr-x root/root         0 2026-12-06 14:53 ./
+drwxr-xr-x root/root         0 2026-12-06 14:53 ./boot/
+-rw-r--r-- root/root   1403016 2026-12-06 14:53 ./boot/System.map-3.16.84
+-rw-r--r-- root/root     94328 2026-12-06 14:53 ./boot/config-3.16.84
+-rwxr-xr-x root/root   2489088 2026-12-06 14:53 ./boot/vmlinuz-3.16.84
+dpkg-deb: error: tar subprocess was killed by signal (Broken pipe)
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/mmcblk0p2   24G 1021M   22G   5% /
+/dev/mmcblk0p1  228M  5.1M  211M   3% /boot
+Debian `dpkg' package management program version 1.16.12 (armhf).
+dpkg-deb: error: archive 'linux-headers-3.16.84_3.16.84-2_armhf.deb' contains not understood data member control.tar.zst, giving up
+dpkg: error processing linux-headers-3.16.84_3.16.84-2_armhf.deb (--install):
+ subprocess dpkg-deb --control returned error exit status 2
+dpkg-deb: error: archive 'linux-image-3.16.84_3.16.84-2_armhf.deb' contains not understood data member control.tar.zst, giving up
+dpkg: error processing linux-image-3.16.84_3.16.84-2_armhf.deb (--install):
+ subprocess dpkg-deb --control returned error exit status 2
+dpkg-deb: error: archive 'linux-libc-dev_3.16.84-2_armhf.deb' contains not understood data member control.tar.zst, giving up
+dpkg: error processing linux-libc-dev_3.16.84-2_armhf.deb (--install):
+ subprocess dpkg-deb --control returned error exit status 2
+Errors were encountered while processing:
+ linux-headers-3.16.84_3.16.84-2_armhf.deb
+ linux-image-3.16.84_3.16.84-2_armhf.deb
+ linux-libc-dev_3.16.84-2_armhf.deb
+total 5133
+-rw-r--r-- 1 root root   79169 Sep 20  2013 config-3.2.0-4-vexpress
+lrwxrwxrwx 1 root root      27 Dec 16  2013 initrd.img -> initrd.img-3.2.0-4-vexpress
+-rw-r--r-- 1 root root 1974185 Dec 16  2013 initrd.img-3.2.0-4-vexpress
+drwxr-xr-x 2 root root   12288 Dec 16  2013 lost+found
+-rw-r--r-- 1 root root 1126250 Sep 20  2013 System.map-3.2.0-4-vexpress
+lrwxrwxrwx 1 root root      24 Dec 16  2013 vmlinuz -> vmlinuz-3.2.0-4-vexpress
+-rw-r--r-- 1 root root 2037032 Sep 20  2013 vmlinuz-3.2.0-4-vexpress
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following package was automatically installed and is no longer required:
+  libgssglue1
+Use 'apt-get autoremove' to remove it.
+The following extra packages will be installed:
+  dmsetup install-info libc-bin libc6 libdevmapper1.02.1 libgssapi-krb5-2
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libpipeline1 libselinux1
+  libtirpc1 libudev1 locales locales-all man-db nfs-common
+Suggested packages:
+  glibc-doc krb5-doc krb5-user groff open-iscsi watchdog
+The following NEW packages will be installed:
+  libudev1
+The following packages will be upgraded:
+  dmsetup dpkg install-info libc-bin libc6 libdevmapper1.02.1 libgssapi-krb5-2
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libpipeline1 libselinux1
+  libtirpc1 locales locales-all man-db nfs-common
+18 upgraded, 1 newly installed, 0 to remove and 226 not upgraded.
+Inst libudev1 (215-17+deb8u13 Debian-Security:8/oldoldstable [armhf]) []
+Inst dmsetup [2:1.02.74-8] (2:1.02.90-2.2+deb8u1 Debian:8.11/oldstable [armhf]) []
+Inst libdevmapper1.02.1 [2:1.02.74-8] (2:1.02.90-2.2+deb8u1 Debian:8.11/oldstable [armhf]) []
+Inst libkeyutils1 [1.5.5-3] (1.5.9-5+b1 Debian:8.11/oldstable [armhf]) []
+Inst libk5crypto3 [1.10.1+dfsg-5+deb7u1] (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf]) []
+Inst libgssapi-krb5-2 [1.10.1+dfsg-5+deb7u1] (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf]) []
+Inst libkrb5-3 [1.10.1+dfsg-5+deb7u1] (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf]) []
+Inst libkrb5support0 [1.10.1+dfsg-5+deb7u1] (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf]) []
+Inst nfs-common [1:1.2.6-4] (1:1.2.8-9+deb8u1 Debian-Security:8/oldoldstable [armhf]) []
+Inst libtirpc1 [0.2.2-5] (0.2.5-1+deb8u3 Debian-Security:8/oldoldstable [armhf]) []
+Inst locales-all [2.13-38] (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf]) []
+Inst locales [2.13-38] (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [all]) []
+Inst libc6 [2.13-38] (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf]) []
+Conf libc6 (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf]) []
+Inst libc-bin [2.13-38] (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf])
+Conf libc-bin (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf])
+Inst libselinux1 [2.1.9-5] (2.3-2 Debian:8.11/oldstable [armhf])
+Conf libselinux1 (2.3-2 Debian:8.11/oldstable [armhf])
+Inst install-info [4.13a.dfsg.1-10] (5.2.0.dfsg.1-6 Debian:8.11/oldstable [armhf])
+Conf install-info (5.2.0.dfsg.1-6 Debian:8.11/oldstable [armhf])
+Inst libpipeline1 [1.2.1-1] (1.4.0-1 Debian:8.11/oldstable [armhf])
+Inst man-db [2.6.2-1] (2.7.0.2-5 Debian:8.11/oldstable [armhf])
+Inst dpkg [1.16.12] (1.17.27 Debian:8.11/oldstable [armhf])
+Conf dpkg (1.17.27 Debian:8.11/oldstable [armhf])
+Conf libudev1 (215-17+deb8u13 Debian-Security:8/oldoldstable [armhf])
+Conf dmsetup (2:1.02.90-2.2+deb8u1 Debian:8.11/oldstable [armhf])
+Conf libdevmapper1.02.1 (2:1.02.90-2.2+deb8u1 Debian:8.11/oldstable [armhf])
+Conf libkeyutils1 (1.5.9-5+b1 Debian:8.11/oldstable [armhf])
+Conf libkrb5support0 (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf])
+Conf libk5crypto3 (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf])
+Conf libkrb5-3 (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf])
+Conf libgssapi-krb5-2 (1.12.1+dfsg-19+deb8u5 Debian-Security:8/oldoldstable [armhf])
+Conf libtirpc1 (0.2.5-1+deb8u3 Debian-Security:8/oldoldstable [armhf])
+Conf nfs-common (1:1.2.8-9+deb8u1 Debian-Security:8/oldoldstable [armhf])
+Conf locales-all (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [armhf])
+Conf locales (2.19-18+deb8u10 Debian:8.11/oldstable, Debian-Security:8/oldoldstable [all])
+Conf libpipeline1 (1.4.0-1 Debian:8.11/oldstable [armhf])
+Conf man-db (2.7.0.2-5 Debian:8.11/oldstable [armhf])
+dpkg-deb: building package 'linux-headers-3.16.84' in '../debs1gz/linux-headers-3.16.84_3.16.84-2_armhf.deb'.
+dpkg-deb: building package 'linux-image-3.16.84' in '../debs1gz/linux-image-3.16.84_3.16.84-2_armhf.deb'.
+dpkg-deb: building package 'linux-libc-dev' in '../debs1gz/linux-libc-dev_3.16.84-2_armhf.deb'.
+total 25164
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis  9049208 Dec  6 16:42 linux-headers-3.16.84_3.16.84-2_armhf.deb
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis 15751838 Dec  6 16:42 linux-image-3.16.84_3.16.84-2_armhf.deb
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   957500 Dec  6 16:42 linux-libc-dev_3.16.84-2_armhf.deb
+drwxr-xr-x 5 antonis_alifragkis antonis_alifragkis     4096 Dec  6 16:42 tmp
+debian-binary
+control.tar.gz
+data.tar.gz
+debian-binary
+control.tar.gz
+data.tar.gz
+debian-binary
+control.tar.gz
+data.tar.gz
+drwxr-xr-x root/root         0 2026-12-06 16:42 ./
+drwxr-xr-x root/root         0 2026-12-06 14:53 ./boot/
+-rw-r--r-- root/root   1403016 2026-12-06 14:53 ./boot/System.map-3.16.84
+-rw-r--r-- root/root     94328 2026-12-06 14:53 ./boot/config-3.16.84
+-rwxr-xr-x root/root   2489088 2026-12-06 14:53 ./boot/vmlinuz-3.16.84
+Selecting previously unselected package linux-headers-3.16.84.
+(Reading database ... 28427 files and directories currently installed.)
+Unpacking linux-headers-3.16.84 (from linux-headers-3.16.84_3.16.84-2_armhf.deb) ...
+Selecting previously unselected package linux-image-3.16.84.
+Unpacking linux-image-3.16.84 (from linux-image-3.16.84_3.16.84-2_armhf.deb) ...
+Selecting previously unselected package linux-libc-dev.
+Unpacking linux-libc-dev (from linux-libc-dev_3.16.84-2_armhf.deb) ...
+Setting up linux-headers-3.16.84 (3.16.84-2) ...
+Setting up linux-image-3.16.84 (3.16.84-2) ...
+update-initramfs: Generating /boot/initrd.img-3.16.84
+Setting up linux-libc-dev (3.16.84-2) ...
+total 11176
+-rw-r--r-- 1 root root   94328 Dec  6 12:53 config-3.16.84
+-rw-r--r-- 1 root root   79169 Sep 20  2013 config-3.2.0-4-vexpress
+lrwxrwxrwx 1 root root      27 Dec 16  2013 initrd.img -> initrd.img-3.2.0-4-vexpress
+-rw-r--r-- 1 root root 2169307 Dec  6 14:46 initrd.img-3.16.84
+-rw-r--r-- 1 root root 1974185 Dec 16  2013 initrd.img-3.2.0-4-vexpress
+drwxr-xr-x 2 root root   12288 Dec 16  2013 lost+found
+-rw-r--r-- 1 root root 1403016 Dec  6 12:53 System.map-3.16.84
+-rw-r--r-- 1 root root 1126250 Sep 20  2013 System.map-3.2.0-4-vexpress
+lrwxrwxrwx 1 root root      24 Dec 16  2013 vmlinuz -> vmlinuz-3.2.0-4-vexpress
+-rwxr-xr-x 1 root root 2489088 Dec  6 12:53 vmlinuz-3.16.84
+-rw-r--r-- 1 root root 2037032 Sep 20  2013 vmlinuz-3.2.0-4-vexpress
+total 1027088
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   1403016 Dec  6 16:47 System.map-3.16.84
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis     94328 Dec  6 16:47 config-3.16.84
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis 801374208 Dec  6 16:47 debian_wheezy_armhf_standard.qcow2
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis 239927296 Dec  4 18:03 debian_wheezy_armhf_standard.qcow2.orig
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   2169307 Dec  6 16:47 initrd.img-3.16.84
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   2279401 Dec 17  2013 initrd.img-3.2.0-4-vexpress
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis       558 Dec  5 19:02 sources.list
+-rwxr-xr-x 1 antonis_alifragkis antonis_alifragkis   2489088 Dec  6 16:47 vmlinuz-3.16.84
+-rw-r--r-- 1 antonis_alifragkis antonis_alifragkis   2037032 Sep 20  2013 vmlinuz-3.2.0-4-vexpress

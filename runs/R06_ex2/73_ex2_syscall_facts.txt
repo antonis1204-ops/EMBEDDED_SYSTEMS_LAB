@@ -1,0 +1,12 @@
+./mm/shmem.c:2840:SYSCALL_DEFINE2(memfd_create,
+5:obj-y     = fork.o exec_domain.o panic.o \
+24:obj-y += sched/
+25:obj-y += locking/
+98:	.equ NR_syscalls,0
+99:#define CALL(x) .equ NR_syscalls,NR_syscalls+1
+103: * Ensure that the system call table is equal to __NR_syscalls,
+106:.ifne NR_syscalls - __NR_syscalls
+107:.error "__NR_syscalls is not equal to the size of the syscall table"
+434:	cmp	scno, #NR_syscalls		@ check upper syscall limit
+473:	cmp	scno, #NR_syscalls		@ check upper syscall limit
+521:		cmpne	scno, #NR_syscalls	@ check range
