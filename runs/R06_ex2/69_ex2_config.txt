@@ -26,3 +26,9 @@ scripts/kconfig/conf --olddefconfig Kconfig
 #
 # configuration written to .config
 #
+patching file scripts/package/builddeb
+patch unexpectedly ends in middle of line
+Reversed (or previously applied) patch detected!  Assume -R? [n] 
+Apply anyway? [n] 
+Skipping patch.
+1 out of 1 hunk ignored -- saving rejects to file scripts/package/builddeb.rej
