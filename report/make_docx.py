@@ -264,6 +264,17 @@ doc = re.sub(r'(<m:endChr [^>]*/>)(<m:sepChr [^>]*/>)', r'\2\1', doc)
 doc = re.sub(r'(<w:tblLook [^>]*/>)(<w:jc [^>]*/>)', r'\2\1', doc)
 doc = re.sub(r'<w:tbl>(?:(?!</w:tbl>).)*?<w:tblStyle w:val="Table" />.*?</w:tbl>', lambda m: table_widths(m.group(0)), doc, flags=re.S)
 
+
+def no_break(m):                                       # code keeps its flags whole: a hyphen in code does not end a line
+    run = m.group(0)
+    if 'VerbatimChar' not in run:
+        return run
+    return re.sub(r'(<w:t(?: [^>]*)?>)([^<]*)</w:t>', lambda t: '<w:t xml:space="preserve">' + t.group(2).replace(
+        '-', '</w:t><w:noBreakHyphen /><w:t xml:space="preserve">') + '</w:t>', run)
+
+
+doc = re.sub(r'<w:r>(?:(?!</w:r>).)*?</w:r>', no_break, doc, flags=re.S)
+
 headings = []                                          # (level, bookmark, runs, text) of every heading, for the contents
 
 
@@ -294,6 +305,9 @@ cover = re.sub(r' w:rsid\w*="[^"]*"', '', cover)
 cover = re.sub(r'<w:bookmark(?:Start|End) [^>]*/>', '', cover)
 one = cover.rindex('<w:t>2</w:t>', 0, cover.index('ΕΡΓΑΣΤΗΡΙΑΚΗ'))
 cover = cover[:one] + '<w:t>4</w:t>' + cover[one + len('<w:t>2</w:t>'):]
+cover = re.sub(r'<w:t(?: [^>]*)?>[^<]*</w:t>', lambda m: m.group(0).translate(str.maketrans('άέήίόύώ', 'αεηιουω')), cover)
+cover = re.sub(r'<w:smallCaps/>((?:(?!</w:r>).)*?<w:t>ο</w:t>)', r'\1', cover, flags=re.S)        # «9ο», not «9Ο»
+cover = re.sub(r'<w:lang w:val="en-US"([^>]*)/></w:rPr><w:t>A</w:t>', r'<w:lang w:val="el-GR"\1/></w:rPr><w:t>Α</w:t>', cover)
 parts = re.findall(r'<w:tbl>.*?</w:tbl>|<w:p[ >].*?</w:p>', cover, re.S)          # the table with the logo and the paragraphs
 assert not re.sub(r'<w:tbl>.*?</w:tbl>|<w:p[ >].*?</w:p>', '', cover, flags=re.S).strip()
 texts = [''.join(re.findall(r'<w:t(?: [^>]*)?>([^<]*)</w:t>', p)) for p in parts]
