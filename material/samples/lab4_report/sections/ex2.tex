@@ -1,0 +1,147 @@
+% ================================================================== ΑΣΚΗΣΗ 2
+\section{Άσκηση 2 — Νέος πυρήνας με δικό μας system call}\label{sec:ex2}
+
+% ------------------------------------------------------------------
+\subsection{Ο πυρήνας πριν και μετά την εγκατάσταση}
+
+Εκτελέσαμε την \code{uname -a} στον target πριν από την εγκατάσταση, με τον πυρήνα της εικόνας, και μετά την εκκίνηση με τον
+νέο πυρήνα. Η πρώτη γραμμή είναι η έξοδος πριν και η δεύτερη η έξοδος μετά:
+\begin{lstlisting}[numbers=none]
+Linux debian-armhf 3.2.0-4-vexpress #1 SMP Debian 3.2.51-1 armv7l GNU/Linux
+Linux debian-armhf 3.16.84 #2 SMP Sun Dec 6 14:52:46 EET 2026 armv7l GNU/Linux
+\end{lstlisting}
+
+Το όνομα του νέου μας πυρήνα είναι 3.16.84. Το όνομα του μηχανήματος (debian-armhf) και η αρχιτεκτονική (armv7l) δεν άλλαξαν,
+γιατί αλλάξαμε μόνο τον πυρήνα, ενώ ο QEMU και ο δίσκος της εικόνας έμειναν ίδιοι. Οι διαφορές είναι δύο. Η πρώτη είναι το όνομα
+του πυρήνα. Ο αρχικός πυρήνας είναι πακέτο του Debian και λέγεται \code{3.2.0-4-vexpress}, ενώ ο δικός μας λέγεται απλώς
+3.16.84, όπως και η έκδοση του κώδικα που χτίσαμε, γιατί το δοσμένο \code{kernel\_config} δεν προσθέτει τίποτα στο όνομα
+(\verb|CONFIG_LOCALVERSION=""|). Η δεύτερη είναι η περιγραφή του χτισίματος. Στη θέση του «Debian 3.2.51-1» ο νέος πυρήνας
+γράφει την ημερομηνία και την ώρα που τον χτίσαμε. Ψάξαμε στον κώδικα του πυρήνα και βρήκαμε ότι ο αριθμός μετά το \# μετρά
+πόσες φορές χτίστηκε ο πυρήνας στον φάκελο του κώδικα. Μετά το χτίσιμο με το system call ο αριθμός έγινε \#3. Άρα ο target
+ξεκίνησε από τον ίδιο δίσκο με τον πυρήνα που χτίσαμε εμείς.
+
+% ------------------------------------------------------------------
+\subsection{Νέο system call με την printk}
+
+Από τη θεωρία ξέρουμε ότι η βιβλιοθήκη της C είναι η διεπαφή ανάμεσα στον πυρήνα και στα προγράμματα, και τα kernel headers
+δίνουν τα system calls και τους αριθμούς τους. Ένα νέο system call χρειάζεται επομένως μια συνάρτηση μέσα στον πυρήνα και έναν
+αριθμό, με τον οποίο το καλούν τα προγράμματα. Ψάξαμε στον κώδικα του πυρήνα πώς ορίζονται τα system calls για το ARM και
+βρήκαμε ότι τα system calls ορίζονται με τη μακροεντολή \code{SYSCALL\_DEFINE}, όπου ο αριθμός στο τέλος του ονόματος είναι το
+πλήθος των ορισμάτων. Ο αριθμός του system call είναι η θέση του στον πίνακα \code{arch/arm/kernel/calls.S}, όπου η τελευταία
+θέση ήταν της \code{memfd\_create}, με αριθμό 385. Κάναμε τις εξής τρεις αλλαγές:
+\begin{enumerate}
+  \item Νέο αρχείο \code{kernel/greeting.c} με το system call. Η \code{SYSCALL\_DEFINE0} ορίζει το system call \code{greeting}
+        χωρίς ορίσματα, δηλαδή τη συνάρτηση \code{sys\_greeting} του πυρήνα. Η \code{printk} γράφει στο log του πυρήνα τη
+        φράση της εκφώνησης, και το \code{KERN\_INFO} δηλώνει ότι το μήνυμα είναι πληροφοριακό. Η εκφώνηση ζητά τη φράση μαζί με
+        το όνομα της ομάδας, και η φράση έχει το \code{\%d}, που τυπώνει έναν ακέραιο. Γι' αυτό ως όνομα της ομάδας δώσαμε τον
+        αριθμό της, το 20.
+\begin{lstlisting}[language=C, numbers=none]
+#include <linux/kernel.h>
+#include <linux/syscalls.h>
+
+SYSCALL_DEFINE0(greeting)
+{
+    printk(KERN_INFO "Greeting from kernel and team no %d\n", 20);
+    return 0;
+}
+\end{lstlisting}
+  \item Στο τέλος του \code{kernel/Makefile} προσθέσαμε τη γραμμή \code{obj-y += greeting.o}, ώστε το νέο αρχείο να
+        μεταγλωττίζεται και να μπαίνει στον πυρήνα, όπως τα άλλα αρχεία του φακέλου.
+  \item Στο \code{arch/arm/kernel/calls.S} προσθέσαμε τη γραμμή \code{CALL(sys\_greeting)} μετά τη γραμμή της
+        \code{memfd\_create}, οπότε το system call μας πήρε τον αριθμό 386. Ο πίνακας έχει στο τέλος κενές θέσεις, ώστε να έχει
+        388 θέσεις, όσες ορίζει η σταθερά \code{\_\_NR\_syscalls}, που ελέγχεται στο χτίσιμο. Η νέα γραμμή πήρε μία από τις κενές
+        θέσεις, άρα η σταθερά δεν χρειάστηκε αλλαγή.
+\end{enumerate}
+
+% ------------------------------------------------------------------
+\subsection{Πρόγραμμα που χρησιμοποιεί το system call}
+
+Το πρόγραμμα καλεί το system call με τον αριθμό του, μέσω της συνάρτησης \code{syscall} της glibc. Ψάξαμε στο εγχειρίδιό της
+(\code{man 2 syscall}) και βρήκαμε ότι καλεί το system call με τον αριθμό που της δίνουμε, και ότι σε σφάλμα επιστρέφει -1 και
+γράφει την αιτία στη μεταβλητή \code{errno}, που την τυπώνει η \code{perror}. Τον αριθμό 386 τον ορίζουμε μέσα στο πρόγραμμα,
+γιατί τα kernel headers του cross compiler δεν έχουν το νέο system call.
+\begin{lstlisting}[language=C, numbers=none]
+#include <stdio.h>
+#include <unistd.h>
+#include <sys/syscall.h>
+
+#define SYS_greeting 386
+
+int main(void)
+{
+    long ret;
+
+    ret = syscall(SYS_greeting);
+    if (ret < 0) {
+        perror("greeting");
+        return 1;
+    }
+    printf("System call %d returned %ld\n", SYS_greeting, ret);
+    return 0;
+}
+\end{lstlisting}
+
+Το μεταγλωττίσαμε με τον compiler της Linaro και τα flags \code{-Wall -static}, χωρίς προειδοποιήσεις. Με τη στατική σύνδεση το
+πρόγραμμα δεν εξαρτάται από τη libc του target (ερώτημα 7 της άσκησης 1). Στον target, με τον νέο πυρήνα, τρέξαμε την
+\code{uname -a}, το πρόγραμμα και την εντολή \code{dmesg}, που τυπώνει το log του πυρήνα. Οι κύριες γραμμές της εξόδου είναι οι
+εξής:
+\begin{lstlisting}[numbers=none]
+Linux debian-armhf 3.16.84 #3 SMP Sun Dec 6 17:06:21 EET 2026 armv7l GNU/Linux
+System call 386 returned 0
+[  107.304506] Greeting from kernel and team no 20
+\end{lstlisting}
+Το πρόγραμμα κάλεσε λοιπόν το νέο system call, και αυτό έγραψε τη φράση στο log του πυρήνα με την \code{printk}.
+
+% ------------------------------------------------------------------
+\subsection*{Παραδοτέα}
+
+Ο κώδικας της λύσης είναι στο zip, που παραδίδουμε μαζί με την αναφορά.
+
+\paragraph{I.} Τα αρχεία του πυρήνα που αλλάξαμε, δηλαδή τα \code{kernel/greeting.c}, \code{kernel/Makefile} και
+\code{arch/arm/kernel/calls.S}, είναι στο zip.
+
+\paragraph{II.} Το τελικό image του πυρήνα, το \code{vmlinuz-3.16.84}, όπως το εγκατέστησε στο \code{/boot} του target το
+πακέτο \code{linux-image}, είναι στο zip.
+
+\paragraph{III.} Το πρόγραμμα του ερωτήματος 3, το \code{greeting\_test.c}, είναι στο zip.
+
+\paragraph{IV.α. Προβλήματα στο χτίσιμο του πυρήνα.} Τα προβλήματα που αντιμετωπίσαμε ήταν τα εξής:
+\begin{enumerate}
+  \item Η εκφώνηση χτίζει τον πυρήνα με τον compiler του crosstool-ng. Πριν από το χτίσιμο δοκιμάσαμε αν ο gcc 16 του
+        compiler αυτού δέχεται τη δήλωση \code{typedef \_Bool bool}, που έχει ο πυρήνας στο \code{include/linux/types.h}. Με τις
+        προεπιλογές του ο gcc 16 ακολουθεί το πρότυπο C23 της γλώσσας, όπου το \code{bool} είναι δεσμευμένη λέξη, και απέρριψε
+        τη δήλωση. Ο compiler της Linaro τη δέχτηκε, και για να μην κινδυνέψει το χτίσιμο από αυτή τη διαφορά, χτίσαμε τον
+        πυρήνα με τον compiler της Linaro.
+  \item Η εντολή \code{apt-get install linux-source} της εκφώνησης θα αναβάθμιζε και τη libc6 του target από 2.13 σε 2.19,
+        όπως έδειξε η προσομοίωσή της με \code{apt-get -s}. Για να μην αλλάξει η βιβλιοθήκη της άσκησης 1, κατεβάσαμε μόνο το
+        πακέτο \code{linux-source-3.16} με την \code{apt-get download}.
+  \item Το χτίσιμο σταμάτησε με το σφάλμα \verb|multiple definition of `yylloc'|. Η εκφώνηση το αναφέρει για λειτουργικά
+        τύπου Arch, αλλά εμφανίστηκε και στο Ubuntu 24.04 του host. Το διορθώσαμε όπως λέει η εκφώνηση, με τη μεταβλητή
+        \code{yylloc} δηλωμένη ως \code{extern} στο αρχείο \code{scripts/dtc/dtc-lexer.lex.c\_shipped}.
+  \item Το \code{dpkg} του target απέρριψε τα πακέτα με το μήνυμα «contains not understood data member control.tar.zst». Το
+        \code{dpkg-deb} του host συμπιέζει τα μέρη των πακέτων με zstd, που το παλιό \code{dpkg} του target δεν διαβάζει, και η
+        αναβάθμιση του \code{dpkg} θα αναβάθμιζε και τη libc6. Γι' αυτό φτιάξαμε ξανά τα ίδια πακέτα με συμπίεση gzip. Στη
+        βοήθεια του \code{dpkg-deb} βρήκαμε τις επιλογές \code{-Z}, που ορίζει τη συμπίεση, και \code{--root-owner-group}, που
+        κάνει τα αρχεία του πακέτου να ανήκουν στον root, όπως στα αρχικά πακέτα.
+\end{enumerate}
+
+\paragraph{IV.β. Βήματα για τη μεταγλώττιση του πυρήνα με το system call.} Τα βήματα είναι τα εξής:
+\begin{enumerate}
+  \item Στον target κατεβάζουμε το πακέτο \code{linux-source-3.16} με την \code{apt-get download} και βγάζουμε από αυτό το
+        \code{linux-source-3.16.tar.xz} με την \code{dpkg-deb -x}. Το αντιγράφουμε στον host με την \code{scp} και το
+        αποσυμπιέζουμε με την \code{tar -xf}.
+  \item Στον φάκελο του κώδικα εφαρμόζουμε το δοσμένο \code{builddeb\_hf.patch} στο \code{scripts/package/builddeb} με την
+        εντολή \code{patch}, ώστε τα πακέτα να είναι για armhf. Κάνουμε και τη διόρθωση του \code{yylloc} και αντιγράφουμε το
+        δοσμένο \code{kernel\_config} ως \code{.config}.
+  \item Κάνουμε τις τρεις αλλαγές του ερωτήματος 2.
+  \item Χτίζουμε τον πυρήνα και τα πακέτα με την εντολή
+        \code{make ARCH=arm CROSS\_COMPILE=<φάκελος της Linaro>/bin/arm-linux-gnueabihf- -j\$(nproc) deb-pkg}.
+  \item Φτιάχνουμε ξανά τα πακέτα με συμπίεση gzip, με τις εντολές \code{dpkg-deb -R} και
+        \code{dpkg-deb --root-owner-group -Zgzip -b}.
+\end{enumerate}
+Μετά εγκαθιστούμε στον target το πακέτο \code{linux-image} με την \code{dpkg -i}, όπως στο βήμα 7 της εκφώνησης. Η εγκατάσταση
+γράφει στο \code{/boot} του target τα \code{vmlinuz-3.16.84} και \code{initrd.img-3.16.84}. Τα αντιγράφουμε στον host με την
+\code{scp} και ξεκινάμε τον QEMU με αυτά, όπως στο βήμα 8, με την εντολή:
+\begin{lstlisting}[numbers=none]
+qemu-system-arm -M vexpress-a9 -kernel vmlinuz-3.16.84 -initrd initrd.img-3.16.84 -drive if=sd,file=debian_wheezy_armhf_standard.qcow2 -append "root=/dev/mmcblk0p2" -net nic -net user,hostfwd=tcp:127.0.0.1:22223-:22
+\end{lstlisting}
