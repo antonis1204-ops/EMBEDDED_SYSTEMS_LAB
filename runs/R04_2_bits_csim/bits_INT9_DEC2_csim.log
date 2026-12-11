@@ -1,0 +1,19 @@
+INFO: [SIM 2] *************** CSIM start ***************
+   Compiling ../../../../../../designs/bits_INT9_DEC2/tb/tb_calcDist.cpp in debug mode
+   Compiling ../../../../../../designs/bits_INT9_DEC2/src/calcDist.cpp in debug mode
+   Generating csim.exe
+Recommendations for movie with id 0 (Toy Story (1995)):
+  0. Jurassic Park (1993), with distance of 10.7121
+  1. Fish Called Wanda  A (1988), with distance of 11.0793
+  2. Back to the Future (1985), with distance of 11.6404
+  3. Star Wars: Episode VI - Return of the Jedi (1983), with distance of 11.8849
+  4. Lion King  The (1994), with distance of 12.0623
+  5. Raising Arizona (1987), with distance of 12.1552
+  6. Wizard of Oz  The (1939), with distance of 12.1861
+  7. Batman (1989), with distance of 12.2066
+  8. Princess Bride  The (1987), with distance of 12.3085
+  9. E.T. the Extra-Terrestrial (1982), with distance of 12.3996
+Host time per call: reference 390.5 us, kernel C model 52118.1 us (not hardware time)
+Correct = 1024, Score = 1.000000, MaxAbsError = 0
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************
