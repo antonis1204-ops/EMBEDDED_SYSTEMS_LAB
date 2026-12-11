@@ -7,4 +7,6 @@
   01:00:36, sub-IPs fpext και fsqrt_..._16 της έκδοσης 5 ns).
 - PL0: ζητήθηκε 200 MHz, **πραγματική 187.499969 MHz** (`PSU__CRL_APB__PL0_REF_CTRL__ACT_FREQMHZ`, πηγή IOPLL). Η μετατροπή
   µs → κύκλοι γίνεται με 187.5 MHz.
-- Bitstream: σε εξέλιξη (`launch_runs impl_1 -to_step write_bitstream -jobs 2`).
+- Bitstream (01:27, `design_1_wrapper_timing_summary_routed.rpt`): clk_pl_0 period 5.333 ns (187.512 MHz), **WNS 0.980 ns**,
+  TNS 0, WHS 0.015 ns, «All user specified timing constraints are met», 0 CRITICAL WARNING. Placed: 5220 LUT (7.40%),
+  6331 FF (4.49%), 20 BRAM tiles (9.26%), 63 DSP (17.50%). md5 του .bit: `bit_md5.txt`.
