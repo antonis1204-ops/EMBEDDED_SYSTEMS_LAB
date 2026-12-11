@@ -11,3 +11,10 @@
 - Bitstream (`design_1_wrapper_timing_summary_routed.rpt`): **WNS 4.515 ns**, TNS 0, WHS 0.010 ns, «All user specified timing
   constraints are met». Χωρίς ERROR/CRITICAL WARNING. Placed: 17343 LUT (24.58%), 25913 FF (18.36%), 36 BRAM tiles (16.67%),
   224 DSP (62.22%).
+
+## Run στην πλακέτα (`uart_O0.txt`, 12/12/2026 00:34, knn_D7_platform / knn_D7_app, -O0)
+- Platform από το `design_1_wrapper.xsa` του knn_opt_hw (το .bit του platform έχει ίδιο md5 με το impl_1 του D7).
+- `HW total: 111029.7 us (108.43 us per call)` → **10843 κύκλοι** στα 100 MHz· estimation 9681 (+12%, ο χρόνος του main.cpp
+  περιλαμβάνει flush/invalidate της cache, εκκίνηση και polling).
+- `SW total: 1415524.0 us (1382.35 us per call)`, **Speedup 12.75x**, Correct = 1024. Οι 10 προτάσεις ίδιες με την F01 σ.9.
+- Σε σχέση με το base (R03, 549046 κύκλοι): 50.6 φορές λιγότεροι κύκλοι.
