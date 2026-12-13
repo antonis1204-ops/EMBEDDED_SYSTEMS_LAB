@@ -25,7 +25,7 @@ for ax, res in zip(axes.flat, ['LUT', 'FF', 'DSP', 'BRAM']):
         if name == 'D0':
             ax.plot(x, y, '*', ms=14, color='black', zorder=4)
         elif name in NOT_IMPLEMENTABLE:
-            ax.plot(x, y, 'x', ms=8, mew=2, color='#2a78d6', zorder=2)
+            ax.plot(x, y, 'x', ms=8, mew=2, color='#2a78d6', zorder=2.5)   # above the grey points (D3 sits on D4-D6)
         else:
             ax.plot(x, y, 'o', ms=7, color='#b0b0b0', zorder=2)
     # σχέδια σχεδόν στο ίδιο σημείο παίρνουν μία κοινή ετικέτα (π.χ. «D3, D4, D5, D6»)
