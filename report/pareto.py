@@ -11,7 +11,7 @@ CSV = os.path.join(HERE, '..', 'runs', 'R02_1D_csynth', 'results.csv')
 NOT_IMPLEMENTABLE = ['D1', 'D2', 'D3']
 
 designs = list(csv.DictReader(open(CSV)))
-fig, axes = plt.subplots(2, 2, figsize=(10, 7.5))
+fig, axes = plt.subplots(2, 2, figsize=(7.2, 5.8))
 
 for ax, res in zip(axes.flat, ['LUT', 'FF', 'DSP', 'BRAM']):
     points = [(int(d[res]), int(d['cycles']), d['design']) for d in designs]
@@ -38,11 +38,21 @@ for ax, res in zip(axes.flat, ['LUT', 'FF', 'DSP', 'BRAM']):
                 break
         else:
             labels.append([x, y, [name]])
+    # οι ετικέτες: των x δίπλα τους, των σημείων της καμπύλης από πάνω, των υπόλοιπων από κάτω,
+    # και προς το κέντρο του γραφήματος, ώστε να μην πέφτουν η μία πάνω στην άλλη
     middle = (max(p[0] for p in points) + min(p[0] for p in points)) / 2
+    on_front = [p[2] for p in front]
     for x, y, names in labels:
-        right = x > middle
-        ax.annotate(', '.join(sorted(names)), (x, y), textcoords='offset points', xytext=(-7, 5) if right else (7, 5),
-                    ha='right' if right else 'left', fontsize=10)
+        dx = -5 if x > middle else 5
+        if all(n in NOT_IMPLEMENTABLE for n in names):
+            dy, va = 0, 'center'
+        elif any(n in on_front for n in names):
+            dy, va = 4, 'bottom'
+        else:
+            dy, va = -4, 'top'
+        ax.annotate(', '.join(sorted(names)), (x, y), textcoords='offset points', xytext=(dx, dy),
+                    ha='right' if dx < 0 else 'left', va=va, fontsize=9,
+                    bbox=dict(boxstyle='square,pad=0.05', fc='white', ec='none', alpha=0.85))
     ax.set_yscale('log')
     ax.set_xlabel(res + ' (BRAM_18K)' if res == 'BRAM' else res)
     ax.set_ylabel('Κύκλοι ρολογιού')
