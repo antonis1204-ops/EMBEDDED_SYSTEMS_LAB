@@ -54,10 +54,15 @@
         numbers=left, numberstyle=\tiny\color{gray}, keepspaces=true, showstringspaces=false,
         commentstyle=\color{gray}, keywordstyle=\bfseries}
 \newcommand{\code}[1]{\texttt{#1}}
-% Κείμενο που περιμένει έλεγχο στην πηγή του (κόκκινο, ώστε να μη μείνει στην τελική αναφορά)
-\newcommand{\verify}[1]{\textcolor{red}{#1}}
 % Τα υποερωτήματα του ερωτήματος 1 με τα γράμματα της εκφώνησης: 1Α, 1Β, 1Γ, 1Δ
 \renewcommand{\thesubsection}{\thesection\ifcase\value{subsection}\or Α\or Β\or Γ\or Δ\fi}
+% Ο τίτλος μιας ενότητας έχει ήδη τον αριθμό της εκφώνησης («Ερώτημα 1 — …»), οπότε ο αριθμός του LaTeX δεν τυπώνεται ούτε στον
+% τίτλο ούτε στα περιεχόμενα· οι υποενότητες κρατούν τον δικό τους (1Α, 1Β, …).
+\makeatletter
+\renewcommand*{\@seccntformat}[1]{\expandafter\ifx\csname the#1\endcsname\thesection\else\csname the#1\endcsname\quad\fi}
+\let\plainl@section\l@section
+\renewcommand*{\l@section}[2]{{\renewcommand*{\numberline}[1]{}\plainl@section{#1}{#2}}}
+\makeatother
 
 \begin{document}
 
@@ -83,7 +88,7 @@
   \begin{scope}[every node/.append style={anchor=base}]
     \node[font=\fontsize{26}{26}\selectfont\bfseries] (t) at (297.64, 331.99) {5\up{18.2}{9.08bp}{η} ΕΡΓΑΣΤΗΡΙΑΚΗ ΑΣΚΗΣΗ};
     \draw[line width=0.38bp] ([yshift=-5.51bp]t.base west) -- ([yshift=-5.51bp]t.base east);
-    \node[font=\fontsize{16}{16}\selectfont\bfseries\itshape\spaced{6.27}] at (297.64, 376.77) {HIGH LEVEL SYNTHESIS};
+    \node[font=\fontsize{16}{16}\selectfont\bfseries\itshape\spaced{6.27}] at (297.64, 376.77) {HIGH LEVEL SYNTHESIS RS};
     \node[font=\fontsize{16}{16}\selectfont\bfseries\spaced{2.7}] (n1) at (297.64, 541.47) {ΑΛΙΦΡΑΓΚΗΣ ΑΝΤΩΝΙΟΣ Α.Μ.:03122146};
     \node[font=\fontsize{16}{16}\selectfont\bfseries\spaced{2.7}] (n2) at (297.64, 560.37) {ΘΩΜΟΠΟΥΛΟΣ ΜΑΡΙΟΣ ΦΑΝΟΥΡΙΟΣ Α.Μ.:03122030};
     \node[font=\fontsize{16}{16}\selectfont\bfseries] (g) at (297.64, 605.17) {ΟΜΑΔΑ 20};

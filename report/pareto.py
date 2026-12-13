@@ -62,4 +62,4 @@ for ax, res in zip(axes.flat, ['LUT', 'FF', 'DSP', 'BRAM']):
 fig.tight_layout()
 os.makedirs(os.path.join(HERE, 'figures'), exist_ok=True)
 fig.savefig(os.path.join(HERE, 'figures', 'pareto.pdf'), metadata={'CreationDate': None})
-fig.savefig(os.path.join(HERE, 'figures', 'pareto.png'), dpi=150)
+fig.savefig(os.path.join(HERE, 'figures', 'pareto.png'), dpi=300)   # for the Word file
