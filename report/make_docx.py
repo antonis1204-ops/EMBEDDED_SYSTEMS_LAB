@@ -189,6 +189,7 @@ def restyle(styles):
     set_style('Heading3', '<w:keepNext /><w:keepLines /><w:spacing w:before="200" w:after="100" /><w:outlineLvl w:val="2" />',
               ARIAL + '<w:b /><w:bCs /><w:sz w:val="24" /><w:szCs w:val="24" />' + BLACK)
     set_style('Caption', '<w:spacing w:before="60" w:after="160" /><w:jc w:val="center" />', '<w:i /><w:sz w:val="20" /><w:szCs w:val="20" />')
+    set_style('CaptionedFigure', '<w:keepNext /><w:jc w:val="center" />', '')          # the figures in the middle of the page
     set_style('TOCHeading', '<w:keepNext /><w:pageBreakBefore /><w:spacing w:before="0" w:after="240" /><w:jc w:val="center" />',
               ARIAL + '<w:b /><w:bCs /><w:sz w:val="32" /><w:szCs w:val="32" />' + BLACK)
     set_style('SourceCode', '<w:wordWrap w:val="off" /><w:spacing w:before="60" w:after="160" />', '<w:sz w:val="17" /><w:szCs w:val="17" />')
@@ -274,6 +275,23 @@ doc = re.sub(r'(<m:sty [^>]*/>)(<m:scr [^>]*/>)', r'\2\1', doc)                 
 doc = re.sub(r'(<m:endChr [^>]*/>)(<m:sepChr [^>]*/>)', r'\2\1', doc)
 doc = re.sub(r'(<w:tblLook [^>]*/>)(<w:jc [^>]*/>)', r'\2\1', doc)
 
+
+def figure_width(m):                                   # a figure as wide as the text (\textwidth), not wider
+    drawing = m.group(0)
+    cx, cy = map(int, re.search(r'<wp:extent cx="(\d+)" cy="(\d+)"', drawing).groups())
+    width = TEXT_WIDTH * 635                             # EMU
+    if cx <= width:
+        return drawing
+    return drawing.replace(f'cx="{cx}" cy="{cy}"', f'cx="{width}" cy="{round(cy * width / cx)}"')
+
+
+doc = re.sub(r'<w:drawing>.*?</w:drawing>', figure_width, doc, flags=re.S)
+
+def centred(table):
+    """A table in the middle of the page, as with \\centering in LaTeX (pandoc puts it on the left)."""
+    return re.sub(r'(<w:tblPr>(?:(?!</w:tblPr>).)*?)<w:jc w:val="\w+" />', r'\1<w:jc w:val="center" />', table, count=1, flags=re.S)
+
+
 def keep_together(table):
     """A table stays on one page, as a float of LaTeX: its rows do not split and each row keeps with the next."""
     rows = re.findall(r'<w:tr>.*?</w:tr>', table, re.S)
@@ -286,7 +304,7 @@ def keep_together(table):
     return table
 
 
-doc = re.sub(r'<w:tbl>(?:(?!</w:tbl>).)*?<w:tblStyle w:val="Table" />.*?</w:tbl>', lambda m: keep_together(table_widths(m.group(0))), doc,
+doc = re.sub(r'<w:tbl>(?:(?!</w:tbl>).)*?<w:tblStyle w:val="Table" />.*?</w:tbl>', lambda m: keep_together(centred(table_widths(m.group(0)))), doc,
              flags=re.S)
 doc = re.sub(r'</w:tbl><w:p><w:pPr>(<w:pStyle w:val="(?:BodyText|CaptionedFigure)" />)</w:pPr>',   # a space after a table,
              r'</w:tbl><w:p><w:pPr>\1<w:spacing w:before="240" /></w:pPr>', doc)                  # as in the PDF
