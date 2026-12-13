@@ -88,6 +88,7 @@ def convert(s, section_number):
     s = s.replace('figures/pareto.pdf', 'figures/pareto.png')              # Word does not show a PDF
     s = re.sub(r'\\setlength\{[^}]*\}\{[^}]*\}', '', s)
     s = re.sub(r'\\needspace\{[^}]*\}', '', s)                         # a page break of the PDF only
+    s = s.replace('\\FloatBarrier', '')                                   # where the floats of the PDF go
     s = re.sub(r'\$([^$]*\\mathtt[^$]*)\$', lambda m: m.group(1).replace('\\mathtt{', '\\texttt{').replace(' - ', ' − '), s)  # names, as text
     def math_as_text(m):                                                # $2^9 = 512 < 800$ as text with superscripts: the
         t = m.group(1).replace('\\times', '×').replace('{,}', ',')      # equations of Word (OMML) do not show in LibreOffice
