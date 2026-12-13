@@ -11,8 +11,8 @@
 
 #include <ap_fixed.h>
 
-#define INT_BITS 16
-#define DEC_BITS 8
+#define INT_BITS 10
+#define DEC_BITS 2
 typedef ap_ufixed<INT_BITS + DEC_BITS, INT_BITS, AP_RND> DTYPE1;
 
 
