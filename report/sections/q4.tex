@@ -11,8 +11,10 @@
         (3,650 ns) δεν ξεπερνά το όριο των 5 ns μείον το clock uncertainty (1,35 ns), και όλα τα loops έχουν II = 1. Οι
         κύκλοι και οι πόροι είναι στον Πίνακα~\ref{tab:clock}.
   \item Στο Vivado αναβαθμίσαμε το IP, ορίσαμε το ρολόι PL0 του επεξεργαστή, που οδηγεί τον accelerator, στα 200 MHz και
-        φτιάξαμε το bitstream. Η πραγματική συχνότητα (actual frequency) του PL0 βγήκε 187,499969 MHz, και το Vivado έγραψε για
-        τον χρονισμό «\code{All user specified timing constraints are met.}»
+        φτιάξαμε το bitstream. Η πραγματική συχνότητα (actual frequency) του PL0 βγήκε 187,499969 MHz. Το ρολόι του PL0 βγαίνει
+        διαιρώντας ένα ρολόι περίπου 1.500 MHz με ακέραιο αριθμό (με 15 για τα 100 MHz, όπως δείχνει η εκφώνηση). Για τα
+        200 MHz θα χρειαζόταν διαιρέτης 7,5, και το Vivado χρησιμοποίησε το 8, που δίνει 187,5 MHz. Για τον χρονισμό, το Vivado
+        έγραψε «\code{All user specified timing constraints are met.}»
   \item Φτιάξαμε νέο platform από το νέο αρχείο XSA, όπως συστήνει η εκφώνηση όταν αλλάζει το ρολόι, και τρέξαμε την εφαρμογή
         με \code{-O0}:
 \begin{lstlisting}[numbers=none]
