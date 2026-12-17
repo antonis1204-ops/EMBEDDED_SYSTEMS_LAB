@@ -1,0 +1,1030 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 11-dec-2027.
+
+****** Vivado v2026.2 (64-bit)
+  **** SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+  **** IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+  **** SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+  **** Start of session at: Fri Dec 18 00:18:37 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source C:/Labs/EMBEDDED_SYSTEMS_LAB/scripts/make_bitstream.tcl
+# lassign $argv src name dir repo run
+# set_param board.repoPaths [list "C:/Labs/aup-zu3-bsp-master/board-files"]
+# open_project -read_only $src
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/impl'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2026.2/Vivado/data/ip'.
+WARNING: [BD 41-1663] The design 'design_1.bd' cannot be modified due to following reason(s):
+* Project is read-only. Please run 'save_project_as' before making any change to the bd-design. 
+
+WARNING: [BD 41-1661] One or more IPs have been locked in the design 'design_1.bd'. Please run report_ip_status for more details and recommendations on how to fix this issue.
+List of locked IPs:
+design_1_zynq_ultra_ps_e_0_0
+design_1_forward_propagation_0_0
+design_1_axi_smc_0
+design_1_rst_ps8_0_99M_0
+design_1_axi_smc_1_0
+
+open_project: Time (s): cpu = 00:00:26 ; elapsed = 00:00:17 . Memory (MB): peak = 677.863 ; gain = 393.621
+# save_project_as -exclude_run_results $name $dir
+WARNING: [IP_Flow 19-2162] IP 'design_1_axi_smc_0' is locked:
+* Project containing IP 'design_1_axi_smc_0' is read-only. * IP 'design_1_axi_smc_0' contains one or more locked subcores.
+WARNING: [IP_Flow 19-2162] IP 'design_1_axi_smc_1_0' is locked:
+* Project containing IP 'design_1_axi_smc_1_0' is read-only. * IP 'design_1_axi_smc_1_0' contains one or more locked subcores.
+WARNING: [IP_Flow 19-2162] IP 'design_1_forward_propagation_0_0' is locked:
+* Project containing IP 'design_1_forward_propagation_0_0' is read-only. * IP 'design_1_forward_propagation_0_0' contains one or more locked subcores.
+WARNING: [IP_Flow 19-2162] IP 'design_1_rst_ps8_0_99M_0' is locked:
+* Project containing IP 'design_1_rst_ps8_0_99M_0' is read-only.
+WARNING: [IP_Flow 19-2162] IP 'design_1_zynq_ultra_ps_e_0_0' is locked:
+* Project containing IP 'design_1_zynq_ultra_ps_e_0_0' is read-only.
+INFO: [Coretcl 2-133] resetting run 'design_1_forward_propagation_0_0_synth_1'...
+INFO: [Coretcl 2-133] resetting run 'synth_1'...
+INFO: [Coretcl 2-133] resetting run 'design_1_forward_propagation_0_0_impl_1'...
+INFO: [Coretcl 2-133] resetting run 'design_1_axi_smc_1_0_synth_1'...
+INFO: [Coretcl 2-133] resetting run 'impl_1'...
+INFO: [Coretcl 2-133] resetting run 'design_1_axi_smc_1_0_impl_1'...
+INFO: [Coretcl 2-133] resetting run 'design_1_axi_smc_0_synth_1'...
+INFO: [Coretcl 2-133] resetting run 'design_1_rst_ps8_0_99M_0_synth_1'...
+INFO: [Coretcl 2-133] resetting run 'design_1_axi_smc_0_impl_1'...
+INFO: [Coretcl 2-133] resetting run 'design_1_zynq_ultra_ps_e_0_0_synth_1'...
+INFO: [Coretcl 2-133] resetting run 'design_1_rst_ps8_0_99M_0_impl_1'...
+INFO: [Coretcl 2-133] resetting run 'design_1_zynq_ultra_ps_e_0_0_impl_1'...
+save_project_as: Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 680.938 ; gain = 3.074
+# set out $dir   
+# set_property ip_repo_paths [list $repo] [current_project]
+# update_ip_catalog -rebuild
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Labs/askhsh6_ws/cli/b10/forward_propagation/hls/impl'.
+# report_ip_status -file [file join $out ip_status_before.txt]
+# open_bd_design C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.srcs/sources_1/bd/design_1/design_1.bd
+Reading block design file <C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.srcs/sources_1/bd/design_1/design_1.bd>...
+Adding component instance block -- xilinx.com:ip:zynq_ultra_ps_e:3.5 - zynq_ultra_ps_e_0
+Adding component instance block -- xilinx.com:hls:forward_propagation:1.0 - forward_propagation_0
+Adding component instance block -- xilinx.com:ip:smartconnect:1.0 - axi_smc
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_ps8_0_99M
+Adding component instance block -- xilinx.com:ip:smartconnect:1.0 - axi_smc_1
+Excluding slave segment /zynq_ultra_ps_e_0/SAXIGP2/HP0_LPS_OCM from address space /forward_propagation_0/Data_m_axi_gmem.
+Successfully read diagram <design_1> from block design file <C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.srcs/sources_1/bd/design_1/design_1.bd>
+# upgrade_ip -log [file join $out ip_upgrade.log] [get_bd_cells -filter {VLNV =~ "xilinx.com:hls:*"}]
+Upgrading 'C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.srcs/sources_1/bd/design_1/design_1.bd'WARNING: [Vivado 12-3647] The given sub-design is not contained in the block fileset 'design_1_forward_propagation_0_0'. Sub-design: 'C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.srcs/sources_1/bd/design_1/ip/design_1_forward_propagation_0_0/design_1_forward_propagation_0_0.xci'.
+INFO: [IP_Flow 19-3422] Upgraded design_1_forward_propagation_0_0 (Forward_propagation 1.0) from revision 2114921542 to revision 2114921554
+Excluding slave segment /zynq_ultra_ps_e_0/SAXIGP2/HP0_LPS_OCM from address space /forward_propagation_0/Data_m_axi_gmem.
+Wrote  : <C:\Labs\askhsh6_ws\vivado\gan_b10_hw\gan_b10_hw.srcs\sources_1\bd\design_1\design_1.bd> 
+INFO: [Ipptcl 7-1680] Wrote upgrade log to 'C:/Labs/askhsh6_ws/vivado/gan_b10_hw/ip_upgrade.log'.
+# validate_bd_design
+WARNING: [BD 41-1629] Slave segment </zynq_ultra_ps_e_0/SAXIGP2/HP0_LPS_OCM> is excluded from all addressing paths.
+WARNING: [BD 41-3281] Instance '/zynq_ultra_ps_e_0' is connected on both sides by SmartConnects and cannot automatically configure itself to match the endpoints. Please manually configure its AXI interfaces as required for the design.
+WARNING: [BD 41-3281] Instance '/forward_propagation_0' is connected on both sides by SmartConnects and cannot automatically configure itself to match the endpoints. Please manually configure its AXI interfaces as required for the design.
+Excluding slave segment /zynq_ultra_ps_e_0/SAXIGP2/HP0_LPS_OCM from address space /forward_propagation_0/Data_m_axi_gmem.
+Excluding slave segment /zynq_ultra_ps_e_0/SAXIGP2/HP0_LPS_OCM from address space /forward_propagation_0/Data_m_axi_gmem.
+INFO: [BD 5-943] Reserving offset range <0xA000_0000 [ 64K ]> from slave interface '/axi_smc/S00_AXI' to master interface '/axi_smc/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [xilinx.com:ip:smartconnect:1.0-1] design_1_axi_smc_0: SmartConnect design_1_axi_smc_0 is in Ultralite Area mode.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/axi_smc_1/S00_AXI' to master interface '/axi_smc_1/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x8_0000_0000 [ 32G ]> from slave interface '/axi_smc_1/S00_AXI' to master interface '/axi_smc_1/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [xilinx.com:ip:smartconnect:1.0-1] design_1_axi_smc_1_0: SmartConnect design_1_axi_smc_1_0 is in High-performance Mode.
+INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI
+Excluding slave segment /zynq_ultra_ps_e_0/SAXIGP2/HP0_LPS_OCM from address space /forward_propagation_0/Data_m_axi_gmem.
+WARNING: [BD 41-237] Bus Interface property AWUSER_WIDTH does not match between /zynq_ultra_ps_e_0/S_AXI_HP0_FPD(1) and /axi_smc_1/M00_AXI(0)
+WARNING: [BD 41-237] Bus Interface property ARUSER_WIDTH does not match between /zynq_ultra_ps_e_0/S_AXI_HP0_FPD(1) and /axi_smc_1/M00_AXI(0)
+# save_bd_design
+Wrote  : <C:\Labs\askhsh6_ws\vivado\gan_b10_hw\gan_b10_hw.srcs\sources_1\bd\design_1\design_1.bd> 
+# report_ip_status -file [file join $out ip_status_after.txt]
+# if {$run} {
+#     reset_run synth_1
+#     launch_runs impl_1 -to_step write_bitstream -jobs 2
+#     wait_on_runs impl_1
+#     puts "RESULT impl_1: [get_property STATUS [get_runs impl_1]] [get_property PROGRESS [get_runs impl_1]]"
+# }
+INFO: [BD 41-1662] The design 'design_1.bd' is already validated. Therefore parameter propagation will not be re-run.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/axi_smc_1/S00_AXI_arlock'(1) to pin: '/forward_propagation_0/m_axi_gmem_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/axi_smc_1/S00_AXI_awlock'(1) to pin: '/forward_propagation_0/m_axi_gmem_AWLOCK'(2) - Only lower order bits will be connected.
+Verilog Output written to : c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/synth/design_1.v
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/axi_smc_1/S00_AXI_arlock'(1) to pin: '/forward_propagation_0/m_axi_gmem_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/axi_smc_1/S00_AXI_awlock'(1) to pin: '/forward_propagation_0/m_axi_gmem_AWLOCK'(2) - Only lower order bits will be connected.
+Verilog Output written to : c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/sim/rtl/design_1.v
+Verilog Output written to : c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block forward_propagation_0 .
+Exporting to file c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/hw_handoff/design_1_axi_smc_0.hwh
+Generated Hardware Definition File c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/synth/design_1_axi_smc_0.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_smc .
+Exporting to file c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_1_0/bd_0/hw_handoff/design_1_axi_smc_1_0.hwh
+Generated Hardware Definition File c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_1_0/bd_0/synth/design_1_axi_smc_1_0.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_smc_1 .
+Exporting to file c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/hw_handoff/design_1.hwh
+Generated Hardware Definition File c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/synth/design_1.hwdef
+INFO: [BD 41-3262] Generated VHDL Instantiation Template file C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/design_1.vho
+INFO: [BD 41-3262] Generated Verilog Instantiation Template file C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/design_1.veo
+INFO: [BD 41-3262] Generated System Verilog Instantiation Template file C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/design_1_sv.sveo
+[Fri Dec 18 00:19:37 2026] Launched design_1_axi_smc_1_0_synth_1, design_1_axi_smc_0_synth_1, design_1_rst_ps8_0_99M_0_synth_1, design_1_zynq_ultra_ps_e_0_0_synth_1, design_1_forward_propagation_0_0_synth_1, synth_1...
+Run output will be captured here:
+design_1_axi_smc_1_0_synth_1: C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/design_1_axi_smc_1_0_synth_1/runme.log
+design_1_axi_smc_0_synth_1: C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/design_1_axi_smc_0_synth_1/runme.log
+design_1_rst_ps8_0_99M_0_synth_1: C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/design_1_rst_ps8_0_99M_0_synth_1/runme.log
+design_1_zynq_ultra_ps_e_0_0_synth_1: C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/design_1_zynq_ultra_ps_e_0_0_synth_1/runme.log
+design_1_forward_propagation_0_0_synth_1: C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/design_1_forward_propagation_0_0_synth_1/runme.log
+synth_1: C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/synth_1/runme.log
+[Fri Dec 18 00:19:37 2026] Launched impl_1...
+Run output will be captured here: C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:08 ; elapsed = 00:00:18 . Memory (MB): peak = 841.863 ; gain = 54.199
+[Fri Dec 18 00:19:37 2026] Waiting for impl_1 to finish...
+
+
+*** Running vivado
+    with args -log design_1_wrapper.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source design_1_wrapper.tcl -notrace
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 11-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Fri Dec 18 00:43:34 2026
+# Process ID         : 4880
+# Current directory  : C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1
+# Command line       : vivado.exe -log design_1_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source design_1_wrapper.tcl -notrace
+# Log file           : C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1/design_1_wrapper.vdi
+# Journal file       : C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1\vivado.jou
+# Running On         : DESKTOP-6SC9MB8
+# Platform           : Windows 10
+# Operating System   : 19045
+# Processor Detail   : Intel(R) Core(TM) i7-7567U CPU @ 3.50GHz
+# CPU Frequency      : 3504 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 17038 MB
+# Swap memory        : 5704 MB
+# Total Virtual      : 22743 MB
+# Available Virtual  : 4539 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.2 (64-bit)
+  **** SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+  **** IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+  **** SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+  **** Start of session at: Fri Dec 18 00:43:34 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:20 ; elapsed = 00:00:13 . Memory (MB): peak = 588.496 ; gain = 305.258
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Labs/askhsh6_ws/cli/b10/forward_propagation/hls/impl'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2026.2/Vivado/data/ip'.
+add_files: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 684.883 ; gain = 76.066
+Command: link_design -top design_1_wrapper -part xczu3eg-sfvc784-2-e
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xczu3eg-sfvc784-2-e
+INFO: [Project 1-5699] Read binary netlist with skipMacroContent - 1
+INFO: [Project 1-454] Reading design checkpoint 'c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/design_1_axi_smc_0.dcp' for cell 'design_1_i/axi_smc'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_1_0/design_1_axi_smc_1_0.dcp' for cell 'design_1_i/axi_smc_1'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_forward_propagation_0_0/design_1_forward_propagation_0_0.dcp' for cell 'design_1_i/forward_propagation_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_rst_ps8_0_99M_0/design_1_rst_ps8_0_99M_0.dcp' for cell 'design_1_i/rst_ps8_0_99M'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_zynq_ultra_ps_e_0_0/design_1_zynq_ultra_ps_e_0_0.dcp' for cell 'design_1_i/zynq_ultra_ps_e_0'
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.300 . Memory (MB): peak = 1752.109 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 2686 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 3 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_zynq_ultra_ps_e_0_0/design_1_zynq_ultra_ps_e_0_0.xdc] for cell 'design_1_i/zynq_ultra_ps_e_0/inst'
+create_clock: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1752.109 ; gain = 0.000
+Finished Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_zynq_ultra_ps_e_0_0/design_1_zynq_ultra_ps_e_0_0.xdc] for cell 'design_1_i/zynq_ultra_ps_e_0/inst'
+Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_0/bd_afc3_sc_ul_0_cdc.xdc] for cell 'design_1_i/axi_smc/inst/sc_ul/inst'
+Finished Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_0/bd_afc3_sc_ul_0_cdc.xdc] for cell 'design_1_i/axi_smc/inst/sc_ul/inst'
+Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/smartconnect.xdc] for cell 'design_1_i/axi_smc/inst'
+Finished Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/smartconnect.xdc] for cell 'design_1_i/axi_smc/inst'
+Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_rst_ps8_0_99M_0/design_1_rst_ps8_0_99M_0_board.xdc] for cell 'design_1_i/rst_ps8_0_99M/U0'
+Finished Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_rst_ps8_0_99M_0/design_1_rst_ps8_0_99M_0_board.xdc] for cell 'design_1_i/rst_ps8_0_99M/U0'
+Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_1_0/bd_0/ip/ip_1/bd_a878_psr_aclk_0_board.xdc] for cell 'design_1_i/axi_smc_1/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_1_0/bd_0/ip/ip_1/bd_a878_psr_aclk_0_board.xdc] for cell 'design_1_i/axi_smc_1/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_1_0/smartconnect.xdc] for cell 'design_1_i/axi_smc_1/inst'
+Finished Parsing XDC File [c:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.gen/sources_1/bd/design_1/ip/design_1_axi_smc_1_0/smartconnect.xdc] for cell 'design_1_i/axi_smc_1/inst'
+INFO: [Project 1-1714] 24 XPM XDC files have been applied to the design.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.030 . Memory (MB): peak = 2620.301 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 324 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 190 instances
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 1 instance 
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 4 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 33 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 96 instances
+
+18 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:01:33 ; elapsed = 00:01:23 . Memory (MB): peak = 2620.301 ; gain = 1935.418
+Command: opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xczu3eg'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xczu3eg'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2620.301 ; gain = 0.000
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 10d6864c2
+
+Time (s): cpu = 00:00:32 ; elapsed = 00:00:21 . Memory (MB): peak = 2620.301 ; gain = 0.000
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 10d6864c2
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.155 . Memory (MB): peak = 3118.945 ; gain = 0.000
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 10d6864c2
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.194 . Memory (MB): peak = 3118.945 ; gain = 0.000
+Phase 1 Initialization | Checksum: 10d6864c2
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.199 . Memory (MB): peak = 3118.945 ; gain = 0.000
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: 10d6864c2
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.265 . Memory (MB): peak = 3121.188 ; gain = 2.242
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: 10d6864c2
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:04 . Memory (MB): peak = 3121.188 ; gain = 2.242
+
+Phase 2.3 Timing Data Collection
+Phase 2.3 Timing Data Collection | Checksum: 10d6864c2
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:04 . Memory (MB): peak = 3121.188 ; gain = 2.242
+Phase 2 Timer Update And Timing Data Collection | Checksum: 10d6864c2
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:04 . Memory (MB): peak = 3121.188 ; gain = 2.242
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-1566] Pulled 3 inverters resulting in an inversion of 6 pins
+INFO: [Opt 31-138] Pushed 29 inverter(s) to 2011 load pin(s).
+INFO: [Opt 31-2388] Pulled 0 LUTs into 0 LUT6CYs.
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: e5bac4b0
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 3121.188 ; gain = 2.242
+Retarget | Checksum: e5bac4b0
+INFO: [Opt 31-389] Phase Retarget created 79 cells and removed 489 cells
+INFO: [Opt 31-1021] In phase Retarget, 23 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: 9fa2c66f
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 3121.188 ; gain = 2.242
+Constant propagation | Checksum: 9fa2c66f
+INFO: [Opt 31-389] Phase Constant propagation created 266 cells and removed 1088 cells
+INFO: [Opt 31-1021] In phase Constant propagation, 23 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.089 . Memory (MB): peak = 3121.188 ; gain = 0.000
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.070 . Memory (MB): peak = 3121.188 ; gain = 0.000
+Phase 5 Sweep | Checksum: 179f11fdd
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:10 . Memory (MB): peak = 3121.188 ; gain = 2.242
+Sweep | Checksum: 179f11fdd
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 229 cells
+INFO: [Opt 31-1021] In phase Sweep, 30 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 6 BUFG optimization
+INFO: [Opt 31-1077] Phase BUFG optimization inserted 0 global clock buffer(s) for CLOCK_LOW_FANOUT.
+Phase 6 BUFG optimization | Checksum: 179f11fdd
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:12 . Memory (MB): peak = 3121.188 ; gain = 2.242
+BUFG optimization | Checksum: 179f11fdd
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 179f11fdd
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:12 . Memory (MB): peak = 3121.188 ; gain = 2.242
+Shift Register Optimization | Checksum: 179f11fdd
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 8b39d6cf
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:12 . Memory (MB): peak = 3121.188 ; gain = 2.242
+Post Processing Netlist | Checksum: 8b39d6cf
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+INFO: [Opt 31-1021] In phase Post Processing Netlist, 25 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 173bc690d
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:14 . Memory (MB): peak = 3121.188 ; gain = 2.242
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.093 . Memory (MB): peak = 3121.188 ; gain = 0.000
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 173bc690d
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:14 . Memory (MB): peak = 3121.188 ; gain = 2.242
+Phase 9 Finalization | Checksum: 173bc690d
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:14 . Memory (MB): peak = 3121.188 ; gain = 2.242
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |              79  |             489  |                                             23  |
+|  Constant propagation         |             266  |            1088  |                                             23  |
+|  Sweep                        |               0  |             229  |                                             30  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                             25  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 173bc690d
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:14 . Memory (MB): peak = 3121.188 ; gain = 2.242
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 5 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 2 newly gated: 2 Total Ports: 10
+Ending PowerOpt Patch Enables Task | Checksum: 11fb8c316
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.517 . Memory (MB): peak = 3346.668 ; gain = 0.000
+Ending Power Optimization Task | Checksum: 11fb8c316
+
+Time (s): cpu = 00:00:50 ; elapsed = 00:00:31 . Memory (MB): peak = 3346.668 ; gain = 225.480
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 11fb8c316
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 3346.668 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.049 . Memory (MB): peak = 3346.668 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Vivado_Tcl 4-2630] Total FeatureStore Runtime for Opt Design | CPU = 0.000 sec, Elapsed = 0.000 sec
+52 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:01:52 ; elapsed = 00:01:16 . Memory (MB): peak = 3346.668 ; gain = 726.367
+INFO: [Vivado 12-24828] Executing command : report_drc -file design_1_wrapper_drc_opted.rpt -pb design_1_wrapper_drc_opted.pb -rpx design_1_wrapper_drc_opted.rpx
+Command: report_drc -file design_1_wrapper_drc_opted.rpt -pb design_1_wrapper_drc_opted.pb -rpx design_1_wrapper_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Drc_Interp 2-168] The results of DRC are in file C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1/design_1_wrapper_drc_opted.rpt.
+report_drc completed successfully
+report_drc: Time (s): cpu = 00:00:23 ; elapsed = 00:00:21 . Memory (MB): peak = 3346.668 ; gain = 0.000
+generate_parallel_reports: Time (s): cpu = 00:00:23 ; elapsed = 00:00:21 . Memory (MB): peak = 3346.668 ; gain = 0.000
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.137 . Memory (MB): peak = 3346.668 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1/design_1_wrapper_opt.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:07 ; elapsed = 00:00:05 . Memory (MB): peak = 3346.668 ; gain = 0.000
+Command: place_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xczu3eg'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xczu3eg'
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.048 . Memory (MB): peak = 3346.668 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 77f5394b
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.067 . Memory (MB): peak = 3346.668 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 3346.668 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 1229fff26
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 13a74d5da
+
+Time (s): cpu = 00:01:06 ; elapsed = 00:00:53 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 13a74d5da
+
+Time (s): cpu = 00:01:06 ; elapsed = 00:00:53 . Memory (MB): peak = 3768.250 ; gain = 421.582
+Phase 1 Placer Initialization | Checksum: 13a74d5da
+
+Time (s): cpu = 00:01:06 ; elapsed = 00:00:53 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+
+Phase 2.1.1 Partition Driven Placement
+
+Phase 2.1.1.1 PBP: Partition Driven Placement
+Phase 2.1.1.1 PBP: Partition Driven Placement | Checksum: 1809e5eed
+
+Time (s): cpu = 00:01:24 ; elapsed = 00:01:04 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 2.1.1.2 PBP: Clock Region Placement
+INFO: [Place 30-3162] Check ILP status : ILP-based clock placer completed successfully.
+Phase 2.1.1.2 PBP: Clock Region Placement | Checksum: 1de874f09
+
+Time (s): cpu = 00:01:25 ; elapsed = 00:01:05 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 2.1.1.3 PBP: Compute Congestion
+Phase 2.1.1.3 PBP: Compute Congestion | Checksum: 1de874f09
+
+Time (s): cpu = 00:01:43 ; elapsed = 00:01:15 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 2.1.1.4 PBP: UpdateTiming
+Phase 2.1.1.4 PBP: UpdateTiming | Checksum: 1b51adb3a
+
+Time (s): cpu = 00:01:47 ; elapsed = 00:01:17 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 2.1.1.5 PBP: Add part constraints
+Phase 2.1.1.5 PBP: Add part constraints | Checksum: 1b51adb3a
+
+Time (s): cpu = 00:01:47 ; elapsed = 00:01:17 . Memory (MB): peak = 3768.250 ; gain = 421.582
+Phase 2.1.1 Partition Driven Placement | Checksum: 1b51adb3a
+
+Time (s): cpu = 00:01:47 ; elapsed = 00:01:17 . Memory (MB): peak = 3768.250 ; gain = 421.582
+Phase 2.1 Floorplanning | Checksum: 14cfb287c
+
+Time (s): cpu = 00:01:47 ; elapsed = 00:01:17 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 14cfb287c
+
+Time (s): cpu = 00:01:47 ; elapsed = 00:01:17 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 14cfb287c
+
+Time (s): cpu = 00:01:47 ; elapsed = 00:01:17 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 2.4 Global Place Phase1
+Phase 2.4 Global Place Phase1 | Checksum: 10b2539f2
+
+Time (s): cpu = 00:04:26 ; elapsed = 00:02:53 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 2.5 Global Place Phase2
+
+Phase 2.5.1 UpdateTiming Before Physical Synthesis
+Phase 2.5.1 UpdateTiming Before Physical Synthesis | Checksum: 163dc9dc7
+
+Time (s): cpu = 00:04:40 ; elapsed = 00:03:00 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 2.5.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 0 LUTNM shape to break, 1307 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 0, two critical 0, total 0, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 574 nets or LUTs. Breaked 0 LUT, combined 574 existing LUTs and moved 0 existing LUT
+INFO: [Physopt 32-670] No setup violation found.  Equivalent Driver Rewiring was not performed.
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-670] No setup violation found.  DSP Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  Shift Register to Pipeline Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  Shift Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  BRAM Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  URAM Register Optimization was not performed.
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 3768.250 ; gain = 0.000
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |            0  |            574  |                   574  |           0  |           1  |  00:00:03  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Equivalent Driver Rewiring                       |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |            0  |            574  |                   574  |           0  |           4  |  00:00:03  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.5.2 Physical Synthesis In Placer | Checksum: 1cbd10aa3
+
+Time (s): cpu = 00:04:53 ; elapsed = 00:03:11 . Memory (MB): peak = 3768.250 ; gain = 421.582
+Phase 2.5 Global Place Phase2 | Checksum: 1e4b16f37
+
+Time (s): cpu = 00:05:14 ; elapsed = 00:03:23 . Memory (MB): peak = 3768.250 ; gain = 421.582
+Phase 2 Global Placement | Checksum: 1e4b16f37
+
+Time (s): cpu = 00:05:14 ; elapsed = 00:03:23 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 23a13b7c6
+
+Time (s): cpu = 00:05:39 ; elapsed = 00:03:38 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 1988c2573
+
+Time (s): cpu = 00:05:46 ; elapsed = 00:03:43 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 3.3 Small Shape DP
+
+Phase 3.3.1 Small Shape Clustering
+Phase 3.3.1 Small Shape Clustering | Checksum: 108eaa14c
+
+Time (s): cpu = 00:06:22 ; elapsed = 00:04:02 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 3.3.2 Slice Area Swap
+
+Phase 3.3.2.1 Slice Area Swap Initial
+Phase 3.3.2.1 Slice Area Swap Initial | Checksum: 1091048ac
+
+Time (s): cpu = 00:06:44 ; elapsed = 00:04:18 . Memory (MB): peak = 3768.250 ; gain = 421.582
+Phase 3.3.2 Slice Area Swap | Checksum: 1091048ac
+
+Time (s): cpu = 00:06:44 ; elapsed = 00:04:18 . Memory (MB): peak = 3768.250 ; gain = 421.582
+Phase 3.3 Small Shape DP | Checksum: 1fec7208e
+
+Time (s): cpu = 00:07:26 ; elapsed = 00:04:41 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 3.4 Re-assign LUT pins
+Phase 3.4 Re-assign LUT pins | Checksum: 1e63979dc
+
+Time (s): cpu = 00:07:30 ; elapsed = 00:04:45 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 3.5 Pipeline Register Optimization
+Phase 3.5 Pipeline Register Optimization | Checksum: 1504d0aee
+
+Time (s): cpu = 00:07:30 ; elapsed = 00:04:45 . Memory (MB): peak = 3768.250 ; gain = 421.582
+Phase 3 Detail Placement | Checksum: 1504d0aee
+
+Time (s): cpu = 00:07:30 ; elapsed = 00:04:45 . Memory (MB): peak = 3768.250 ; gain = 421.582
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 1af7418c9
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 2 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=2.576 | TNS=0.000 |
+Phase 1 Physical Synthesis Initialization | Checksum: 1895b3038
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3781.375 ; gain = 0.000
+INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: d84837a4
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:03 . Memory (MB): peak = 3781.375 ; gain = 0.000
+Phase 4.1.1.1 BUFG Insertion | Checksum: 1af7418c9
+
+Time (s): cpu = 00:08:45 ; elapsed = 00:05:39 . Memory (MB): peak = 3781.375 ; gain = 434.707
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=2.576. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 178d030c8
+
+Time (s): cpu = 00:08:46 ; elapsed = 00:05:40 . Memory (MB): peak = 3781.375 ; gain = 434.707
+
+Time (s): cpu = 00:08:46 ; elapsed = 00:05:40 . Memory (MB): peak = 3781.375 ; gain = 434.707
+Phase 4.1 Post Commit Optimization | Checksum: 18a775ed2
+
+Time (s): cpu = 00:08:46 ; elapsed = 00:05:40 . Memory (MB): peak = 3781.375 ; gain = 434.707
+INFO: [Device 93-45] Generated LCBE regions successfully
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 3796.742 ; gain = 0.000
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 1adb76953
+
+Time (s): cpu = 00:09:05 ; elapsed = 00:05:51 . Memory (MB): peak = 3796.742 ; gain = 450.074
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ________________________________________________________________________
+|           | Global Congestion | Long Congestion   | Short Congestion  |
+| Direction | Region Size       | Region Size       | Region Size       |
+|___________|___________________|___________________|___________________|
+|      North|                1x1|                1x1|                1x1|
+|___________|___________________|___________________|___________________|
+|      South|                1x1|                1x1|                1x1|
+|___________|___________________|___________________|___________________|
+|       East|                1x1|                1x1|                2x2|
+|___________|___________________|___________________|___________________|
+|       West|                1x1|                1x1|                4x4|
+|___________|___________________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 1adb76953
+
+Time (s): cpu = 00:09:06 ; elapsed = 00:05:51 . Memory (MB): peak = 3796.742 ; gain = 450.074
+Phase 4.3 Placer Reporting | Checksum: 1adb76953
+
+Time (s): cpu = 00:09:06 ; elapsed = 00:05:52 . Memory (MB): peak = 3796.742 ; gain = 450.074
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.025 . Memory (MB): peak = 3796.742 ; gain = 0.000
+
+Time (s): cpu = 00:09:06 ; elapsed = 00:05:52 . Memory (MB): peak = 3796.742 ; gain = 450.074
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 16b5e1c9b
+
+Time (s): cpu = 00:09:06 ; elapsed = 00:05:52 . Memory (MB): peak = 3796.742 ; gain = 450.074
+Ending Placer Task | Checksum: ba9a8c4a
+
+Time (s): cpu = 00:09:06 ; elapsed = 00:05:52 . Memory (MB): peak = 3796.742 ; gain = 450.074
+INFO: [Vivado_Tcl 4-2633] Total FeatureStore Runtime for Place Design | CPU = 0.000 sec, Elapsed = 0.357 sec
+89 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:09:44 ; elapsed = 00:06:18 . Memory (MB): peak = 3796.742 ; gain = 450.074
+INFO: [Vivado 12-24838] Running report commands "report_control_sets, report_io, report_utilization" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_io -file design_1_wrapper_io_placed.rpt
+report_io: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.331 . Memory (MB): peak = 3796.742 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_control_sets -verbose -file design_1_wrapper_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.120 . Memory (MB): peak = 3796.742 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_wrapper_utilization_placed.rpt -pb design_1_wrapper_utilization_placed.pb
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3796.742 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3796.742 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.242 . Memory (MB): peak = 3796.742 ; gain = 0.000
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.467 . Memory (MB): peak = 3796.742 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:06 ; elapsed = 00:00:02 . Memory (MB): peak = 3796.844 ; gain = 0.102
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.126 . Memory (MB): peak = 3796.844 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.040 . Memory (MB): peak = 3796.844 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:09 ; elapsed = 00:00:03 . Memory (MB): peak = 3796.844 ; gain = 0.102
+INFO: [Common 17-1381] The checkpoint 'C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1/design_1_wrapper_placed.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:06 . Memory (MB): peak = 3796.844 ; gain = 0.102
+Command: phys_opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xczu3eg'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xczu3eg'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:29 ; elapsed = 00:00:16 . Memory (MB): peak = 3796.844 ; gain = 0.000
+INFO: [Vivado_Tcl 4-2279] Estimated Timing Summary | WNS= 2.576 | TNS= 0.000 | 
+INFO: [Vivado_Tcl 4-383] Design worst setup slack (WNS) is greater than or equal to 0.000 ns. All physical synthesis setup optimizations will be skipped.
+INFO: [Vivado_Tcl 4-232] No setup violation found. The netlist was not modified.
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Vivado_Tcl 4-2631] Total FeatureStore Runtime for PhysOpt Design | CPU = 0.000 sec, Elapsed = 0.001 sec
+102 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+phys_opt_design: Time (s): cpu = 00:00:31 ; elapsed = 00:00:18 . Memory (MB): peak = 3796.844 ; gain = 0.000
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3809.270 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3809.270 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.269 . Memory (MB): peak = 3823.715 ; gain = 14.445
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.479 . Memory (MB): peak = 3826.172 ; gain = 16.840
+Wrote PlaceStorage: Time (s): cpu = 00:00:06 ; elapsed = 00:00:02 . Memory (MB): peak = 3827.211 ; gain = 1.039
+Wrote Netlist Cache: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.136 . Memory (MB): peak = 3827.211 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.049 . Memory (MB): peak = 3827.211 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:09 ; elapsed = 00:00:03 . Memory (MB): peak = 3827.211 ; gain = 17.941
+INFO: [Common 17-1381] The checkpoint 'C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1/design_1_wrapper_physopt.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:12 ; elapsed = 00:00:06 . Memory (MB): peak = 3827.211 ; gain = 30.367
+Command: route_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xczu3eg'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xczu3eg'
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 2 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: 2869360a ConstDB: 0 ShapeSum: 4f5ed401 RouteDB: 42d2823f
+Nodegraph reading from file.  Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 3827.211 ; gain = 0.000
+Post Restoration Checksum: NetGraph: f4eef43a | NumContArr: bb31c74d | Constraints: 7328ea7f | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 2e5f2a0a3
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:20 . Memory (MB): peak = 3827.211 ; gain = 0.000
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 2e5f2a0a3
+
+Time (s): cpu = 00:00:35 ; elapsed = 00:00:21 . Memory (MB): peak = 3827.211 ; gain = 0.000
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 2e5f2a0a3
+
+Time (s): cpu = 00:00:35 ; elapsed = 00:00:21 . Memory (MB): peak = 3827.211 ; gain = 0.000
+
+Phase 2.3 Global Clock Net Routing
+ Number of Nodes with overlaps = 0
+Phase 2.3 Global Clock Net Routing | Checksum: 22776537a
+
+Time (s): cpu = 00:00:37 ; elapsed = 00:00:22 . Memory (MB): peak = 3830.547 ; gain = 3.336
+
+Phase 2.4 Update Timing
+Phase 2.4 Update Timing | Checksum: 1accf6505
+
+Time (s): cpu = 00:00:50 ; elapsed = 00:00:29 . Memory (MB): peak = 3830.547 ; gain = 3.336
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=2.771  | TNS=0.000  | WHS=-0.038 | THS=-6.485 |
+
+
+Phase 2.5 Soft Constraint Pins - Fast Budgeting
+Phase 2.5 Soft Constraint Pins - Fast Budgeting | Checksum: 14052e7f6
+
+Time (s): cpu = 00:01:11 ; elapsed = 00:00:42 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 23129
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 16494
+  Number of Partially Routed Nets     = 6635
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 1640d39ea
+
+Time (s): cpu = 00:01:14 ; elapsed = 00:00:44 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 1640d39ea
+
+Time (s): cpu = 00:01:14 ; elapsed = 00:00:44 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 1b09dcc35
+
+Time (s): cpu = 00:01:36 ; elapsed = 00:00:56 . Memory (MB): peak = 3863.328 ; gain = 36.117
+Phase 4 Initial Routing | Checksum: 21e606a29
+
+Time (s): cpu = 00:01:37 ; elapsed = 00:00:57 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 5126
+ Number of Nodes with overlaps = 353
+ Number of Nodes with overlaps = 51
+ Number of Nodes with overlaps = 6
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=2.445  | TNS=0.000  | WHS=-0.010 | THS=-0.021 |
+
+Phase 5.1 Global Iteration 0 | Checksum: 218bd5491
+
+Time (s): cpu = 00:03:22 ; elapsed = 00:02:11 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 5.2 Additional Iteration for Hold
+Phase 5.2 Additional Iteration for Hold | Checksum: 1d136e00f
+
+Time (s): cpu = 00:03:23 ; elapsed = 00:02:11 . Memory (MB): peak = 3863.328 ; gain = 36.117
+Phase 5 Rip-up And Reroute | Checksum: 1d136e00f
+
+Time (s): cpu = 00:03:23 ; elapsed = 00:02:11 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=2.445  | TNS=0.000  | WHS=0.010  | THS=0.000  |
+
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=2.445  | TNS=0.000  | WHS=0.010  | THS=0.000  |
+
+Phase 6.1 Delay CleanUp | Checksum: 29a006cdc
+
+Time (s): cpu = 00:03:38 ; elapsed = 00:02:20 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 29a006cdc
+
+Time (s): cpu = 00:03:38 ; elapsed = 00:02:20 . Memory (MB): peak = 3863.328 ; gain = 36.117
+Phase 6 Delay and Skew Optimization | Checksum: 29a006cdc
+
+Time (s): cpu = 00:03:38 ; elapsed = 00:02:20 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=2.445  | TNS=0.000  | WHS=0.010  | THS=0.000  |
+
+Phase 7.1 Hold Fix Iter | Checksum: 27698a64c
+
+Time (s): cpu = 00:03:49 ; elapsed = 00:02:26 . Memory (MB): peak = 3863.328 ; gain = 36.117
+Phase 7 Post Hold Fix | Checksum: 27698a64c
+
+Time (s): cpu = 00:03:49 ; elapsed = 00:02:26 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 8 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 5.13732 %
+  Global Horizontal Routing Utilization  = 6.32388 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 8 Route finalize | Checksum: 27698a64c
+
+Time (s): cpu = 00:03:50 ; elapsed = 00:02:26 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 9 Verifying routed nets
+
+ Verification completed successfully
+Phase 9 Verifying routed nets | Checksum: 27698a64c
+
+Time (s): cpu = 00:03:50 ; elapsed = 00:02:26 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 10 Depositing Routes
+Phase 10 Depositing Routes | Checksum: 27698a64c
+
+Time (s): cpu = 00:03:56 ; elapsed = 00:02:31 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 11 Resolve XTalk
+Phase 11 Resolve XTalk | Checksum: 27698a64c
+
+Time (s): cpu = 00:03:56 ; elapsed = 00:02:32 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 12 Post Process Routing
+Phase 12 Post Process Routing | Checksum: 27698a64c
+
+Time (s): cpu = 00:03:57 ; elapsed = 00:02:32 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Phase 13 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=2.445  | TNS=0.000  | WHS=0.010  | THS=0.000  |
+
+INFO: [Route 35-327] The final timing numbers are based on the router estimated timing analysis. For a complete and accurate timing signoff, please run report_timing_summary.
+Phase 13 Post Router Timing | Checksum: 27698a64c
+
+Time (s): cpu = 00:03:57 ; elapsed = 00:02:32 . Memory (MB): peak = 3863.328 ; gain = 36.117
+Total Elapsed time in route_design: 152.044 secs
+
+Phase 14 Post-Route Event Processing
+Phase 14 Post-Route Event Processing | Checksum: 17ab3b059
+
+Time (s): cpu = 00:03:57 ; elapsed = 00:02:32 . Memory (MB): peak = 3863.328 ; gain = 36.117
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 17ab3b059
+
+Time (s): cpu = 00:03:57 ; elapsed = 00:02:32 . Memory (MB): peak = 3863.328 ; gain = 36.117
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Vivado_Tcl 4-2632] Total FeatureStore Runtime for Route Design | CPU: 1.000 sec, Elapsed: 153.046 sec
+117 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:03:58 ; elapsed = 00:02:33 . Memory (MB): peak = 3863.328 ; gain = 36.117
+INFO: [Vivado 12-24828] Executing command : report_drc -file design_1_wrapper_drc_routed.rpt -pb design_1_wrapper_drc_routed.pb -rpx design_1_wrapper_drc_routed.rpx
+Command: report_drc -file design_1_wrapper_drc_routed.rpt -pb design_1_wrapper_drc_routed.pb -rpx design_1_wrapper_drc_routed.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Drc_Interp 2-168] The results of DRC are in file C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1/design_1_wrapper_drc_routed.rpt.
+report_drc completed successfully
+report_drc: Time (s): cpu = 00:00:29 ; elapsed = 00:00:23 . Memory (MB): peak = 3863.328 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_methodology -file design_1_wrapper_methodology_drc_routed.rpt -pb design_1_wrapper_methodology_drc_routed.pb -rpx design_1_wrapper_methodology_drc_routed.rpx
+Command: report_methodology -file design_1_wrapper_methodology_drc_routed.rpt -pb design_1_wrapper_methodology_drc_routed.pb -rpx design_1_wrapper_methodology_drc_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 2 threads
+INFO: [Drc_Interp 2-1520] The results of Report Methodology are in file C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1/design_1_wrapper_methodology_drc_routed.rpt.
+report_methodology completed successfully
+report_methodology: Time (s): cpu = 00:01:04 ; elapsed = 00:00:35 . Memory (MB): peak = 3863.328 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file design_1_wrapper_timing_summary_routed.rpt -pb design_1_wrapper_timing_summary_routed.pb -rpx design_1_wrapper_timing_summary_routed.rpx -warn_on_violation 
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Temperature grade: E, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+report_timing_summary: Time (s): cpu = 00:00:20 ; elapsed = 00:00:12 . Memory (MB): peak = 3863.328 ; gain = 0.000
+INFO: [Vivado 12-24838] Running report commands "report_incremental_reuse, report_route_status" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_incremental_reuse -file design_1_wrapper_incremental_reuse_routed.rpt
+INFO: [Vivado 12-24828] Executing command : report_route_status -file design_1_wrapper_route_status.rpt -pb design_1_wrapper_route_status.pb
+INFO: [Vivado 12-24828] Executing command : report_power -file design_1_wrapper_power_routed.rpt -pb design_1_wrapper_power_summary_routed.pb -rpx design_1_wrapper_power_routed.rpx
+Command: report_power -file design_1_wrapper_power_routed.rpt -pb design_1_wrapper_power_summary_routed.pb -rpx design_1_wrapper_power_routed.rpx
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+133 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+report_power: Time (s): cpu = 00:00:37 ; elapsed = 00:00:33 . Memory (MB): peak = 3863.328 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_clock_utilization -file design_1_wrapper_clock_utilization_routed.rpt
+INFO: [Vivado 12-24828] Executing command : report_bus_skew -warn_on_violation -file design_1_wrapper_bus_skew_routed.rpt -pb design_1_wrapper_bus_skew_routed.pb -rpx design_1_wrapper_bus_skew_routed.rpx
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Temperature grade: E, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+generate_parallel_reports: Time (s): cpu = 00:02:35 ; elapsed = 00:01:49 . Memory (MB): peak = 3863.328 ; gain = 0.000
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3863.328 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3863.328 ; gain = 0.000
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.215 . Memory (MB): peak = 3863.328 ; gain = 0.000
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3863.328 ; gain = 0.000
+Wrote PlaceStorage: Time (s): cpu = 00:00:06 ; elapsed = 00:00:02 . Memory (MB): peak = 3863.328 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.125 . Memory (MB): peak = 3863.328 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.041 . Memory (MB): peak = 3863.328 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:10 ; elapsed = 00:00:04 . Memory (MB): peak = 3863.328 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Labs/askhsh6_ws/vivado/gan_b10_hw/gan_b10_hw.runs/impl_1/design_1_wrapper_routed.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:12 ; elapsed = 00:00:07 . Memory (MB): peak = 3863.328 ; gain = 0.000
+INFO: [Memdata 28-167] Found XPM memory block design_1_i/axi_smc_1/inst/s00_nodes/s00_w_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst with a P_MEMORY_PRIMITIVE property set to distributed. A value of block is required. You will not be able to use the updatemem program to update the bitstream with new data for the design_1_i/axi_smc_1/inst/s00_nodes/s00_w_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst block.
+INFO: [Memdata 28-167] Found XPM memory block design_1_i/axi_smc_1/inst/s00_nodes/s00_r_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst with a P_MEMORY_PRIMITIVE property set to distributed. A value of block is required. You will not be able to use the updatemem program to update the bitstream with new data for the design_1_i/axi_smc_1/inst/s00_nodes/s00_r_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst block.
+INFO: [Memdata 28-167] Found XPM memory block design_1_i/axi_smc_1/inst/s00_nodes/s00_aw_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst with a P_MEMORY_PRIMITIVE property set to distributed. A value of block is required. You will not be able to use the updatemem program to update the bitstream with new data for the design_1_i/axi_smc_1/inst/s00_nodes/s00_aw_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst block.
+INFO: [Memdata 28-167] Found XPM memory block design_1_i/axi_smc_1/inst/s00_nodes/s00_ar_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst with a P_MEMORY_PRIMITIVE property set to distributed. A value of block is required. You will not be able to use the updatemem program to update the bitstream with new data for the design_1_i/axi_smc_1/inst/s00_nodes/s00_ar_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory/xpm_memory_base_inst block.
+Command: write_bitstream -force design_1_wrapper.bit
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xczu3eg'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xczu3eg'
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado 12-3199] DRC finished with 0 Errors
+INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
+Integrating Hard IP ELF/MEM with the PDI.
+INFO: [Designutils 20-2272] Running write_bitstream with 2 threads.
+Initializing bitstream generation complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 3863.328 ; gain = 0.000
+Loading data files...
+Loading site data...
+Loading route data...
+Processing options...
+Creating bitmap...
+Creating bitstream...
+Writing bitstream ./design_1_wrapper.bit...
+Generate Bitstream complete. Time (s): cpu = 00:00:44 ; elapsed = 00:00:29 . Memory (MB): peak = 3863.328 ; gain = 0.000
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+152 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:01:07 ; elapsed = 00:01:06 . Memory (MB): peak = 3863.328 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 18 00:59:30 2026...
+[Fri Dec 18 00:59:34 2026] impl_1 finished
+wait_on_runs: Time (s): cpu = 00:00:07 ; elapsed = 00:39:56 . Memory (MB): peak = 841.863 ; gain = 0.000
+RESULT impl_1: write_bitstream Complete! 100%
+# close_project
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 18 00:59:35 2026...

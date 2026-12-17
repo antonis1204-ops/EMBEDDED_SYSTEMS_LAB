@@ -1,0 +1,112 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
+| Date         : Fri Dec 18 00:19:19 2026
+| Host         : DESKTOP-6SC9MB8 running 64-bit major release  (build 9200)
+| Command      : report_ip_status
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+IP Status Summary
+
+1. Project IP Status
+--------------------
+Your project uses 18 IP. Some of these IP may have undergone changes in this release of the software. Please review the recommended actions.
+
+More information on the Xilinx versioning policy is available at www.xilinx.com.
+
+Project IP Instances
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| Instance Name                    | Status     | Recommendation      | Change    | IP Name            | IP      | New Version           | New        | Original Part        |
+|                                  |            |                     | Log       |                    | Version |                       | License    |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| design_1_axi_smc_0               | Up-to-date | No changes required |  *(1)     | AXI SmartConnect   | 1.0     | 1.0 (Rev. 30)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 30)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| design_1_axi_smc_1_0             | Up-to-date | No changes required |  *(2)     | AXI SmartConnect   | 1.0     | 1.0 (Rev. 30)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 30)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| design_1_forward_propagation_0_0 | Up-to-date | No changes required | Change    | Forward_propagatio | 1.0     | 1.0 (Rev. 2114921554) | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     | Log not   |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     | available |                    | 2114921 |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| design_1_rst_ps8_0_99M_0         | Up-to-date | No changes required |  *(3)     | Processor System   | 5.0     | 5.0 (Rev. 18)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           | Reset              | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 18)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| design_1_zynq_ultra_ps_e_0_0     | Up-to-date | No changes required |  *(4)     | Zynq UltraScale+   | 3.5     | 3.5 (Rev. 10)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           | MPSoC              | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 10)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_m00e_0                   | Up-to-date | No changes required |  *(5)     | SC EXIT            | 1.0     | 1.0 (Rev. 20)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 20)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_m00s2a_0                 | Up-to-date | No changes required |  *(6)     | SmartConnect       | 1.0     | 1.0 (Rev. 12)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           | SC2AXI Bridge      | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 12)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_psr_aclk_0               | Up-to-date | No changes required |  *(7)     | Processor System   | 5.0     | 5.0 (Rev. 18)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           | Reset              | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 18)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_s00a2s_0                 | Up-to-date | No changes required |  *(8)     | SmartConnect       | 1.0     | 1.0 (Rev. 12)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           | AXI2SC Bridge      | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 12)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_s00mmu_0                 | Up-to-date | No changes required |  *(9)     | SC MMU             | 1.0     | 1.0 (Rev. 17)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 17)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_s00sic_0                 | Up-to-date | No changes required |  *(10)    | SC SI_CONVERTER    | 1.0     | 1.0 (Rev. 17)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 17)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_s00tr_0                  | Up-to-date | No changes required |  *(11)    | SC                 | 1.0     | 1.0 (Rev. 13)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           | TRANSACTION_REGULA | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 13)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_sarn_0                   | Up-to-date | No changes required |  *(12)    | SmartConnect Node  | 1.0     | 1.0 (Rev. 20)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 20)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_sawn_0                   | Up-to-date | No changes required |  *(13)    | SmartConnect Node  | 1.0     | 1.0 (Rev. 20)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 20)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_sbn_0                    | Up-to-date | No changes required |  *(14)    | SmartConnect Node  | 1.0     | 1.0 (Rev. 20)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 20)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_srn_0                    | Up-to-date | No changes required |  *(15)    | SmartConnect Node  | 1.0     | 1.0 (Rev. 20)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 20)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_a878_swn_0                    | Up-to-date | No changes required |  *(16)    | SmartConnect Node  | 1.0     | 1.0 (Rev. 20)         | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           |                    | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 20)     |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+| bd_afc3_sc_ul_0                  | Up-to-date | No changes required |  *(17)    | Ultralite AXI      | 1.0     | 1.0 (Rev. 2)          | Included   | xczu3eg-sfvc784-2-e  |
+|                                  |            |                     |           | Switch             | (Rev.   |                       |            |                      |
+|                                  |            |                     |           |                    | 2)      |                       |            |                      |
++----------------------------------+------------+---------------------+-----------+--------------------+---------+-----------------------+------------+----------------------+
+*(1) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/smartconnect_v1_0/doc/smartconnect_v1_0_changelog.txt
+*(2) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/smartconnect_v1_0/doc/smartconnect_v1_0_changelog.txt
+*(3) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/proc_sys_reset_v5_0/doc/proc_sys_reset_v5_0_changelog.txt
+*(4) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/zynq_ultra_ps_e_v3_5/doc/zynq_ultra_ps_e_v3_5_changelog.txt
+*(5) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_exit_v1_0/doc/sc_exit_v1_0_changelog.txt
+*(6) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_sc2axi_v1_0/doc/sc_sc2axi_v1_0_changelog.txt
+*(7) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/proc_sys_reset_v5_0/doc/proc_sys_reset_v5_0_changelog.txt
+*(8) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_axi2sc_v1_0/doc/sc_axi2sc_v1_0_changelog.txt
+*(9) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_mmu_v1_0/doc/sc_mmu_v1_0_changelog.txt
+*(10) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_si_converter_v1_0/doc/sc_si_converter_v1_0_changelog.txt
+*(11) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_transaction_regulator_v1_0/doc/sc_transaction_regulator_v1_0_changelog.txt
+*(12) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_node_v1_0/doc/sc_node_v1_0_changelog.txt
+*(13) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_node_v1_0/doc/sc_node_v1_0_changelog.txt
+*(14) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_node_v1_0/doc/sc_node_v1_0_changelog.txt
+*(15) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_node_v1_0/doc/sc_node_v1_0_changelog.txt
+*(16) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_node_v1_0/doc/sc_node_v1_0_changelog.txt
+*(17) c:/Xilinx/2026.2/Vivado/data/ip/xilinx/sc_ultralite_v1_0/doc/sc_ultralite_v1_0_changelog.txt
+
+
