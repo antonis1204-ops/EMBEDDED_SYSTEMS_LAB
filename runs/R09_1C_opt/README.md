@@ -23,3 +23,10 @@
 - MD5 του `impl_1\design_1_wrapper.bit`: `46F3C2CB6A0FC154F06F51624DF10053`.
 
 Συνεχίζεται με Export Hardware (`gan_opt.xsa`), platform, applications `-O2`/`-O3`, τα αρχεία για το Jupyter (`gan_b8.*`) και τα runs.
+
+## Αρχεία για το Jupyter
+- `C:\Labs\askhsh6_ws\jupyter\gan_b8.bit` (MD5 `46F3C2CB6A0FC154F06F51624DF10053`, = `impl_1\design_1_wrapper.bit`) και `gan_b8.hwh`
+  (= `gan_opt_hw.gen\sources_1\bd\design_1\hw_handoff\design_1.hwh`, 23:13:56, μετά το Upgrade).
+- `gan_opt.xsa` (23:57:41) → `gan_opt_platform` (Build 00:05, logs χωρίς error· το `gan_opt.bit` της πλατφόρμας έχει το ίδιο MD5)
+  → `gan_opt_app` (`-O2`, build `-O2 -g3`) και `gan_opt_O3` (`-O3`, build `-O3 -g3`), με τα αρχεία του `designs\sw` και τον driver
+  του gan_D4.
