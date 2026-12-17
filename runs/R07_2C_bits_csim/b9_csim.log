@@ -1,0 +1,11 @@
+INFO: [SIM 2] *************** CSIM start ***************
+   Compiling ../../../../../../designs/b9/tb/tb_network.cpp in debug mode
+   Compiling ../../../../../../designs/b9/src/network.cpp in debug mode
+   Generating csim.exe
+BITS = 9, LUT size = 2048, images = 20
+Max pixel error (0..255) : 17
+MSE (0..255)             : 1.333
+PSNR (generated pixels)  : 46.88 dB
+TEST PASSED
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************
