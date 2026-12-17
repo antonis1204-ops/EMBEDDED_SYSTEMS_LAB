@@ -1,0 +1,118 @@
+  **** HLS Build v2026.2 6713330
+INFO: [HLS 200-2005] Using work_dir C:/Labs/askhsh6_ws/gan_base/forward_propagation 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Labs/askhsh6_ws/gan_base/forward_propagation/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Labs/askhsh6_ws/gan_base/forward_propagation'.
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../designs/base/src/network.cpp' from hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file 'C:/Labs/askhsh6_ws/designs/base/src/network.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../designs/base/src/network.h' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Labs/askhsh6_ws/designs/base/src/network.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=../designs/base/tb/software_weight_definitions.h' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh6_ws/designs/base/tb/software_weight_definitions.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=../designs/base/tb/sw_reference.h' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh6_ws/designs/base/tb/sw_reference.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=../designs/base/tb/tb_network.cpp' from hls_config.cfg(11)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh6_ws/designs/base/tb/tb_network.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Labs/EMBEDDED_SYSTEMS_LAB/Source_codes/data/data.txt' from hls_config.cfg(12)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/EMBEDDED_SYSTEMS_LAB/Source_codes/data/data.txt' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=forward_propagation' from hls_config.cfg(6)
+INFO: [HLS 200-1465] Applying config ini 'part=xczu3eg-sfvc784-2-e' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu3eg-sfvc784-2-e'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from hls_config.cfg(13)
+INFO: [ASSGN 200-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(4)
+INFO: [HLS 200-1465] Applying config ini 'syn.array_partition.throughput_driven=off' from hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying config ini 'syn.compile.pipeline_loops=0' from hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying config ini 'syn.interface.m_axi_alignment_byte_size=16' from hls_config.cfg(17)
+INFO: [HLS 200-1465] Applying config ini 'syn.interface.m_axi_max_widen_bitwidth=128' from hls_config.cfg(16)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Labs/askhsh6_ws/gan_base/forward_propagation/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 2 seconds. CPU system time: 1 seconds. Elapsed time: 8.926 seconds; current allocated memory: 116.984 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file '../designs/base/src/network.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 30.023 seconds; current allocated memory: 119.910 MB.
+INFO: [HLS 200-1995] There were 2,984 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 536 instructions in the design after the 'Unroll/Inline' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 318 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-178] Inlining function 'relu_hw(ap_fixed<17, 9, (ap_q_mode)0, (ap_o_mode)3, 0>)' into 'forward_propagation(float const*, float*)' (../designs/base/src/network.cpp:36:0)
+INFO: [HLS 214-178] Inlining function 'tanh_hw(ap_fixed<17, 9, (ap_q_mode)0, (ap_o_mode)3, 0>)' into 'forward_propagation(float const*, float*)' (../designs/base/src/network.cpp:36:0)
+INFO: [HLS 200-1995] There were 296 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 261 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 263 instructions in the design after the 'Array/Struct' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 263 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 263 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 263 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 291 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 291 instructions in the design after the 'Performance' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 287 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 287 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 287 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-115] Multiple burst reads of length 98 and bit width 128 has been inferred on bundle 'gmem'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (../designs/base/src/network.cpp:49:2)
+INFO: [HLS 214-115] Multiple burst writes of length 98 and bit width 128 has been inferred on bundle 'gmem'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (../designs/base/src/network.cpp:78:2)
+INFO: [HLS 200-1995] There were 289 instructions in the design after the 'HW Transforms' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 315 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 3 seconds. CPU system time: 0 seconds. Elapsed time: 25.457 seconds; current allocated memory: 123.371 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.006 seconds; current allocated memory: 123.371 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.055 seconds; current allocated memory: 130.375 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+WARNING: [SYNCHK 200-23] ../designs/base/src/network.cpp:50: variable-indexed range selection may cause suboptimal QoR.
+INFO: [SYNCHK 200-10] 0 error(s), 1 warning(s).
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.13 seconds; current allocated memory: 133.414 MB.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (../designs/base/src/network.cpp:50:13) to (../designs/base/src/network.cpp:49:2) in function 'forward_propagation'... converting 9 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (../designs/base/src/network.cpp:55:29) to (../designs/base/src/network.cpp:55:20) in function 'forward_propagation'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (../designs/base/src/network.cpp:22:50) to (../designs/base/src/network.cpp:84:8) in function 'forward_propagation'... converting 6 basic blocks.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.241 seconds; current allocated memory: 155.387 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.397 seconds; current allocated memory: 155.418 MB.
+INFO: [HLS 200-2255] Checking Wire Delay Status: Wire Delay Mode is ON
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'forward_propagation' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'forward_propagation' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.303 seconds; current allocated memory: 156.371 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.143 seconds; current allocated memory: 157.555 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'forward_propagation' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'forward_propagation/gmem' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'forward_propagation/x' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'forward_propagation/y' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'forward_propagation' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'x', 'y' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Generating core module 'bitselect_1ns_54ns_6ns_1_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'ctlz_17_17_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fpext_32ns_64_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_16ns_10s_26_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_17s_10s_27_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_9s_10s_19_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_10_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_3_10_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'forward_propagation'.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_W1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_W2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_W3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_tanh_vals_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'forward_propagation_xbuf_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'forward_propagation_layer_1_out_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'forward_propagation_layer_2_out_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.136 seconds; current allocated memory: 166.859 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/verilog/forward_propagation.v" into library work (VERI-1482)
+INFO: analyzing module forward_propagation (VERI-9002)
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.282 seconds; current allocated memory: 174.219 MB.
+INFO: [HLS 200-1603] Design has inferred MAXI bursts, see Vitis HLS GUI synthesis summary report for detailed information.
+INFO: [HLS 200-2225] Wrote inferred directives to file C:/Labs/askhsh6_ws/gan_base/forward_propagation/hls/syn/inferred_directives.ini
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 2 seconds. CPU system time: 1 seconds. Elapsed time: 1.836 seconds; current allocated memory: 180.480 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for forward_propagation.
+INFO: [VLOG 209-307] Generating Verilog RTL for forward_propagation.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 136.99 MHz
+INFO: [HLS 200-112] Total CPU user time: 9 seconds. Total CPU system time: 3 seconds. Total elapsed time: 70.004 seconds; peak allocated memory: 180.578 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 1m 15s

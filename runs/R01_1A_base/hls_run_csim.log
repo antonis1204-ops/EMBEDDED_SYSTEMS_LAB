@@ -1,0 +1,75 @@
+  **** HLS Build v2026.2 6713330
+INFO: [HLS 200-2005] Using work_dir C:/Labs/askhsh6_ws/gan_base/forward_propagation 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Labs/askhsh6_ws/gan_base/forward_propagation/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Labs/askhsh6_ws/gan_base/forward_propagation'.
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../designs/base/src/network.cpp' from hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file 'C:/Labs/askhsh6_ws/designs/base/src/network.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../designs/base/src/network.h' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Labs/askhsh6_ws/designs/base/src/network.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=../designs/base/tb/software_weight_definitions.h' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh6_ws/designs/base/tb/software_weight_definitions.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=../designs/base/tb/sw_reference.h' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh6_ws/designs/base/tb/sw_reference.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=../designs/base/tb/tb_network.cpp' from hls_config.cfg(11)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh6_ws/designs/base/tb/tb_network.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Labs/EMBEDDED_SYSTEMS_LAB/Source_codes/data/data.txt' from hls_config.cfg(12)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/EMBEDDED_SYSTEMS_LAB/Source_codes/data/data.txt' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=forward_propagation' from hls_config.cfg(6)
+INFO: [HLS 200-1465] Applying config ini 'part=xczu3eg-sfvc784-2-e' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu3eg-sfvc784-2-e'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from hls_config.cfg(13)
+INFO: [ASSGN 200-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(4)
+INFO: [HLS 200-1465] Applying config ini 'syn.array_partition.throughput_driven=off' from hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying config ini 'syn.compile.pipeline_loops=0' from hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying config ini 'syn.interface.m_axi_alignment_byte_size=16' from hls_config.cfg(17)
+INFO: [HLS 200-1465] Applying config ini 'syn.interface.m_axi_max_widen_bitwidth=128' from hls_config.cfg(16)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Labs/askhsh6_ws/gan_base/forward_propagation/vitis-comp.json
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [HLS 200-2191] C-Simulation will use clang-16 as the compiler
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../../designs/base/tb/tb_network.cpp in debug mode
+   Compiling ../../../../../designs/base/src/network.cpp in debug mode
+   Generating csim.exe
+In file included from ../../../../../designs/base/tb/tb_network.cpp:12:
+In file included from ../../../../../designs/base/tb/../src/network.h:9:
+In file included from C:/Xilinx/2026.2/Vitis/include\ap_fixed.h:9:
+In file included from C:/Xilinx/2026.2/Vitis/include\etc/ap_common.h:668:
+In file included from C:/Xilinx/2026.2/Vitis/include\etc/ap_private.h:68:
+In file included from C:/Xilinx/2026.2/Vitis/include\hls_half.h:26:
+In file included from C:/Xilinx/2026.2/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/2026.2/Vitis/include\hls_fpo.h:140:
+In file included from C:/Xilinx/2026.2/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/2026.2/Vitis/include\gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/2026.2/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../../designs/base/src/network.cpp:1:
+In file included from ../../../../../designs/base/src/network.h:9:
+In file included from C:/Xilinx/2026.2/Vitis/include\ap_fixed.h:9:
+In file included from C:/Xilinx/2026.2/Vitis/include\etc/ap_common.h:668:
+In file included from C:/Xilinx/2026.2/Vitis/include\etc/ap_private.h:68:
+In file included from C:/Xilinx/2026.2/Vitis/include\hls_half.h:26:
+In file included from C:/Xilinx/2026.2/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/2026.2/Vitis/include\hls_fpo.h:140:
+In file included from C:/Xilinx/2026.2/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/2026.2/Vitis/include\gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/2026.2/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+BITS = 8, LUT size = 1024, images = 20
+Max pixel error (0..255) : 50
+MSE (0..255)             : 9.313
+PSNR (generated pixels)  : 38.44 dB
+TEST PASSED
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 2 seconds. Total elapsed time: 19.508 seconds; peak allocated memory: 117.461 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 24s
