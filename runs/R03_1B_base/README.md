@@ -17,4 +17,20 @@
   (1.16%), DSPs 3 (0.83%).
 - MD5 του `impl_1\design_1_wrapper.bit`: `5A7AFFCFBC333B3D1225B4B70CB15F91`.
 
-Συνεχίζεται με Export Hardware, platform, application `-O2` και το run στην πλακέτα.
+## Export Hardware, platform, application (Vitis)
+- Export Hardware με bitstream: `C:\Labs\askhsh6_ws\vivado\gan_base_hw\gan_base.xsa` (23:12)· το `gan_base.bit` μέσα στο xsa έχει
+  ίδιο MD5 με το `impl_1\design_1_wrapper.bit`.
+- Platform `gan_base_platform` (standalone, psu_cortexa53_0, 64-bit, gcc, boot artifacts), Build 23:29–23:33· στα
+  `standalone_psu_cortexa53_0_build.log` και `zynqmp_fsbl_build.log` καμία γραμμή error. Το `hw\sdt\gan_base.bit` της πλατφόρμας
+  έχει το ίδιο MD5 (`5A7AFFCF…`).
+- `xparameters_excerpt.txt`: `XPAR_FORWARD_PROPAGATION_0_BASEADDR 0xa0000000`, `XPAR_CPU_CORE_CLOCK_FREQ_HZ 1199999756`,
+  `COUNTS_PER_SECOND` = `XSLEEPTIMER_FREQ` = `XPAR_CPU_TIMESTAMP_CLK_FREQ 33333328` (ίδια με την 5η). Άρα τα «ticks» του `main.cpp`
+  είναι 33.33 MHz· οι κύκλοι του PL στα 100 MHz βγαίνουν από τα μs (μs × 100).
+- Application `gan_base_app` στο `gan_base_platform`, «Copy sources to component»: `designs\sw\{main.cpp, dataset.h,
+  sw_reference.h, software_weight_definitions.h}` (ίδια byte προς byte με το `Source_codes/sw/src`) και
+  `gan_base\forward_propagation\hls\impl\ip\drivers\forward_propagation_v1_0\src\xforward_propagation_hw.h`. «Application –
+  Platform Build Dependency»: «Only build application», Workspace Preference.
+- `UserConfig.cmake`: `set(USER_COMPILE_OPTIMIZATION_LEVEL "-O2")`, `-g3`. Build 23:39 (`build.log`): «Compiler Flags: … -O2 -g3»,
+  `gan_base_app.elf` text 1666936, data 134620, bss 3159028· ο driver μπήκε στη μεταγλώττιση (`.ninja_deps`).
+
+Συνεχίζεται με το run στην πλακέτα (JTAG), στο τέλος.
