@@ -1,0 +1,39 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
+| Date         : Fri Dec 18 01:26:01 2026
+| Host         : DESKTOP-6SC9MB8 running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 2 -file C:/Labs/askhsh6_ws/tmp_hier/hier_util.rpt
+| Design       : design_1_forward_propagation_0_0
+| Device       : xczu3eg-sfvc784-2-e
+| Speed File   : -2
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------------------------------------+----------------------------------------------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+|                        Instance                        |                                            Module                                            | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | URAM | DSP Blocks |
++--------------------------------------------------------+----------------------------------------------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+| design_1_forward_propagation_0_0                       |                                                                                        (top) |      12649 |      12282 |      86 |  281 | 4943 |      2 |      2 |    0 |        190 |
+|   (design_1_forward_propagation_0_0)                   |                                                                                        (top) |          0 |          0 |       0 |    0 |    0 |      0 |      0 |    0 |          0 |
+|   inst                                                 |                                         design_1_forward_propagation_0_0_forward_propagation |      12649 |      12282 |      86 |  281 | 4943 |      2 |      2 |    0 |        190 |
+|     (inst)                                             |                                         design_1_forward_propagation_0_0_forward_propagation |          0 |          0 |       0 |    0 |  627 |      0 |      0 |    0 |          0 |
+|     control_s_axi_U                                    |                           design_1_forward_propagation_0_0_forward_propagation_control_s_axi |        163 |        163 |       0 |    0 |  181 |      0 |      0 |    0 |          0 |
+|     gmem_m_axi_U                                       |                              design_1_forward_propagation_0_0_forward_propagation_gmem_m_axi |       1345 |       1068 |       6 |  271 | 2017 |      2 |      0 |    0 |          0 |
+|     grp_forward_propagation_Pipeline_layer_1_fu_832    |    design_1_forward_propagation_0_0_forward_propagation_forward_propagation_Pipeline_layer_1 |       3267 |       3267 |       0 |    0 |  526 |      0 |      1 |    0 |         60 |
+|     grp_forward_propagation_Pipeline_layer_2_fu_990    |    design_1_forward_propagation_0_0_forward_propagation_forward_propagation_Pipeline_layer_2 |        897 |        897 |       0 |    0 |  883 |      0 |      0 |    0 |         30 |
+|     grp_forward_propagation_Pipeline_layer_3_fu_1134   |    design_1_forward_propagation_0_0_forward_propagation_forward_propagation_Pipeline_layer_3 |       5065 |       5063 |       0 |    2 |  160 |      0 |      1 |    0 |        100 |
+|     grp_forward_propagation_Pipeline_read_input_fu_821 | design_1_forward_propagation_0_0_forward_propagation_forward_propagation_Pipeline_read_input |       1657 |       1649 |       0 |    8 |  509 |      0 |      0 |    0 |          0 |
+|     xbuf_2_U                                           |                    design_1_forward_propagation_0_0_forward_propagation_xbuf_RAM_AUTO_1R1W_0 |         98 |         78 |      20 |    0 |   10 |      0 |      0 |    0 |          0 |
+|     xbuf_3_U                                           |                    design_1_forward_propagation_0_0_forward_propagation_xbuf_RAM_AUTO_1R1W_1 |         98 |         78 |      20 |    0 |   10 |      0 |      0 |    0 |          0 |
++--------------------------------------------------------+----------------------------------------------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+
+

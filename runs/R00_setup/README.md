@@ -39,3 +39,10 @@ Workspace `C:\Labs\askhsh6_ws` (έξω από το repository). Σε κάθε `d
   χωρίς τις γραμμές σχολίων που πρόσθεσε η F05 (D1: 1, D2: 2, D3: 2, D4: 4 γραμμές). Με `diff` έναντι του `Source_codes`: μόνο
   προσθήκες γραμμών `#pragma HLS` (D1, D2: 5· D3: 10· D4: 16) και στα D3, D4 μία κενή γραμμή μετά τα `ARRAY_PARTITION`· CRLF όπως
   το αρχικό. Όλα τα άλλα αρχεία ίδια.
+
+## Αντίγραφα του κώδικα που χρησιμοποιήθηκε (18/12)
+- `designs/D1_network.cpp` … `designs/D4_network.cpp`: ακριβώς τα `network.cpp` των `C:\Labs\askhsh6_ws\designs\D1`–`D4` (D4 = το
+  τελικό σχέδιο, R05). Έναντι του `Source_codes/hls/src/network.cpp` μόνο προσθήκες: D1 5, D2 5, D3 11, D4 17 γραμμές (οι
+  γραμμές `#pragma HLS` και, στα D3 και D4, μία κενή γραμμή).
+- Τα `b3`–`b10` είναι το `designs\D4` με μόνη αλλαγή `#define GAN_BITS <n>` στο `src\network.h` (R04, R07).
+- Ο host: `designs\sw` = `Source_codes/sw/src` αυτούσιο (ίδιο hash, R03).

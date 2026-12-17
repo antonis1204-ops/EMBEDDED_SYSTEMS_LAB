@@ -17,7 +17,10 @@
 - Το `layer_1_act` δεν φαίνεται ως loop: ξεδιπλώθηκε ολόκληρο (`HLS 214-186 Unrolling loop 'layer_1_act' … completely with a
   factor of 30`), οπότε τα 30 ReLU γίνονται μαζί. Τα εσωτερικά loops των layers ξεδιπλώθηκαν από το PIPELINE (HLS 214-291).
 - Το μεγαλύτερο latency έχει το **layer_3** (201 κύκλοι το module, 199 το loop), με το layer_1 πολύ κοντά (198 / 196): ίδιες
-  επαναλήψεις (196) με II = 1, αλλά μεγαλύτερο iteration latency στο layer_3 (5 έναντι 2: tanh και εγγραφή του `y`).
+  επαναλήψεις (196) με II = 1, αλλά μεγαλύτερο iteration latency στο layer_3 (5 έναντι 2). Ποιες πράξεις προσθέτουν τους 3
+  κύκλους δεν το γράφει το report. Στο Bind Op Report, από τα modules των τριών layers μόνο του layer_3 έχει, εκτός από mul, add,
+  select και συγκρίσεις, και πράξεις ctlz, shl, sub, xor, and, sparsemux· στον κώδικα, μετά το άθροισμα του layer_3 υπάρχουν η
+  `tanh_hw` και το `.to_float()`.
 - Όλα τα loops έχουν Pipelined = yes και `Final II = 1` (HLS 200-1470). Η συνάρτηση συνολικά δεν είναι pipelined (Pipeline =
   no, interval = latency + 1): μια νέα κλήση ξεκινά μόνο αφού τελειώσει η προηγούμενη.
 

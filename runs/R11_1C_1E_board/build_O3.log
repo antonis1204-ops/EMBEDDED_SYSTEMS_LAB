@@ -1,0 +1,40 @@
+Command: cmd.exe /C set CC= && set CXX= && empyro.bat build_app -s c:\Labs\askhsh6_ws\gan_opt_O3\src -b c:\Labs\askhsh6_ws\gan_opt_O3\build
+[INFO]: Starting Application build process
+[INFO]: Building BSP
+[INFO]: Copying headers and built archives
+[INFO]: Successfully built BSP. Generated libxil.a, libxilstandalone.a, libxiltimer.a
+[INFO]: Building Application
+[1/2] Archiving C static library C:/Labs/askhsh6_ws/gan_opt_platform/psu_cortexa53_0/standalone_psu_cortexa53_0/bsp/build/libxil.a
+[2/2] ========== BSP Build Information ==========
+
+Compiler PATH: C:/Xilinx/2026.2/Vitis/gnu/aarch64/nt/aarch64-none/bin/aarch64-none-elf-gcc.exe
+
+Compiler FLAGS:  -DSDT  -MMD -MP -specs=C:/Labs/askhsh6_ws/gan_opt_platform/psu_cortexa53_0/standalo
+ne_psu_cortexa53_0/bsp/Xilinx.spec -IC:/Labs/askhsh6_ws/gan_opt_platform/psu_cortexa53_0/standalone_
+psu_cortexa53_0/bsp/include  -O2 -g -Wall -Wextra -fno-tree-loop-distribute-patterns -DNDEBUG
+
+
+===========================================
+** The above flags are BSP level flags. Increase verbosity to see component specific flags **
+===========================================
+[1/3] ==========Application Build Information ==========
+
+Compiler Flags:  -DSDT  -MMD -MP -specs=C:/Labs/askhsh6_ws/gan_opt_platform/export/gan_opt_platform/
+sw/standalone_psu_cortexa53_0/Xilinx.spec -IC:/Labs/askhsh6_ws/gan_opt_platform/export/gan_opt_platf
+orm/sw/standalone_psu_cortexa53_0/include -Wall -Wextra      -O3  -g3     -U__clang__  
+
+Linker Flags:       -Wl,-T -Wl,"C:/Labs/askhsh6_ws/gan_opt_O3/src/lscript.ld" -L"C:/Labs/askhsh6_ws/
+gan_opt_O3/src/" -L"C:/Labs/askhsh6_ws/gan_opt_platform/export/gan_opt_platform/sw/standalone_psu_co
+
+rtexa53_0/lib/" -L"/" -Wl,--start-group,-lxilstandalone,-lxiltimer,-lxil,-lgcc,-lc,-lstdc++ -Wl,--en
+
+d-group
+
+
+===========================================
+[2/3] Building CXX object CMakeFiles/gan_opt_O3.elf.dir/C_/Labs/askhsh6_ws/gan_opt_O3/main.cpp.obj
+[3/3] Linking CXX executable gan_opt_O3.elf
+   text	   data	    bss	    dec	    hex	filename
+
+1667656	 134620	3159028	4961304	 4bb418	gan_opt_O3.elf
+

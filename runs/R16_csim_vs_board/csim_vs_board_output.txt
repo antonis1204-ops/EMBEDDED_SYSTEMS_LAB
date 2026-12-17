@@ -1,0 +1,12 @@
+--- 4 bit: runs/R16_csim_vs_board/tb_output_b4.txt
+  idx 10: board (255, 15.459, 14.05)   csim HW vs notebook SW (255, 15.459, 14.05)
+  idx 11: board (249, 14.198, 14.63)   csim HW vs notebook SW (249, 14.198, 14.63)
+  idx 12: board (255, 14.95, 13.53)   csim HW vs notebook SW (255, 14.950, 13.53)
+--- 8 bit: runs/R16_csim_vs_board/tb_output_b8.txt
+  idx 10: board (16, 0.486, 42.68)   csim HW vs notebook SW (16, 0.486, 42.68)
+  idx 11: board (17, 0.534, 42.57)   csim HW vs notebook SW (17, 0.534, 42.57)
+  idx 12: board (13, 0.247, 47.07)   csim HW vs notebook SW (13, 0.247, 47.07)
+--- 10 bit: runs/R16_csim_vs_board/tb_output_b10.txt
+  idx 10: board (5, 0.119, 54.09)   csim HW vs notebook SW (5, 0.119, 54.09)
+  idx 11: board (5, 0.175, 52.56)   csim HW vs notebook SW (5, 0.175, 52.56)
+  idx 12: board (4, 0.112, 53.77)   csim HW vs notebook SW (4, 0.112, 53.77)

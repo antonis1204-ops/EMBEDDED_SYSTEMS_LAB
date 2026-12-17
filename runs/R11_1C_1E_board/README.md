@@ -1,6 +1,6 @@
 # R11 — 1Γ και 1Ε: το τελικό σχέδιο (D4) στην πλακέτα, host -O2 και -O3
 
-- Ημερομηνία: 18/12/2026, ~00:45–00:55. BOOT = JTAG, PROG UART, PuTTY COM8 / 115200. gan_opt_platform (bitstream 2, R09)·
+- Ημερομηνία: 18/12/2026, μετά τα builds του `gan_opt_app` (00:33:52) και του `gan_opt_O3` (00:43:04). BOOT = JTAG, PROG UART, PuTTY COM8 / 115200. gan_opt_platform (bitstream 2, R09)·
   applications `gan_opt_app` (`-O2`) και `gan_opt_O3` (`-O3`), ίδια αρχεία (`designs\sw`, driver του gan_D4), Vitis → Run.
 - Η έξοδος αντιγράφηκε από το παράθυρο του PuTTY από τον φοιτητή (`uart_gan_opt_app_O2.txt`, `uart_gan_opt_O3.txt`, αυτούσια):
   το logging του PuTTY έγραψε μόνο την επικεφαλίδα (στο αποθηκευμένο session `aup-zu3`: `LogType=0`). Η πρώτη έξοδος είναι του

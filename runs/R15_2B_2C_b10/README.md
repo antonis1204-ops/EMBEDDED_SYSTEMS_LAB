@@ -1,6 +1,6 @@
 # R15 — 2Β και 2Γ (10 bit): το notebook στο Jupyter με το bitstream 4
 
-- Ημερομηνία: 18/12/2026, ~01:15. Ίδια διάταξη με το R13. Πριν: Kernel → Shut Down Kernel στο notebook των 4 bit.
+- Ημερομηνία: 18/12/2026, μετά το R13· Download 01:15. Τα `plot_output_b10.ipynb`, `gan_b10.bit`, `gan_b10.hwh` ανέβηκαν στον φάκελο `gan` μετά το R13. Ίδια διάταξη με το R13. Οδηγία του βήματος (δεν ελέγχεται από τα αρχεία): πρώτα το notebook των 4 bit και Kernel → Shut Down Kernel σε αυτό.
   `plot_output_b10.ipynb` (ίδιο με το `plot_output_b8.ipynb` εκτός από `Overlay("gan_b10.bit")`), `gan_b10.bit` και `gan_b10.hwh`
   (bitstream 4, R12). Run All Cells, αποθήκευση, Download (`plot_output_b10.ipynb` εδώ, με τις εξόδους). Έξοδοι και εικόνες με
   `scripts/read_notebook.py`.

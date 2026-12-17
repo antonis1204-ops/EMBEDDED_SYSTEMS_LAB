@@ -1,6 +1,6 @@
 # R14 — 2Β και 2Γ (4 bit): το notebook στο Jupyter με το bitstream 3
 
-- Ημερομηνία: 18/12/2026, ~01:10. Ίδια διάταξη με το R13 (SD boot, φάκελος `gan`). Πριν: Kernel → Shut Down Kernel στο notebook
+- Ημερομηνία: 18/12/2026, μετά το R13· Download 01:16. Ίδια διάταξη με το R13 (SD boot, φάκελος `gan`). Οδηγία του βήματος (δεν ελέγχεται από τα αρχεία): πρώτα Kernel → Shut Down Kernel στο notebook
   των 8 bit. `plot_output_b4.ipynb` (ίδιο με το `plot_output_b8.ipynb` εκτός από `Overlay("gan_b4.bit")`), `gan_b4.bit` και
   `gan_b4.hwh` (bitstream 3, R10). Run All Cells, αποθήκευση, Download (`plot_output_b4.ipynb` εδώ, με τις εξόδους). Έξοδοι και
   εικόνες με `scripts/read_notebook.py`.

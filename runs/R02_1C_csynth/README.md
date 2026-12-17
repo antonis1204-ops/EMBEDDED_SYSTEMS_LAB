@@ -36,8 +36,12 @@
 
 ## Τι δείχνουν τα logs
 - **D1**: το εργαλείο ένωσε (flatten) το εσωτερικό loop με το εξωτερικό στα `layer_1` και `layer_2` (ένα loop 11760 και 1500
-  επαναλήψεων με II = 1). Στο `layer_3` όχι: μετά το εσωτερικό loop υπάρχει κώδικας (tanh, εγγραφή του `y[i]`), άρα το εξωτερικό
-  μένει χωρίς pipeline και ξεκινά 392 φορές το εσωτερικό (57 κύκλοι η καθεμία). Ένα MAC ανά κύκλο: 36063 κύκλοι.
+  επαναλήψεων με II = 1): `HLS 200-2259 Flattening a loop nest with inner loop 'VITIS_LOOP_56_1' … and outer loop 'layer_1' …
+  successfully` και το ίδιο για `VITIS_LOOP_73_2` / `layer_2`. Για το `layer_3` το log δεν γράφει κανένα μήνυμα flatten: το
+  εξωτερικό `layer_3` (χωρίς PIPELINE στο D1) ξεκινά 392 φορές το pipelined εσωτερικό `VITIS_LOOP_84_3` (57 κύκλοι η καθεμία). Η αιτία
+  δεν φαίνεται στο log (διόρθωση 18/12: είχε γραφτεί ως αιτία ο κώδικας μετά το εσωτερικό loop, όμως και το `layer_2` έχει κώδικα
+  μετά το εσωτερικό του loop και ενώθηκε). Κάθε επανάληψη των pipelined εσωτερικών loops κάνει έναν πολλαπλασιασμό και μία
+  πρόσθεση, με II = 1: 36063 κύκλοι.
 - **D2**: το PIPELINE στα εξωτερικά loops ξεδίπλωσε πλήρως τα εσωτερικά (`HLS 214-291 Loop 'VITIS_LOOP_57_1' is marked as complete
   unroll implied by the pipeline pragma`, factor 30, 30, 50). Μετά το εργαλείο **χώρισε μόνο του τους πίνακες των βαρών**:
   `HLS 214-449 Partitioning array 'W1' dimension 2 due to constant index.` (το ίδιο για `W2` και `W3` στη dimension 1) και

@@ -1,10 +1,10 @@
 # R13 — 2Α και 2Γ (8 bit): το notebook στο Jupyter του PYNQ με το bitstream 2
 
-- Ημερομηνία: 18/12/2026, ~01:00. BOOT = SD, USB-C στη «USB 3.0 DRP I», `http://192.168.3.1:9090` (F01 σ.2). Στη συσκευή USB
+- Ημερομηνία: 18/12/2026, Download του εκτελεσμένου notebook 01:01. BOOT = SD, USB-C στη «USB 3.0 DRP I», `http://192.168.3.1:9090` (F01 σ.2). Στη συσκευή USB
   της πλακέτας υπήρχε `delete for mac.txt`· με Windows στον υπολογιστή δεν σβήστηκε (F01 σ.2: σβήνεται μόνο όταν το <OS> είναι το
   λειτουργικό του υπολογιστή) και το Jupyter άνοιξε κανονικά.
 - Φάκελος `gan` στο Jupyter: `plot_output_b8.ipynb`, `data.txt`, `weights_sw.npz`, `gan_b8.bit`, `gan_b8.hwh` (bitstream 2, R09)
-  και τα αρχεία των 4/10 bit. Run → Run All Cells, αποθήκευση, Download του notebook με τις εξόδους (`plot_output_b8.ipynb` εδώ).
+  και τα αρχεία των 4 bit (των 10 bit ανέβηκαν αργότερα, R15). Run → Run All Cells, αποθήκευση, Download του notebook με τις εξόδους (`plot_output_b8.ipynb` εδώ).
 - Notebook (Α7, με `scripts/make_notebooks.py`): το δοσμένο `Source_codes/notebook/plot_output.ipynb` με τρεις αλλαγές:
   `Overlay("gan_b8.bit")`· στο κελί «Quality Metrics» η γραμμή της F05 για όλες τις N = 1000 εικόνες (μόνο το παραγόμενο μισό),
   εγκεκριμένη από τον φοιτητή στις 18/12· το κελί των εικόνων σε `for idx in (10, 11, 12)`. Κανένα νέο σχόλιο.

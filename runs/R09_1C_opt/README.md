@@ -18,8 +18,10 @@
 - 0 CRITICAL WARNING και 0 ERROR σε όλα τα runs.
 - Placed: CLB LUTs 12858 (18.22%), CLB Registers 6374 (4.52%), Block RAM Tile 3 (1.39%), **DSPs 190 (52.78%)**. Η εκτίμηση της
   C synthesis ήταν 130 DSP (R05: 100 στο layer_3, 30 στο layer_2, 0 στους 60 πολλαπλασιασμούς του layer_1, που η HLS έβαλε σε LUT)·
-  190 = 130 + 60, άρα το Vivado έβαλε σε DSP και τους πολλαπλασιασμούς του layer_1 (συμπέρασμα από τους αριθμούς, όχι από report
-  ανά πολλαπλασιαστή).
+  το Vivado έβαλε σε DSP και τους πολλαπλασιασμούς του layer_1. Επαλήθευση (18/12): `report_utilization -hierarchical` στο
+  checkpoint της σύνθεσης του IP (`design_1_forward_propagation_0_0_synth_1/design_1_forward_propagation_0_0.dcp`, άνοιγμα μόνο για
+  ανάγνωση) → `forward_propagation_utilization_hier_synth.rpt`: DSP Blocks `Pipeline_layer_1` 60, `Pipeline_layer_2` 30,
+  `Pipeline_layer_3` 100, `read_input` 0, σύνολο 190.
 - MD5 του `impl_1\design_1_wrapper.bit`: `46F3C2CB6A0FC154F06F51624DF10053`.
 
 Συνεχίζεται με Export Hardware (`gan_opt.xsa`), platform, applications `-O2`/`-O3`, τα αρχεία για το Jupyter (`gan_b8.*`) και τα runs.
