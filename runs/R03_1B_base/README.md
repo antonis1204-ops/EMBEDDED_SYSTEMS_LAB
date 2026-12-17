@@ -33,4 +33,14 @@
 - `UserConfig.cmake`: `set(USER_COMPILE_OPTIMIZATION_LEVEL "-O2")`, `-g3`. Build 23:39 (`build.log`): «Compiler Flags: … -O2 -g3»,
   `gan_base_app.elf` text 1666936, data 134620, bss 3159028· ο driver μπήκε στη μεταγλώττιση (`.ninja_deps`).
 
-Συνεχίζεται με το run στην πλακέτα (JTAG), στο τέλος.
+## Run στην πλακέτα (`uart_O2.txt`, 17/12/2026 ~23:50, gan_base_platform / gan_base_app, -O2)
+- BOOT = JTAG, USB στο PROG UART, PuTTY στη **COM8** (στην 5η ήταν COM7), 115200. Vitis → FLOW → gan_base_app → Run. Η έξοδος
+  αντιγράφηκε από το παράθυρο του PuTTY (Copy All to Clipboard), γιατί το logging δεν είχε ενεργοποιηθεί.
+- `Hardware time / image :    23732.0 ticks  (  711.96 us)` → **71196 κύκλοι** στα 100 MHz (μs × 100). Estimation της 1Α (R01):
+  70995 κύκλοι = 709.95 μs· η πλακέτα +201 κύκλοι (+2.01 μs, +0.28%).
+- `Software time / image :     8062.4 ticks  (  241.87 us)` (ARM, -O2). `Speed-Up : 0.340` (< 1: το HW χωρίς optimization είναι
+  1/0.340 = 2.94 φορές πιο αργό από τον ARM). Έλεγχος: 23732.0 / 33333328 s = 711.96 μs, 8062.4 / 23732.0 = 0.340.
+- Ποιότητα στις 1000 εικόνες (παραγόμενο μισό): max error 57, PSNR 38.17 dB· idx 10: 16 / 39.67 dB, idx 11: 17 / 39.56 dB,
+  idx 12: 13 / 44.05 dB. Ίδια με την πρόβλεψη της F05 με μοντέλο C (ΣΗΜΕΙΩΣΕΙΣ §7).
+- `PMU-FW is not running, certain applications may not be supported.`: μήνυμα του FSBL στην εκκίνηση μέσω JTAG, όπως στην 5η·
+  το run ολοκληρώθηκε (`Done.`).
