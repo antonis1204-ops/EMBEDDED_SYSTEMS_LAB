@@ -1,0 +1,441 @@
+  **** HLS Build v2026.2 6713330
+INFO: [HLS 200-2005] Using work_dir C:/Labs/askhsh6_ws/cli/D4/forward_propagation 
+INFO: [HLS 200-2006] Changing directory to C:/Labs/askhsh6_ws/cli/D4
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Labs/askhsh6_ws/cli/D4/forward_propagation/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Labs/askhsh6_ws/cli/D4/forward_propagation'.
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Labs/askhsh6_ws/designs/D4/src/network.cpp' from hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file 'C:/Labs/askhsh6_ws/designs/D4/src/network.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Labs/askhsh6_ws/designs/D4/src/network.h' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Labs/askhsh6_ws/designs/D4/src/network.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Labs/askhsh6_ws/designs/D4/tb/software_weight_definitions.h' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh6_ws/designs/D4/tb/software_weight_definitions.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Labs/askhsh6_ws/designs/D4/tb/sw_reference.h' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh6_ws/designs/D4/tb/sw_reference.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Labs/askhsh6_ws/designs/D4/tb/tb_network.cpp' from hls_config.cfg(11)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh6_ws/designs/D4/tb/tb_network.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Labs/EMBEDDED_SYSTEMS_LAB/Source_codes/data/data.txt' from hls_config.cfg(12)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/EMBEDDED_SYSTEMS_LAB/Source_codes/data/data.txt' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=forward_propagation' from hls_config.cfg(6)
+INFO: [HLS 200-1465] Applying config ini 'part=xczu3eg-sfvc784-2-e' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu3eg-sfvc784-2-e'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from hls_config.cfg(13)
+INFO: [ASSGN 200-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(4)
+INFO: [HLS 200-1465] Applying config ini 'syn.array_partition.throughput_driven=off' from hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying config ini 'syn.compile.pipeline_loops=0' from hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying config ini 'syn.interface.m_axi_alignment_byte_size=16' from hls_config.cfg(17)
+INFO: [HLS 200-1465] Applying config ini 'syn.interface.m_axi_max_widen_bitwidth=128' from hls_config.cfg(16)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Labs/askhsh6_ws/cli/D4/forward_propagation/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 2 seconds. CPU system time: 2 seconds. Elapsed time: 10.651 seconds; current allocated memory: 118.277 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file 'C:/Labs/askhsh6_ws/designs/D4/src/network.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 24.334 seconds; current allocated memory: 121.430 MB.
+INFO: [HLS 200-1995] There were 2,992 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_97_3' is marked as complete unroll implied by the pipeline pragma (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:97:20)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_85_2' is marked as complete unroll implied by the pipeline pragma (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:85:20)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_68_1' is marked as complete unroll implied by the pipeline pragma (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:68:20)
+INFO: [HLS 214-188] Unrolling loop 'layer_3' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:93:2) in function 'forward_propagation' partially with a factor of 2 (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:36:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_97_3' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:97:20) in function 'forward_propagation' completely with a factor of 50 (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:36:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_85_2' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:85:20) in function 'forward_propagation' completely with a factor of 30 (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:36:0)
+INFO: [HLS 214-186] Unrolling loop 'layer_1_act' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:76:2) in function 'forward_propagation' completely with a factor of 30 (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:36:0)
+INFO: [HLS 214-188] Unrolling loop 'layer_1' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:65:2) in function 'forward_propagation' partially with a factor of 2 (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:36:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_68_1' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:68:20) in function 'forward_propagation' completely with a factor of 30 (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:36:0)
+INFO: [HLS 214-188] Unrolling loop 'read_input' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:58:2) in function 'forward_propagation' partially with a factor of 4 (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:36:0)
+INFO: [HLS 200-1995] There were 12,399 instructions in the design after the 'Unroll/Inline' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 4,711 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-178] Inlining function 'tanh_hw(ap_fixed<17, 9, (ap_q_mode)0, (ap_o_mode)3, 0>)' into 'forward_propagation(float const*, float*)' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:36:0)
+INFO: [HLS 200-1995] There were 4,586 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 4,548 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+WARNING: [HLS 214-510] Ignoring array_partition pragma/directive on variable 'layer_1_out' because the variable is dead code (not used). (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:51:1)
+INFO: [HLS 214-248] Applying array_partition to 'W3': Complete partitioning on dimension 1. Cyclic partitioning with factor 2 on dimension 2. (C:/Labs/askhsh6_ws/designs/D4/src/weight_definitions.h:429:0)
+INFO: [HLS 214-248] Applying array_partition to 'W1': Cyclic partitioning with factor 2 on dimension 1. Complete partitioning on dimension 2. (C:/Labs/askhsh6_ws/designs/D4/src/weight_definitions.h:1:0)
+INFO: [HLS 214-248] Applying array_partition to 'W2': Complete partitioning on dimension 1. (C:/Labs/askhsh6_ws/designs/D4/src/weight_definitions.h:396:0)
+INFO: [HLS 214-248] Applying array_partition to 'xbuf': Cyclic partitioning with factor 4 on dimension 1. (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:44:17)
+INFO: [HLS 214-248] Applying array_partition to 'layer_2_out': Complete partitioning on dimension 1. (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:46:19)
+INFO: [HLS 200-1995] There were 20,120 instructions in the design after the 'Array/Struct' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 4,907 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 4,907 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 4,907 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 5,041 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 5,033 instructions in the design after the 'Performance' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-364] Automatically inlining function 'relu_hw(ap_fixed<17, 9, (ap_q_mode)0, (ap_o_mode)3, 0>)' to improve effectiveness of pipeline pragma in function 'forward_propagation(float const*, float*)' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:89:20)
+INFO: [HLS 200-1995] There were 4,920 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 4,914 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 4,912 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-115] Multiple burst reads of length 98 and bit width 128 in loop 'read_input'(C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:58:2) has been inferred on bundle 'gmem'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:58:2)
+INFO: [HLS 214-115] Multiple burst writes of length 98 and bit width 128 has been inferred on bundle 'gmem'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:93:2)
+INFO: [HLS 200-1995] There were 4,914 instructions in the design after the 'HW Transforms' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 4,897 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 50 seconds. CPU system time: 0 seconds. Elapsed time: 73.739 seconds; current allocated memory: 146.770 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.002 seconds; current allocated memory: 146.770 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.568 seconds; current allocated memory: 161.031 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [XFORM 203-602] Inlining function 'relu_hw' into 'forward_propagation' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:78) automatically.
+WARNING: [SYNCHK 200-23] C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:61: variable-indexed range selection may cause suboptimal QoR.
+INFO: [SYNCHK 200-10] 0 error(s), 1 warning(s).
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.322 seconds; current allocated memory: 162.680 MB.
+INFO: [XFORM 203-602] Inlining function 'relu_hw' into 'forward_propagation' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:78) automatically.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:59:1) to (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:58:2) in function 'forward_propagation'... converting 33 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:94:1) to (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:101:8) in function 'forward_propagation'... converting 11 basic blocks.
+INFO: [XFORM 203-11] Balancing expressions in function 'forward_propagation' (C:/Labs/askhsh6_ws/designs/D4/src/network.cpp:17:2)...511 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 1.537 seconds; current allocated memory: 193.531 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 1.942 seconds; current allocated memory: 227.465 MB.
+INFO: [HLS 200-2255] Checking Wire Delay Status: Wire Delay Mode is ON
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'forward_propagation' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'forward_propagation_Pipeline_read_input' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'read_input'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 5, loop 'read_input'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.389 seconds; current allocated memory: 233.699 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.098 seconds; current allocated memory: 235.031 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'forward_propagation_Pipeline_layer_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'layer_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'layer_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.855 seconds; current allocated memory: 241.125 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.508 seconds; current allocated memory: 241.266 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'forward_propagation_Pipeline_layer_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'layer_2'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'layer_2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.924 seconds; current allocated memory: 246.473 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.466 seconds; current allocated memory: 246.547 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'forward_propagation_Pipeline_layer_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'layer_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 5, loop 'layer_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 1.255 seconds; current allocated memory: 258.539 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.488 seconds; current allocated memory: 258.789 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'forward_propagation' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.527 seconds; current allocated memory: 258.879 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.125 seconds; current allocated memory: 258.941 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'forward_propagation_Pipeline_read_input' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'forward_propagation_Pipeline_read_input' pipeline 'read_input' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_read_input/m_axi_gmem_0_ARUSER' to 0.
+INFO: [RTGEN 206-100] Generating core module 'bitselect_1ns_54ns_6ns_1_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fpext_32ns_64_2_no_dsp_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_3_10_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'forward_propagation_Pipeline_read_input'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.365 seconds; current allocated memory: 261.121 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/verilog/forward_propagation_forward_propagation_Pipeline_read_input.v" into library work (VERI-1482)
+INFO: analyzing module forward_propagation_forward_propagation_Pipeline_read_input (VERI-9002)
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'forward_propagation_Pipeline_layer_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'forward_propagation_Pipeline_layer_1' pipeline 'layer_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mul_7s_10s_17_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_8s_10s_18_1_1': 36 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_9s_10s_19_1_1': 23 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'forward_propagation_Pipeline_layer_1'.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_8_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_9_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_10_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_11_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_12_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_13_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_14_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_15_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_16_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_17_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_18_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_19_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_20_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_21_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_22_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_23_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_24_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_25_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_26_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_27_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_28_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_0_29_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_8_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_9_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_10_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_11_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_12_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_13_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_14_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_15_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_16_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_17_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_18_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_19_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_20_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_21_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_22_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_23_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_24_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_25_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_26_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_27_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_28_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_1_W1_1_29_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 4.872 seconds; current allocated memory: 277.066 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/verilog/forward_propagation_forward_propagation_Pipeline_layer_1.v" into library work (VERI-1482)
+INFO: analyzing module forward_propagation_forward_propagation_Pipeline_layer_1 (VERI-9002)
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'forward_propagation_Pipeline_layer_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'forward_propagation_Pipeline_layer_2' pipeline 'layer_2' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mul_16ns_10s_26_1_1': 11 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_16ns_7s_23_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_16ns_9s_25_1_1': 15 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'forward_propagation_Pipeline_layer_2'.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_2_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_3_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_4_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_5_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_6_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_7_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_8_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_9_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_10_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_11_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_12_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_13_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_14_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_15_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_16_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_17_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_18_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_19_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_20_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_21_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_22_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_23_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_24_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_25_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_26_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_27_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_28_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_2_W2_29_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 2.055 seconds; current allocated memory: 298.945 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/verilog/forward_propagation_forward_propagation_Pipeline_layer_2.v" into library work (VERI-1482)
+INFO: analyzing module forward_propagation_forward_propagation_Pipeline_layer_2 (VERI-9002)
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'forward_propagation_Pipeline_layer_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'forward_propagation_Pipeline_layer_3' pipeline 'layer_3' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_AWUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'forward_propagation_Pipeline_layer_3/m_axi_gmem_0_BREADY' to 0.
+INFO: [RTGEN 206-100] Generating core module 'ctlz_17_17_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_17s_10s_27_1_1': 37 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_17s_8s_25_1_1': 3 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_17s_9s_26_1_1': 60 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_10_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'forward_propagation_Pipeline_layer_3'.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_0_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_1_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_2_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_3_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_4_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_5_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_6_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_7_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_8_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_9_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_10_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_11_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_12_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_13_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_14_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_15_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_16_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_17_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_18_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_19_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_20_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_21_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_22_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_23_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_24_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_25_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_26_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_27_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_28_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_29_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_30_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_31_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_32_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_33_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_34_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_35_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_36_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_37_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_38_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_39_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_40_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_41_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_42_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_43_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_44_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_45_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_46_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_47_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_48_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_49_0_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-2168] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_tanh_vals_ROM_AUTO_1R' using auto ROMs with 2 copies to ensure enough ports to satisfy II or latency constraints.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_0_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_1_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_2_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_3_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_4_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_5_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_6_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_7_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_8_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_9_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_10_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_11_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_12_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_13_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_14_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_15_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_16_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_17_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_18_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_19_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_20_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_21_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_22_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_23_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_24_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_25_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_26_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_27_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_28_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_29_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_30_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_31_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_32_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_33_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_34_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_35_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_36_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_37_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_38_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_39_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_40_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_41_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_42_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_43_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_44_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_45_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_46_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_47_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_48_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'forward_propagation_forward_propagation_Pipeline_layer_3_W3_49_1_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 8.037 seconds; current allocated memory: 320.211 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/verilog/forward_propagation_forward_propagation_Pipeline_layer_3.v" into library work (VERI-1482)
+INFO: analyzing module forward_propagation_forward_propagation_Pipeline_layer_3 (VERI-9002)
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'forward_propagation' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'forward_propagation/gmem' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'forward_propagation/x' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'forward_propagation/y' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'forward_propagation' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'x', 'y' and 'return' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'forward_propagation'.
+INFO: [RTMG 210-278] Implementing memory 'forward_propagation_xbuf_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 2.211 seconds; current allocated memory: 350.688 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/verilog/forward_propagation.v" into library work (VERI-1482)
+INFO: analyzing module forward_propagation (VERI-9002)
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 2 seconds. Elapsed time: 7.318 seconds; current allocated memory: 354.172 MB.
+INFO: [HLS 200-1603] Design has inferred MAXI bursts and missed bursts, see Vitis HLS GUI synthesis summary report for detailed information.
+INFO: [HLS 200-2225] Wrote inferred directives to file C:/Labs/askhsh6_ws/cli/D4/forward_propagation/hls/syn/inferred_directives.ini
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 3.015 seconds; current allocated memory: 364.391 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for forward_propagation.
+INFO: [VLOG 209-307] Generating Verilog RTL for forward_propagation.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 136.99 MHz
+INFO: [HLS 200-112] Total CPU user time: 68 seconds. Total CPU system time: 5 seconds. Total elapsed time: 146.869 seconds; peak allocated memory: 364.488 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 2m 35s
