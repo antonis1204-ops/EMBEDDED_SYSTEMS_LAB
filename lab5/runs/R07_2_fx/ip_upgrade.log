@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
+| Date         : Sat Dec 12 00:31:19 2026
+| Host         : DESKTOP-6SC9MB8 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xczu3eg-sfvc784-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_calcDistancesHW_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_calcDistancesHW_0_0 (xilinx.com:hls:calcDistancesHW:1.0) from (Rev. 2114912916) to (Rev. 2114913023)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.2 (win64) Build 6713330 Sat Nov 07 01:26:36 MST 2026
+| Date         : Fri Dec 11 23:08:04 2026
+| Host         : DESKTOP-6SC9MB8 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xczu3eg-sfvc784-2-e
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_calcDistancesHW_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_calcDistancesHW_0_0 (xilinx.com:hls:calcDistancesHW:1.0) from (Rev. 2114912810) to (Rev. 2114912916)
+

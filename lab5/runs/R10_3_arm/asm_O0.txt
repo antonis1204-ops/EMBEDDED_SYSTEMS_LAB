@@ -1,0 +1,68 @@
+
+C:/Labs/askhsh5_ws/knn_fx_app/build/knn_fx_app.elf:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000000c18 <_ZL13calcDistancesPKfPf>:
+     c18:	stp	x29, x30, [sp, #-64]!
+     c1c:	mov	x29, sp
+     c20:	str	x19, [sp, #16]
+     c24:	str	x0, [sp, #40]
+     c28:	str	x1, [sp, #32]
+     c2c:	str	wzr, [sp, #60]
+     c30:	b	cdc <_ZL13calcDistancesPKfPf+0xc4>
+     c34:	str	wzr, [sp, #56]
+     c38:	str	wzr, [sp, #48]
+     c3c:	str	wzr, [sp, #52]
+     c40:	b	ca4 <_ZL13calcDistancesPKfPf+0x8c>
+     c44:	ldrsw	x0, [sp, #52]
+     c48:	lsl	x0, x0, #2
+     c4c:	ldr	x1, [sp, #40]
+     c50:	add	x0, x1, x0
+     c54:	ldr	s30, [x0]
+     c58:	ldr	w0, [sp, #60]
+     c5c:	lsl	w1, w0, #5
+     c60:	ldr	w0, [sp, #52]
+     c64:	add	w0, w1, w0
+     c68:	sxtw	x0, w0
+     c6c:	lsl	x0, x0, #2
+     c70:	ldr	x1, [sp, #40]
+     c74:	add	x0, x1, x0
+     c78:	ldr	s31, [x0]
+     c7c:	fsub	s31, s30, s31
+     c80:	str	s31, [sp, #48]
+     c84:	ldr	s31, [sp, #48]
+     c88:	fmul	s31, s31, s31
+     c8c:	ldr	s30, [sp, #56]
+     c90:	fadd	s31, s30, s31
+     c94:	str	s31, [sp, #56]
+     c98:	ldr	w0, [sp, #52]
+     c9c:	add	w0, w0, #0x1
+     ca0:	str	w0, [sp, #52]
+     ca4:	ldr	w0, [sp, #52]
+     ca8:	cmp	w0, #0x1f
+     cac:	b.le	c44 <_ZL13calcDistancesPKfPf+0x2c>
+     cb0:	ldrsw	x0, [sp, #60]
+     cb4:	lsl	x0, x0, #2
+     cb8:	ldr	x1, [sp, #32]
+     cbc:	add	x19, x1, x0
+     cc0:	ldr	s0, [sp, #56]
+     cc4:	bl	10e10 <sqrtf>
+     cc8:	fmov	s31, s0
+     ccc:	str	s31, [x19]
+     cd0:	ldr	w0, [sp, #60]
+     cd4:	add	w0, w0, #0x1
+     cd8:	str	w0, [sp, #60]
+     cdc:	ldr	w0, [sp, #60]
+     ce0:	cmp	w0, #0x3ff
+     ce4:	b.le	c34 <_ZL13calcDistancesPKfPf+0x1c>
+     ce8:	nop
+     cec:	nop
+     cf0:	ldr	x19, [sp, #16]
+     cf4:	ldp	x29, x30, [sp], #64
+     cf8:	ret
+
+Disassembly of section .init:
+
+Disassembly of section .fini:

@@ -1,0 +1,224 @@
+  **** HLS Build v2026.2 6713330
+INFO: [HLS 200-2005] Using work_dir C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW 
+INFO: [HLS 200-2006] Changing directory to C:/Labs/askhsh5_ws/cli/D2
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW'.
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp' from hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file 'C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Labs/askhsh5_ws/designs/D2/src/calcDist.h' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Labs/askhsh5_ws/designs/D2/src/calcDist.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Labs/askhsh5_ws/designs/D2/tb/tb_calcDist.cpp' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh5_ws/designs/D2/tb/tb_calcDist.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Labs/askhsh5_ws/designs/D2/src/dataset.h' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding test bench file 'C:/Labs/askhsh5_ws/designs/D2/src/dataset.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=calcDistancesHW' from hls_config.cfg(6)
+INFO: [HLS 200-1465] Applying config ini 'part=xczu3eg-sfvc784-2-e' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu3eg-sfvc784-2-e'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from hls_config.cfg(11)
+INFO: [ASSGN 200-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(4)
+INFO: [HLS 200-1465] Applying config ini 'syn.array_partition.throughput_driven=off' from hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying config ini 'syn.compile.pipeline_loops=0' from hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying config ini 'syn.interface.m_axi_alignment_byte_size=16' from hls_config.cfg(15)
+INFO: [HLS 200-1465] Applying config ini 'syn.interface.m_axi_max_widen_bitwidth=128' from hls_config.cfg(14)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 2 seconds. CPU system time: 2 seconds. Elapsed time: 7.829 seconds; current allocated memory: 121.141 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file 'C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 15.058 seconds; current allocated memory: 124.109 MB.
+INFO: [HLS 200-1995] There were 114 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_38_2' is marked as complete unroll implied by the pipeline pragma (C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:38:20)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_38_2' (C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:38:20) in function 'calcDistancesHW' completely with a factor of 32 (C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:9:0)
+INFO: [HLS 200-1995] There were 291 instructions in the design after the 'Unroll/Inline' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 279 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-178] Inlining function 'std::sqrt(float)' into 'calcDistancesHW(float*, float*)' (C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:9:0)
+INFO: [HLS 200-1995] There were 275 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 275 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 277 instructions in the design after the 'Array/Struct' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 277 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 277 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 277 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 301 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 303 instructions in the design after the 'Performance' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 303 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 303 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 303 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-115] Multiple burst reads of length 8192 and bit width 128 has been inferred on bundle 'gmem'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:21:2)
+INFO: [HLS 214-115] Multiple burst writes of length 256 and bit width 128 has been inferred on bundle 'gmem'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:46:2)
+INFO: [HLS 200-1995] There were 305 instructions in the design after the 'HW Transforms' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 320 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 12.022 seconds; current allocated memory: 127.277 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.004 seconds; current allocated memory: 127.277 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.124 seconds; current allocated memory: 132.469 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.063 seconds; current allocated memory: 134.504 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.186 seconds; current allocated memory: 156.539 MB.
+INFO: [HLS 200-2061] Successfully converted nested loops 'LOAD_DATA_HW_TMP'(C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:21:2) and 'VITIS_LOOP_22_1'(C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:22:20) in function 'calcDistancesHW' into perfectly nested loops.
+INFO: [HLS 200-2259] Flattening a loop nest with inner loop 'VITIS_LOOP_22_1' (C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:22:20) and outer loop 'LOAD_DATA_HW_TMP' (C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:21:2) in function 'calcDistancesHW' successfully.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.388 seconds; current allocated memory: 186.781 MB.
+INFO: [HLS 200-2255] Checking Wire Delay Status: Wire Delay Mode is ON
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'calcDistancesHW' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-1457] Automatically inferring RAM_1WNR storage type for array 'data_hw_tmp'. Use bind_storage pragma to override this type.
+INFO: [SCHED 204-61] Pipelining loop 'LOAD_DATA_HW_TMP_VITIS_LOOP_22_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'LOAD_DATA_HW_TMP_VITIS_LOOP_22_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.204 seconds; current allocated memory: 190.965 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.057 seconds; current allocated memory: 192.066 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'calcDistancesHW_Pipeline_LOAD_MOVIE_TMP' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-1457] Automatically inferring RAM_1WNR storage type for array 'data_hw_tmp'. Use bind_storage pragma to override this type.
+INFO: [SCHED 204-61] Pipelining loop 'LOAD_MOVIE_TMP'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'LOAD_MOVIE_TMP'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.821 seconds; current allocated memory: 192.133 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.035 seconds; current allocated memory: 192.152 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'calcDistancesHW_Pipeline_COMPUTE_DISTS' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-1457] Automatically inferring RAM_1WNR storage type for array 'data_hw_tmp'. Use bind_storage pragma to override this type.
+INFO: [SCHED 204-61] Pipelining loop 'COMPUTE_DISTS'.
+WARNING: [HLS 200-448] Lower bound of II is 2 due to multiple operations accessing core:RAM_1WnR:data_hw_tmp: operation list {'load' operation 32 bit ('data_hw_tmp_load', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_1', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_2', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_3', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_4', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_5', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_6', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_7', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_8', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_9', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_10', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_11', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_12', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_13', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_14', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_15', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_16', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_17', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_18', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_19', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_20', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_21', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_22', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_23', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_24', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_25', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_26', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_27', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_28', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_29', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_30', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp', 'load' operation 32 bit ('data_hw_tmp_load_31', C:/Labs/askhsh5_ws/designs/D2/src/calcDist.cpp:39) on array 'data_hw_tmp'}
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 2, Depth = 147, loop 'COMPUTE_DISTS'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 2.054 seconds; current allocated memory: 193.621 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.192 seconds; current allocated memory: 194.555 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'calcDistancesHW_Pipeline_WRITE_DISTS' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'WRITE_DISTS'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'WRITE_DISTS'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.23 seconds; current allocated memory: 194.949 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.041 seconds; current allocated memory: 194.992 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'calcDistancesHW' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.137 seconds; current allocated memory: 195.645 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.082 seconds; current allocated memory: 195.930 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1' pipeline 'LOAD_DATA_HW_TMP_VITIS_LOOP_22_1' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1/m_axi_gmem_0_ARUSER' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.267 seconds; current allocated memory: 198.336 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/verilog/calcDistancesHW_calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1.v" into library work (VERI-1482)
+INFO: analyzing module calcDistancesHW_calcDistancesHW_Pipeline_LOAD_DATA_HW_TMP_VITIS_LOOP_22_1 (VERI-9002)
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'calcDistancesHW_Pipeline_LOAD_MOVIE_TMP' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'calcDistancesHW_Pipeline_LOAD_MOVIE_TMP' pipeline 'LOAD_MOVIE_TMP' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'calcDistancesHW_Pipeline_LOAD_MOVIE_TMP'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.27 seconds; current allocated memory: 203.840 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/verilog/calcDistancesHW_calcDistancesHW_Pipeline_LOAD_MOVIE_TMP.v" into library work (VERI-1482)
+INFO: analyzing module calcDistancesHW_calcDistancesHW_Pipeline_LOAD_MOVIE_TMP (VERI-9002)
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'calcDistancesHW_Pipeline_COMPUTE_DISTS' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'calcDistancesHW_Pipeline_COMPUTE_DISTS' pipeline 'COMPUTE_DISTS' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-104] Estimated max fanout for 'calcDistancesHW_Pipeline_COMPUTE_DISTS' is 23720 from HDL expression: ((1'b0 == ap_block_pp0_stage1_11001) & (1'b1 == ap_CS_fsm_pp0_stage1))
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_4_full_dsp_1': 9 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'faddfsub_32ns_32ns_32_4_full_dsp_1': 14 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_3_max_dsp_1': 16 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fsqrt_32ns_32ns_32_8_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fsub_32ns_32ns_32_4_full_dsp_1': 9 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'calcDistancesHW_Pipeline_COMPUTE_DISTS'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.344 seconds; current allocated memory: 211.621 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/verilog/calcDistancesHW_calcDistancesHW_Pipeline_COMPUTE_DISTS.v" into library work (VERI-1482)
+INFO: analyzing module calcDistancesHW_calcDistancesHW_Pipeline_COMPUTE_DISTS (VERI-9002)
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'calcDistancesHW_Pipeline_WRITE_DISTS' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'calcDistancesHW_Pipeline_WRITE_DISTS' pipeline 'WRITE_DISTS' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_AWUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'calcDistancesHW_Pipeline_WRITE_DISTS/m_axi_gmem_0_BREADY' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'calcDistancesHW_Pipeline_WRITE_DISTS'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.044 seconds; current allocated memory: 226.078 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/verilog/calcDistancesHW_calcDistancesHW_Pipeline_WRITE_DISTS.v" into library work (VERI-1482)
+INFO: analyzing module calcDistancesHW_calcDistancesHW_Pipeline_WRITE_DISTS (VERI-9002)
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'calcDistancesHW' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'calcDistancesHW/gmem' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'calcDistancesHW/data_hw' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'calcDistancesHW/dists_hw' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'calcDistancesHW' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'data_hw', 'dists_hw' and 'return' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'calcDistancesHW'.
+INFO: [HLS 200-2167] Implementing memory 'calcDistancesHW_data_hw_tmp_RAM_1WNR_AUTO_1R1W' using auto RAMs with 15 copies to ensure enough ports to satisfy II or latency constraints.
+INFO: [RTMG 210-278] Implementing memory 'calcDistancesHW_movie_tmp_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'calcDistancesHW_dists_hw_tmp_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.531 seconds; current allocated memory: 226.312 MB.
+INFO: Analyzing Verilog file "C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/verilog/calcDistancesHW.v" into library work (VERI-1482)
+INFO: analyzing module calcDistancesHW (VERI-9002)
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.867 seconds; current allocated memory: 228.418 MB.
+INFO: [HLS 200-1603] Design has inferred MAXI bursts, see Vitis HLS GUI synthesis summary report for detailed information.
+INFO: [HLS 200-2225] Wrote inferred directives to file C:/Labs/askhsh5_ws/cli/D2/calcDistancesHW/hls/syn/inferred_directives.ini
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 2.114 seconds; current allocated memory: 236.473 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for calcDistancesHW.
+INFO: [VLOG 209-307] Generating Verilog RTL for calcDistancesHW.
+INFO: [HLS 200-790] **** Loop Constraint Status: Not all loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 136.99 MHz
+INFO: [HLS 200-112] Total CPU user time: 10 seconds. Total CPU system time: 4 seconds. Total elapsed time: 47.072 seconds; peak allocated memory: 236.574 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 52s

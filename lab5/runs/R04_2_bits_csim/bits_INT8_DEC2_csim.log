@@ -1,0 +1,29 @@
+INFO: [SIM 2] *************** CSIM start ***************
+   Compiling ../../../../../../designs/bits_INT8_DEC2/tb/tb_calcDist.cpp in debug mode
+   Compiling ../../../../../../designs/bits_INT8_DEC2/src/calcDist.cpp in debug mode
+   Generating csim.exe
+Recommendations for movie with id 0 (Toy Story (1995)):
+  0. Liar Liar (1997), with distance of 0
+  1. Birds  The (1963), with distance of 1.22474
+  2. Space Jam (1996), with distance of 1.32288
+  3. Cape Fear (1962), with distance of 1.32288
+  4. Taxi Driver (1976), with distance of 1.65831
+  5. Get Shorty (1995), with distance of 1.80278
+  6. Johnny Mnemonic (1995), with distance of 1.80278
+  7. Alien (1979), with distance of 1.93649
+  8. Nightmare on Elm Street  A (1984), with distance of 2.17945
+  9. Graduate  The (1967), with distance of 2.23607
+dists[2]: sw=18.364368 hw=9.013878
+dists[3]: sw=18.708286 hw=9.695360
+dists[4]: sw=18.275667 hw=8.831760
+dists[5]: sw=16.209564 hw=2.598076
+dists[6]: sw=17.832554 hw=7.874008
+dists[7]: sw=18.708286 hw=9.695360
+dists[8]: sw=19.235384 hw=10.677078
+dists[11]: sw=17.578396 hw=7.280110
+dists[12]: sw=18.708286 hw=9.695360
+dists[13]: sw=18.055470 hw=8.366600
+Host time per call: reference 374.4 us, kernel C model 52639.6 us (not hardware time)
+Correct = 142, Score = 0.138672, MaxAbsError = 16
+ERR: [SIM 100] 'csim_design' failed: nonzero return value.
+INFO: [SIM 3] *************** CSIM finish ***************

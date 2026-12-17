@@ -1,0 +1,14 @@
+# knn_fx_platform: pl.dtsi
+12:			assigned-clock-rates = <99999985>;
+# psu_init.c, PL0_REF_CTRL
+    * Register : PL0_REF_CTRL @ 0XFF5E00C0
+    *  PSU_CRL_APB_PL0_REF_CTRL_CLKACT                             0x1
+    *  PSU_CRL_APB_PL0_REF_CTRL_DIVISOR1                           0x1
+    *  PSU_CRL_APB_PL0_REF_CTRL_DIVISOR0                           0xf
+# knn_200_platform: pl.dtsi
+12:			assigned-clock-rates = <187499969>;
+# psu_init.c, PL0_REF_CTRL
+    * Register : PL0_REF_CTRL @ 0XFF5E00C0
+    *  PSU_CRL_APB_PL0_REF_CTRL_CLKACT                             0x1
+    *  PSU_CRL_APB_PL0_REF_CTRL_DIVISOR1                           0x1
+    *  PSU_CRL_APB_PL0_REF_CTRL_DIVISOR0                           0x8

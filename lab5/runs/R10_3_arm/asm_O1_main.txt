@@ -1,0 +1,298 @@
+
+C:/Labs/askhsh5_ws/knn_fx_O1/build/knn_fx_O1.elf:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000000c9c <main>:
+}
+
+static double to_us(XTime t) { return 1e6 * (double)t / (double)COUNTS_PER_SECOND; }
+
+int main()
+{
+     c9c:	stp	x29, x30, [sp, #-160]!
+     ca0:	mov	x29, sp
+     ca4:	stp	x21, x22, [sp, #32]
+	printf("\n=== kNN on AUP-ZU3: %d iterations ===\n", ITERATIONS);
+     ca8:	mov	w1, #0x400                 	// #1024
+     cac:	adrp	x0, 33000 <_ctype_+0x80>
+     cb0:	add	x0, x0, #0x170
+     cb4:	bl	2850 <printf>
+
+	if (XCalcdistanceshw_Initialize(&knn, KNN_BASEADDR) != XST_SUCCESS) {
+     cb8:	mov	x1, #0xa0000000            	// #2684354560
+     cbc:	adrp	x0, 43000 <__frame_dummy_init_array_entry>
+     cc0:	add	x0, x0, #0xc0
+     cc4:	bl	1880 <XCalcdistanceshw_Initialize>
+     cc8:	cbnz	w0, e68 <main+0x1cc>
+     ccc:	stp	x19, x20, [sp, #16]
+     cd0:	stp	x23, x24, [sp, #48]
+     cd4:	stp	d13, d14, [sp, #64]
+     cd8:	str	d15, [sp, #80]
+     cdc:	mov	w21, w0
+		printf("Driver init failed at 0x%lx - check KNN_BASEADDR\n", (unsigned long)KNN_BASEADDR);
+		return -1;
+	}
+	memcpy(data_hw, data, sizeof(data_hw));
+     ce0:	mov	x2, #0x20000               	// #131072
+     ce4:	adrp	x1, 12000 <_ZL13nameIdMapping+0x12c0>
+     ce8:	add	x1, x1, #0xd40
+     cec:	adrp	x0, 45000 <_ZL8dists_hw+0xf00>
+     cf0:	add	x0, x0, #0x100
+     cf4:	bl	2e40 <memcpy>
+
+	XTime t0, t1;
+	XTime_GetTime(&t0);
+     cf8:	add	x0, sp, #0x98
+     cfc:	bl	17c4 <XTime_GetTime>
+     d00:	mov	w23, #0x400                 	// #1024
+     d04:	adrp	x22, 12000 <_ZL13nameIdMapping+0x12c0>
+		dists[i] = sqrtf(sum);
+     d08:	adrp	x20, 43000 <__frame_dummy_init_array_entry>
+     d0c:	add	x20, x20, #0xd0
+		float sum = 0.0f, diff = 0.0f;
+     d10:	mov	x19, #0x0                   	// #0
+		for (int j = 0; j < USERS_NUM; j++) {
+     d14:	add	x0, x22, #0xd40
+     d18:	add	x2, x0, #0x80
+     d1c:	lsl	x1, x19, #7
+		float sum = 0.0f, diff = 0.0f;
+     d20:	movi	v0.2s, #0x0
+			diff = data_in[MOVIE_ID * USERS_NUM + j] - data_in[i * USERS_NUM + j];
+     d24:	ldr	s31, [x0]
+     d28:	ldr	s30, [x0, x1]
+     d2c:	fsub	s31, s31, s30
+			sum += diff * diff;
+     d30:	fmul	s31, s31, s31
+     d34:	fadd	s0, s0, s31
+		for (int j = 0; j < USERS_NUM; j++) {
+     d38:	add	x0, x0, #0x4
+     d3c:	cmp	x0, x2
+     d40:	b.ne	d24 <main+0x88>  // b.any
+		dists[i] = sqrtf(sum);
+     d44:	fcmp	s0, #0.0
+     d48:	b.pl	d50 <main+0xb4>  // b.nfrst
+     d4c:	b	e80 <main+0x1e4>
+     d50:	fsqrt	s0, s0
+     d54:	str	s0, [x20, x19, lsl #2]
+	for (int i = 0; i < MOVIES_NUM; i++) {
+     d58:	add	x19, x19, #0x1
+     d5c:	cmp	x19, #0x400
+     d60:	b.ne	d14 <main+0x78>  // b.any
+	for (int it = 0; it < ITERATIONS; it++) calcDistances(data, dists_sw);
+     d64:	subs	w23, w23, #0x1
+     d68:	b.ne	d10 <main+0x74>  // b.any
+	XTime_GetTime(&t1);
+     d6c:	add	x0, sp, #0x90
+     d70:	bl	17c4 <XTime_GetTime>
+	double sw_us = to_us(t1 - t0);
+     d74:	ldr	x0, [sp, #144]
+     d78:	ldr	x1, [sp, #152]
+     d7c:	sub	x0, x0, x1
+     d80:	fmov	d14, x0
+static double to_us(XTime t) { return 1e6 * (double)t / (double)COUNTS_PER_SECOND; }
+     d84:	ucvtf	d14, d14
+     d88:	mov	x0, #0x848000000000        	// #145685290680320
+     d8c:	movk	x0, #0x412e, lsl #48
+     d90:	fmov	d31, x0
+     d94:	fmul	d14, d14, d31
+     d98:	mov	x0, #0xca0500000000        	// #222122823647232
+     d9c:	movk	x0, #0x417f, lsl #48
+     da0:	fmov	d31, x0
+     da4:	fdiv	d14, d14, d31
+
+	XTime_GetTime(&t0);
+     da8:	add	x0, sp, #0x98
+     dac:	bl	17c4 <XTime_GetTime>
+     db0:	mov	w22, #0x400                 	// #1024
+	for (int it = 0; it < ITERATIONS; it++) calcDistancesHW(data_hw, dists_hw);
+     db4:	adrp	x20, 44000 <_ZL8dists_sw+0xf30>
+     db8:	add	x20, x20, #0x100
+     dbc:	adrp	x19, 45000 <_ZL8dists_hw+0xf00>
+     dc0:	add	x19, x19, #0x100
+     dc4:	mov	x1, x20
+     dc8:	mov	x0, x19
+     dcc:	bl	c18 <_Z15calcDistancesHWPfS_>
+     dd0:	subs	w22, w22, #0x1
+     dd4:	b.ne	dc4 <main+0x128>  // b.any
+	XTime_GetTime(&t1);
+     dd8:	add	x0, sp, #0x90
+     ddc:	bl	17c4 <XTime_GetTime>
+	double hw_us = to_us(t1 - t0);
+     de0:	ldr	x0, [sp, #144]
+     de4:	ldr	x1, [sp, #152]
+     de8:	sub	x0, x0, x1
+     dec:	fmov	d15, x0
+static double to_us(XTime t) { return 1e6 * (double)t / (double)COUNTS_PER_SECOND; }
+     df0:	ucvtf	d15, d15
+     df4:	mov	x0, #0x848000000000        	// #145685290680320
+     df8:	movk	x0, #0x412e, lsl #48
+     dfc:	fmov	d31, x0
+     e00:	fmul	d15, d15, d31
+     e04:	mov	x0, #0xca0500000000        	// #222122823647232
+     e08:	movk	x0, #0x417f, lsl #48
+     e0c:	fmov	d31, x0
+     e10:	fdiv	d15, d15, d31
+
+	dists_sw[MOVIE_ID] = FLT_MAX;   // never recommend the query movie itself
+     e14:	mov	w0, #0x7f7fffff            	// #2139095039
+     e18:	fmov	s31, w0
+     e1c:	adrp	x0, 43000 <__frame_dummy_init_array_entry>
+     e20:	str	s31, [x0, #208]
+	dists_hw[MOVIE_ID] = FLT_MAX;
+     e24:	adrp	x0, 44000 <_ZL8dists_sw+0xf30>
+     e28:	str	s31, [x0, #256]
+	printf("Recommendations for movie with id %d (%s):\n", MOVIE_ID, nameIdMapping[MOVIE_ID]);
+     e2c:	adrp	x2, 33000 <_ctype_+0x80>
+     e30:	add	x2, x2, #0x1d0
+     e34:	mov	w1, #0x0                   	// #0
+     e38:	adrp	x0, 33000 <_ctype_+0x80>
+     e3c:	add	x0, x0, #0x1e8
+     e40:	bl	2850 <printf>
+	for (int n = 0; n < K; n++) {
+     e44:	add	x22, sp, #0x68
+	printf("Recommendations for movie with id %d (%s):\n", MOVIE_ID, nameIdMapping[MOVIE_ID]);
+     e48:	mov	x19, x22
+	for (int n = 0; n < K; n++) {
+     e4c:	mov	w20, w21
+		float best = FLT_MAX; int idx = -1;
+     e50:	mov	w0, #0x7f7fffff            	// #2139095039
+     e54:	fmov	s13, w0
+			bool used = false;
+     e58:	mov	w24, #0x0                   	// #0
+			if (!used && dists[j] < best) { best = dists[j]; idx = j; }
+     e5c:	adrp	x23, 44000 <_ZL8dists_sw+0xf30>
+     e60:	add	x23, x23, #0x100
+     e64:	b	f0c <main+0x270>
+		printf("Driver init failed at 0x%lx - check KNN_BASEADDR\n", (unsigned long)KNN_BASEADDR);
+     e68:	mov	x1, #0xa0000000            	// #2684354560
+     e6c:	adrp	x0, 33000 <_ctype_+0x80>
+     e70:	add	x0, x0, #0x198
+     e74:	bl	2850 <printf>
+		return -1;
+     e78:	mov	w21, #0xffffffff            	// #-1
+     e7c:	b	fe8 <main+0x34c>
+		dists[i] = sqrtf(sum);
+     e80:	bl	10c10 <sqrtf>
+     e84:	b	d54 <main+0xb8>
+		for (int j = 0; j < MOVIES_NUM; j++) {
+     e88:	add	x3, x3, #0x1
+     e8c:	cmp	x3, #0x400
+     e90:	b.eq	edc <main+0x240>  // b.none
+			for (int m = 0; m < n; m++) used |= (ids[m] == j);
+     e94:	mov	x0, x22
+			bool used = false;
+     e98:	mov	w1, w24
+			for (int m = 0; m < n; m++) used |= (ids[m] == j);
+     e9c:	cmp	w20, #0x0
+     ea0:	b.le	ec0 <main+0x224>
+     ea4:	ldr	w2, [x0], #4
+     ea8:	cmp	w1, #0x0
+     eac:	ccmp	w2, w3, #0x4, eq	// eq = none
+     eb0:	cset	w1, eq	// eq = none
+     eb4:	cmp	x0, x19
+     eb8:	b.ne	ea4 <main+0x208>  // b.any
+			if (!used && dists[j] < best) { best = dists[j]; idx = j; }
+     ebc:	tbnz	w1, #0, e88 <main+0x1ec>
+     ec0:	ldr	s31, [x23, x3, lsl #2]
+     ec4:	fcmpe	s31, s0
+     ec8:	b.mi	ed0 <main+0x234>  // b.first
+     ecc:	b	e88 <main+0x1ec>
+     ed0:	mov	w4, w3
+     ed4:	fmov	s0, s31
+     ed8:	b	e88 <main+0x1ec>
+		ids[n] = idx;
+     edc:	str	w4, [x19], #4
+		printf("  %d. %s, with distance of %f\n", n, nameIdMapping[idx], best);
+     ee0:	fcvt	d0, s0
+     ee4:	adrp	x0, 10000 <__subtf3+0x600>
+     ee8:	add	x0, x0, #0xd40
+     eec:	ldr	x2, [x0, w4, sxtw #3]
+     ef0:	mov	w1, w20
+     ef4:	adrp	x0, 33000 <_ctype_+0x80>
+     ef8:	add	x0, x0, #0x218
+     efc:	bl	2850 <printf>
+	for (int n = 0; n < K; n++) {
+     f00:	add	w20, w20, #0x1
+     f04:	cmp	w20, #0xa
+     f08:	b.eq	f1c <main+0x280>  // b.none
+			if (!used && dists[j] < best) { best = dists[j]; idx = j; }
+     f0c:	mov	x3, #0x0                   	// #0
+		float best = FLT_MAX; int idx = -1;
+     f10:	mov	w4, #0xffffffff            	// #-1
+     f14:	fmov	s0, s13
+     f18:	b	e94 <main+0x1f8>
+	printRecommendations(dists_hw);
+
+	int correct = 0;
+     f1c:	mov	w19, w21
+     f20:	mov	x0, #0x0                   	// #0
+	for (int i = 0; i < MOVIES_NUM; i++)
+		if (i == MOVIE_ID || fabsf(dists_sw[i] - dists_hw[i]) < 0.001f) correct++;
+     f24:	adrp	x3, 43000 <__frame_dummy_init_array_entry>
+     f28:	add	x3, x3, #0xd0
+     f2c:	adrp	x2, 44000 <_ZL8dists_sw+0xf30>
+     f30:	add	x2, x2, #0x100
+     f34:	mov	w1, #0x126f                	// #4719
+     f38:	movk	w1, #0x3a83, lsl #16
+     f3c:	fmov	s31, w1
+     f40:	b	f54 <main+0x2b8>
+     f44:	add	w19, w19, #0x1
+	for (int i = 0; i < MOVIES_NUM; i++)
+     f48:	add	x0, x0, #0x1
+     f4c:	cmp	x0, #0x400
+     f50:	b.eq	f74 <main+0x2d8>  // b.none
+		if (i == MOVIE_ID || fabsf(dists_sw[i] - dists_hw[i]) < 0.001f) correct++;
+     f54:	cbz	w0, f44 <main+0x2a8>
+     f58:	lsl	x1, x0, #2
+     f5c:	ldr	s30, [x3, x1]
+     f60:	ldr	s29, [x2, x1]
+     f64:	fabd	s30, s30, s29
+     f68:	fcmpe	s30, s31
+     f6c:	b.mi	f44 <main+0x2a8>  // b.first
+     f70:	b	f48 <main+0x2ac>
+
+	printf("SW total: %.1f us  (%.2f us per call)\n", sw_us, sw_us / ITERATIONS);
+     f74:	mov	x0, #0x3f50000000000000    	// #4562146422526312448
+     f78:	fmov	d13, x0
+     f7c:	fmul	d1, d14, d13
+     f80:	fmov	d0, d14
+     f84:	adrp	x0, 33000 <_ctype_+0x80>
+     f88:	add	x0, x0, #0x238
+     f8c:	bl	2850 <printf>
+	printf("HW total: %.1f us  (%.2f us per call)\n", hw_us, hw_us / ITERATIONS);
+     f90:	fmul	d1, d15, d13
+     f94:	fmov	d0, d15
+     f98:	adrp	x0, 33000 <_ctype_+0x80>
+     f9c:	add	x0, x0, #0x260
+     fa0:	bl	2850 <printf>
+	printf("Speedup : %.2fx\n", sw_us / hw_us);
+     fa4:	fdiv	d0, d14, d15
+     fa8:	adrp	x0, 33000 <_ctype_+0x80>
+     fac:	add	x0, x0, #0x288
+     fb0:	bl	2850 <printf>
+	printf("Correct = %d, Score = %f\n", correct, (float)correct / MOVIES_NUM);
+     fb4:	scvtf	s0, w19
+     fb8:	mov	w0, #0x3a800000            	// #981467136
+     fbc:	fmov	s31, w0
+     fc0:	fmul	s0, s0, s31
+     fc4:	fcvt	d0, s0
+     fc8:	mov	w1, w19
+     fcc:	adrp	x0, 33000 <_ctype_+0x80>
+     fd0:	add	x0, x0, #0x2a0
+     fd4:	bl	2850 <printf>
+     fd8:	ldp	x19, x20, [sp, #16]
+     fdc:	ldp	x23, x24, [sp, #48]
+     fe0:	ldp	d13, d14, [sp, #64]
+     fe4:	ldr	d15, [sp, #80]
+	return 0;
+}
+     fe8:	mov	w0, w21
+     fec:	ldp	x21, x22, [sp, #32]
+     ff0:	ldp	x29, x30, [sp], #160
+     ff4:	ret
+
+Disassembly of section .init:
+
+Disassembly of section .fini:
